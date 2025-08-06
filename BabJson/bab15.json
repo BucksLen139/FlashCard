@@ -1,0 +1,232 @@
+[
+  {
+    "kata": "おきます",
+    "kanji": "置きます",
+    "arti": "Meletakkan"
+  },
+  {
+    "kata": "つくります",
+    "kanji": "作ります",
+    "arti": "Membuat"
+  },
+  {
+    "kata": "うります",
+    "kanji": "売ります",
+    "arti": "Menjual"
+  },
+  {
+    "kata": "しります",
+    "kanji": "知ります",
+    "arti": "Mengenal, mengetahui"
+  },
+  {
+    "kata": "すみます",
+    "kanji": "住みます",
+    "arti": "Tinggal"
+  },
+  {
+    "kata": "けんきゅうします",
+    "kanji": "研究します",
+    "arti": "Meneliti"
+  },
+  {
+    "kata": "しりょう",
+    "kanji": "資料",
+    "arti": "Data, bahan"
+  },
+  {
+    "kata": "カタログ",
+    "kanji": "",
+    "arti": "Katalog"
+  },
+  {
+    "kata": "ふく",
+    "kanji": "服",
+    "arti": "Pakaian"
+  },
+  {
+    "kata": "せいひん",
+    "kanji": "製品",
+    "arti": "Produk"
+  },
+  {
+    "kata": "ソフト",
+    "kanji": "",
+    "arti": "Perangkat lunak"
+  },
+  {
+    "kata": "でんしじしょ",
+    "kanji": "電子辞書",
+    "arti": "Kamus elektronik"
+  },
+  {
+    "kata": "けいざい",
+    "kanji": "経済",
+    "arti": "Ekonomi"
+  },
+  {
+    "kata": "はいしゃ",
+    "kanji": "歯医者",
+    "arti": "Dokter gigi"
+  },
+  {
+    "kata": "どくしん",
+    "kanji": "独身",
+    "arti": "Bujangan, jomblo"
+  },
+  {
+    "kata": "おもいだします",
+    "kanji": "思い出します",
+    "arti": "Teringat"
+  },
+  {
+    "kata": "いらっしゃいます",
+    "kanji": "",
+    "arti": "Ada (hidup)"
+  },
+  {
+    "kata": "しょくぎょう",
+    "kanji": "職業",
+    "arti": "Pekerjaan , profesi"
+  },
+  {
+    "kata": "かいしゃいん",
+    "kanji": "会社員",
+    "arti": "Pegawai perusahaan"
+  },
+  {
+    "kata": "こうむいん",
+    "kanji": "公務員",
+    "arti": "Pegawai negeri"
+  },
+  {
+    "kata": "えきいん",
+    "kanji": "駅員",
+    "arti": "Pegawai stasiun"
+  },
+  {
+    "kata": "ぎんこういん",
+    "kanji": "銀行員",
+    "arti": "Pegawai bank"
+  },
+  {
+    "kata": "ゆうびんきょくいん",
+    "kanji": "郵便局員",
+    "arti": "Pegawai kantor pos"
+  },
+  {
+    "kata": "てんいん",
+    "kanji": "店員",
+    "arti": "Pegawai toko"
+  },
+  {
+    "kata": "ちょうりし",
+    "kanji": "調理師",
+    "arti": "Tukang masak"
+  },
+  {
+    "kata": "りようし",
+    "kanji": "理容師",
+    "arti": "Tukang potong rambut"
+  },
+  {
+    "kata": "びようし",
+    "kanji": "美容師",
+    "arti": "Ahli kecantikan"
+  },
+  {
+    "kata": "きょうし",
+    "kanji": "教師",
+    "arti": "Guru"
+  },
+  {
+    "kata": "べんごし",
+    "kanji": "弁護士",
+    "arti": "Pengacara"
+  },
+  {
+    "kata": "けんきゅうしゃ",
+    "kanji": "研究者",
+    "arti": "Peneliti"
+  },
+  {
+    "kata": "いしゃ",
+    "kanji": "医者",
+    "arti": "Dokter"
+  },
+  {
+    "kata": "かんごし",
+    "kanji": "看護師",
+    "arti": "Perawat"
+  },
+  {
+    "kata": "うんてんしゅ",
+    "kanji": "運転手",
+    "arti": "Sopir"
+  },
+  {
+    "kata": "けいさつかん",
+    "kanji": "警察官",
+    "arti": "Polisi"
+  },
+  {
+    "kata": "がいこうかん",
+    "kanji": "外交官",
+    "arti": "Diplomat"
+  },
+  {
+    "kata": "せいじか",
+    "kanji": "政治家",
+    "arti": "Politikus"
+  },
+  {
+    "kata": "がか",
+    "kanji": "画家",
+    "arti": "Pelukis"
+  },
+  {
+    "kata": "さっか",
+    "kanji": "作家",
+    "arti": "Pengarang"
+  },
+  {
+    "kata": "おんがくか",
+    "kanji": "音楽家",
+    "arti": "Musisi"
+  },
+  {
+    "kata": "けんちくか",
+    "kanji": "建築家",
+    "arti": "Arsitek"
+  },
+  {
+    "kata": "エンジニア",
+    "kanji": "",
+    "arti": "Insinyur"
+  },
+  {
+    "kata": "デザイナー",
+    "kanji": "",
+    "arti": "Perancang busana"
+  },
+  {
+    "kata": "ジャーナリスト",
+    "kanji": "",
+    "arti": "Wartawan"
+  },
+  {
+    "kata": "かしゅ",
+    "kanji": "歌手",
+    "arti": "Penyanyi"
+  },
+  {
+    "kata": "はいゆう",
+    "kanji": "俳優",
+    "arti": "Aktor / artis"
+  },
+  {
+    "kata": "スポーツせんしゅ",
+    "kanji": "スポーツ選手",
+    "arti": "Olahragawan / atlit"
+  }
+]

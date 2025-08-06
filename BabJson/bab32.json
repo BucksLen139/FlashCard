@@ -1,0 +1,357 @@
+[
+  {
+    "kata": "うんどうします",
+    "kanji": "運動します",
+    "arti": "Berolahraga"
+  },
+  {
+    "kata": "せいこうします",
+    "kanji": "成功します",
+    "arti": "Berhasil"
+  },
+  {
+    "kata": "しっぱいします（に）",
+    "kanji": "失敗します",
+    "arti": "Mengalami kegagalan /gagal"
+  },
+  {
+    "kata": "ごうかくします（に）",
+    "kanji": "合格します",
+    "arti": "Lulus"
+  },
+  {
+    "kata": "もどります",
+    "kanji": "戻ります",
+    "arti": "Kembali"
+  },
+  {
+    "kata": "やみます（が）",
+    "kanji": "",
+    "arti": "Berhenti (hujan)"
+  },
+  {
+    "kata": "はれます",
+    "kanji": "晴れます",
+    "arti": "Menjadi cerah"
+  },
+  {
+    "kata": "くもります",
+    "kanji": "曇ります",
+    "arti": "Menjadi mendung"
+  },
+  {
+    "kata": "ふきます（が）",
+    "kanji": "吹きます",
+    "arti": "Bertiup(angin)"
+  },
+  {
+    "kata": "なおります（が）",
+    "kanji": "治ります",
+    "arti": "Sembuh (dari penyakit)"
+  },
+  {
+    "kata": "なおります（が）",
+    "kanji": "直ります",
+    "arti": "Diperbaiki (mesin)"
+  },
+  {
+    "kata": "つづきます（が）",
+    "kanji": "続きます",
+    "arti": "Berlanjut (demam)"
+  },
+  {
+    "kata": "ひきます（を）",
+    "kanji": "",
+    "arti": "Masuk angin"
+  },
+  {
+    "kata": "ひやします",
+    "kanji": "冷やします",
+    "arti": "Mendinginkan"
+  },
+  {
+    "kata": "しんぱいな",
+    "kanji": "心配な",
+    "arti": "Khawatir"
+  },
+  {
+    "kata": "じゅうぶんな",
+    "kanji": "十分な",
+    "arti": "Cukup"
+  },
+  {
+    "kata": "おかしい",
+    "kanji": "",
+    "arti": "Lucu, aneh"
+  },
+  {
+    "kata": "うるさい",
+    "kanji": "",
+    "arti": "Berisik, cerewet"
+  },
+  {
+    "kata": "やけどをします",
+    "kanji": "",
+    "arti": "Luka bakar"
+  },
+  {
+    "kata": "けがをします",
+    "kanji": "",
+    "arti": "Luka,cedera"
+  },
+  {
+    "kata": "せきがでます",
+    "kanji": "",
+    "arti": "Batuk"
+  },
+  {
+    "kata": "インフルエンザ",
+    "kanji": "",
+    "arti": "Influenza"
+  },
+  {
+    "kata": "そら",
+    "kanji": "空",
+    "arti": "Langit"
+  },
+  {
+    "kata": "たいよう",
+    "kanji": "太陽",
+    "arti": "Matahari"
+  },
+  {
+    "kata": "ほし",
+    "kanji": "星",
+    "arti": "Bintang"
+  },
+  {
+    "kata": "つき",
+    "kanji": "月",
+    "arti": "Bulan"
+  },
+  {
+    "kata": "かぜ",
+    "kanji": "風",
+    "arti": "Angin"
+  },
+  {
+    "kata": "きた",
+    "kanji": "北",
+    "arti": "Utara"
+  },
+  {
+    "kata": "みなみ",
+    "kanji": "南",
+    "arti": "Selatan"
+  },
+  {
+    "kata": "にし",
+    "kanji": "西",
+    "arti": "Barat"
+  },
+  {
+    "kata": "ひがし",
+    "kanji": "東",
+    "arti": "Timur"
+  },
+  {
+    "kata": "すいどう",
+    "kanji": "水道",
+    "arti": "Air ledeng"
+  },
+  {
+    "kata": "エンジン",
+    "kanji": "",
+    "arti": "Mesin,motor"
+  },
+  {
+    "kata": "チーム",
+    "kanji": "",
+    "arti": "Tim"
+  },
+  {
+    "kata": "こんや",
+    "kanji": "今夜",
+    "arti": "Malam ini"
+  },
+  {
+    "kata": "ゆうがた",
+    "kanji": "夕方",
+    "arti": "Sore"
+  },
+  {
+    "kata": "まえ",
+    "kanji": "",
+    "arti": "Sebelumnya"
+  },
+  {
+    "kata": "おそく",
+    "kanji": "遅く",
+    "arti": "Malam sekali/telat"
+  },
+  {
+    "kata": "こんな",
+    "kanji": "",
+    "arti": "Seperti ini"
+  },
+  {
+    "kata": "そんな",
+    "kanji": "",
+    "arti": "Seperti itu"
+  },
+  {
+    "kata": "あんな",
+    "kanji": "",
+    "arti": "Seperti itu"
+  },
+  {
+    "kata": "もしかしたら",
+    "kanji": "",
+    "arti": "Kemungkinannya"
+  },
+  {
+    "kata": "それはいけませんね",
+    "kanji": "",
+    "arti": "Kasihan ya."
+  },
+  {
+    "kata": "げんき",
+    "kanji": "元気",
+    "arti": "Sehat"
+  },
+  {
+    "kata": "い",
+    "kanji": "胃",
+    "arti": "Lambung"
+  },
+  {
+    "kata": "はたらきすぎ",
+    "kanji": "働きすぎ",
+    "arti": "Terlalu banyak bekerja"
+  },
+  {
+    "kata": "ストレス",
+    "kanji": "",
+    "arti": "Stress"
+  },
+  {
+    "kata": "むりをします",
+    "kanji": "無理をします",
+    "arti": "Dipaksakan"
+  },
+  {
+    "kata": "ゆっくりします",
+    "kanji": "",
+    "arti": "Beristirahat"
+  },
+  {
+    "kata": "ほしうらない",
+    "kanji": "星占い",
+    "arti": "Primbon, ramalan zodiak"
+  },
+  {
+    "kata": "おうしざ",
+    "kanji": "牡牛座",
+    "arti": "Bintang taurus"
+  },
+  {
+    "kata": "こまります",
+    "kanji": "困ります",
+    "arti": "Mengalami kesulitan"
+  },
+  {
+    "kata": "たからくじ",
+    "kanji": "宝くじ",
+    "arti": "Lotre"
+  },
+  {
+    "kata": "あたります（が）",
+    "kanji": "当たります",
+    "arti": "Menang (lotre) , nembus (lotre)"
+  },
+  {
+    "kata": "けんこう",
+    "kanji": "健康",
+    "arti": "Kesehatan"
+  },
+  {
+    "kata": "れんあい",
+    "kanji": "恋愛",
+    "arti": "Percintaan"
+  },
+  {
+    "kata": "おかねもち",
+    "kanji": "お金持ち",
+    "arti": "Orang kaya"
+  },
+  {
+    "kata": "てんきよほう",
+    "kanji": "天気予報",
+    "arti": "Prakiraan cuaca"
+  },
+  {
+    "kata": "こうすいかくりつ",
+    "kanji": "降水確率",
+    "arti": "Kemungkinan hujan"
+  },
+  {
+    "kata": "さいこうきおん",
+    "kanji": "最高気温",
+    "arti": "Suhu tertinggi"
+  },
+  {
+    "kata": "さいていきおん",
+    "kanji": "最低気温",
+    "arti": "Suhu terendah"
+  },
+  {
+    "kata": "はれのちくもり",
+    "kanji": "晴れのち曇り",
+    "arti": "Cerah kemudian berawan"
+  },
+  {
+    "kata": "くもりところによってあめ",
+    "kanji": "曇り所によって雨",
+    "arti": "Berawan dan hujan di beberapa tempat"
+  },
+  {
+    "kata": "ちほう",
+    "kanji": "地方",
+    "arti": "Wilayah"
+  },
+  {
+    "kata": "にわかあめ／ゆうだち",
+    "kanji": "にわか雨／夕立",
+    "arti": "Hujan mendadak"
+  },
+  {
+    "kata": "たいふう",
+    "kanji": "台風",
+    "arti": "Topan"
+  },
+  {
+    "kata": "にじ",
+    "kanji": "虹",
+    "arti": "Pelangi"
+  },
+  {
+    "kata": "しつど",
+    "kanji": "湿度",
+    "arti": "Kelembaban"
+  },
+  {
+    "kata": "むしあつい",
+    "kanji": "蒸し暑い",
+    "arti": "Panas lembab"
+  },
+  {
+    "kata": "さわやかな",
+    "kanji": "",
+    "arti": "Segar"
+  },
+  {
+    "kata": "かみなり",
+    "kanji": "雷",
+    "arti": "Petir"
+  }
+]

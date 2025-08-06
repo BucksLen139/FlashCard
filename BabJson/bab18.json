@@ -1,0 +1,232 @@
+[
+  {
+    "kata": "できます",
+    "kanji": "",
+    "arti": "Dapat, bisa, mampu"
+  },
+  {
+    "kata": "あらいます",
+    "kanji": "洗います",
+    "arti": "Mencuci"
+  },
+  {
+    "kata": "ひきます",
+    "kanji": "弾きます",
+    "arti": "Bermain (alat musik , piano)"
+  },
+  {
+    "kata": "うたいます",
+    "kanji": "歌います",
+    "arti": "Menyanyi"
+  },
+  {
+    "kata": "あつめます",
+    "kanji": "集めます",
+    "arti": "Mengumpulkan"
+  },
+  {
+    "kata": "すてます",
+    "kanji": "捨てます",
+    "arti": "Membuang"
+  },
+  {
+    "kata": "かえます",
+    "kanji": "換えます",
+    "arti": "Menukar, mengganti"
+  },
+  {
+    "kata": "うんてんします",
+    "kanji": "運転します",
+    "arti": "Menyetir, mengendarai"
+  },
+  {
+    "kata": "よやくします",
+    "kanji": "予約します",
+    "arti": "Memesan"
+  },
+  {
+    "kata": "ピアノ",
+    "kanji": "",
+    "arti": "Piano"
+  },
+  {
+    "kata": "～メートル",
+    "kanji": "",
+    "arti": "Meter"
+  },
+  {
+    "kata": "げんきん",
+    "kanji": "現金",
+    "arti": "Uang tunai"
+  },
+  {
+    "kata": "しゅみ",
+    "kanji": "趣味",
+    "arti": "Hobi , kegemaran"
+  },
+  {
+    "kata": "にっき",
+    "kanji": "日記",
+    "arti": "Catatan harian"
+  },
+  {
+    "kata": "おいのり",
+    "kanji": "お祈り",
+    "arti": "Doa"
+  },
+  {
+    "kata": "かちょう",
+    "kanji": "課長",
+    "arti": "Kepala seksi"
+  },
+  {
+    "kata": "ぶちょう",
+    "kanji": "部長",
+    "arti": "Kepala bagian"
+  },
+  {
+    "kata": "しゃちょう",
+    "kanji": "社長",
+    "arti": "Direktur utama"
+  },
+  {
+    "kata": "どうぶつ",
+    "kanji": "動物",
+    "arti": "Hewan"
+  },
+  {
+    "kata": "うま",
+    "kanji": "馬",
+    "arti": "Kuda"
+  },
+  {
+    "kata": "インターネット",
+    "kanji": "",
+    "arti": "Internet"
+  },
+  {
+    "kata": "とくに",
+    "kanji": "特に",
+    "arti": "Terutama, khususnya"
+  },
+  {
+    "kata": "それはおもしろいですね",
+    "kanji": "",
+    "arti": "Itu menarik ya..."
+  },
+  {
+    "kata": "ほんとうですか",
+    "kanji": "",
+    "arti": "Betulkah , benarkah"
+  },
+  {
+    "kata": "ぜひ",
+    "kanji": "",
+    "arti": "Pasti, benar-benar"
+  },
+  {
+    "kata": "なかなか",
+    "kanji": "",
+    "arti": "Jarang, tidak mudah (diikuti bentuk negatif)"
+  },
+  {
+    "kata": "とぶ",
+    "kanji": "飛ぶ",
+    "arti": "Terbang"
+  },
+  {
+    "kata": "とぶ",
+    "kanji": "跳ぶ",
+    "arti": "Meloncat"
+  },
+  {
+    "kata": "のぼる",
+    "kanji": "登る",
+    "arti": "Memanjat"
+  },
+  {
+    "kata": "はしる",
+    "kanji": "走る",
+    "arti": "Berlari"
+  },
+  {
+    "kata": "およぐ",
+    "kanji": "泳ぐ",
+    "arti": "Berenang"
+  },
+  {
+    "kata": "もぐる",
+    "kanji": "",
+    "arti": "Menyelam"
+  },
+  {
+    "kata": "とびこむ",
+    "kanji": "飛び込む",
+    "arti": "Terjun"
+  },
+  {
+    "kata": "さかだちする",
+    "kanji": "逆立ちする",
+    "arti": "Berjungkir balik"
+  },
+  {
+    "kata": "はう",
+    "kanji": "",
+    "arti": "Merayap"
+  },
+  {
+    "kata": "ける",
+    "kanji": "",
+    "arti": "Menendang"
+  },
+  {
+    "kata": "ふる",
+    "kanji": "振る",
+    "arti": "Melambaikan"
+  },
+  {
+    "kata": "もちあげる",
+    "kanji": "持ち上げる",
+    "arti": "Mengangkat"
+  },
+  {
+    "kata": "なげる",
+    "kanji": "投げる",
+    "arti": "Melempar"
+  },
+  {
+    "kata": "たたく",
+    "kanji": "",
+    "arti": "Memukul"
+  },
+  {
+    "kata": "ひく",
+    "kanji": "引く",
+    "arti": "Menarik"
+  },
+  {
+    "kata": "おす",
+    "kanji": "押す",
+    "arti": "Menekan, mendorong"
+  },
+  {
+    "kata": "まげる",
+    "kanji": "曲げる",
+    "arti": "Membengkokkan"
+  },
+  {
+    "kata": "のばす",
+    "kanji": "伸ばす",
+    "arti": "Meluruskan"
+  },
+  {
+    "kata": "ころぶ",
+    "kanji": "転ぶ",
+    "arti": "Jatuh"
+  },
+  {
+    "kata": "ふりむく",
+    "kanji": "振り向く",
+    "arti": "Menengok ke belakang"
+  }
+]

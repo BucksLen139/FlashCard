@@ -1,0 +1,407 @@
+[
+  {
+    "kata": "います",
+    "kanji": "",
+    "arti": "Ada / mempunyai"
+  },
+  {
+    "kata": "かかります",
+    "kanji": "",
+    "arti": "Memerlukan waktu"
+  },
+  {
+    "kata": "やすみます（を）",
+    "kanji": "休みます",
+    "arti": "Tidak masuk kerja / libur"
+  },
+  {
+    "kata": "ひとつ",
+    "kanji": "",
+    "arti": "1 buah"
+  },
+  {
+    "kata": "ふたつ",
+    "kanji": "",
+    "arti": "2 buah"
+  },
+  {
+    "kata": "みっつ",
+    "kanji": "",
+    "arti": "3 buah"
+  },
+  {
+    "kata": "よっつ",
+    "kanji": "",
+    "arti": "4 buah"
+  },
+  {
+    "kata": "いつつ",
+    "kanji": "",
+    "arti": "5 buah"
+  },
+  {
+    "kata": "むっつ",
+    "kanji": "",
+    "arti": "6 buah"
+  },
+  {
+    "kata": "ななつ",
+    "kanji": "",
+    "arti": "7 buah"
+  },
+  {
+    "kata": "やっつ",
+    "kanji": "",
+    "arti": "8 buah"
+  },
+  {
+    "kata": "ここのつ",
+    "kanji": "",
+    "arti": "9 buah"
+  },
+  {
+    "kata": "とお",
+    "kanji": "",
+    "arti": "10 buah"
+  },
+  {
+    "kata": "いくつ",
+    "kanji": "",
+    "arti": "Berapa buah ?"
+  },
+  {
+    "kata": "ひとり",
+    "kanji": "",
+    "arti": "1 orang"
+  },
+  {
+    "kata": "ふたり",
+    "kanji": "",
+    "arti": "2 orang"
+  },
+  {
+    "kata": "～にん",
+    "kanji": "～人",
+    "arti": "~ orang"
+  },
+  {
+    "kata": "～だい",
+    "kanji": "～台",
+    "arti": "~ unit"
+  },
+  {
+    "kata": "～まい",
+    "kanji": "～枚",
+    "arti": "~ lembar"
+  },
+  {
+    "kata": "～かい",
+    "kanji": "～回",
+    "arti": "~ kali"
+  },
+  {
+    "kata": "りんご",
+    "kanji": "",
+    "arti": "Apel"
+  },
+  {
+    "kata": "みかん",
+    "kanji": "",
+    "arti": "Jeruk"
+  },
+  {
+    "kata": "サンドイッチ",
+    "kanji": "",
+    "arti": "Sandwich"
+  },
+  {
+    "kata": "カレー",
+    "kanji": "",
+    "arti": "Kare"
+  },
+  {
+    "kata": "アイスクリーム",
+    "kanji": "",
+    "arti": "Es krim"
+  },
+  {
+    "kata": "きって",
+    "kanji": "切手",
+    "arti": "Perangko"
+  },
+  {
+    "kata": "はがき",
+    "kanji": "",
+    "arti": "Kartu pos"
+  },
+  {
+    "kata": "ふうとう",
+    "kanji": "封筒",
+    "arti": "Amplop"
+  },
+  {
+    "kata": "がいこく",
+    "kanji": "外国",
+    "arti": "Luar negeri"
+  },
+  {
+    "kata": "りゅうがくせい",
+    "kanji": "留学生",
+    "arti": "Pelajar asing"
+  },
+  {
+    "kata": "クラス",
+    "kanji": "",
+    "arti": "Kelas"
+  },
+  {
+    "kata": "～じかん",
+    "kanji": "～時間",
+    "arti": "~ jam"
+  },
+  {
+    "kata": "～しゅうかん",
+    "kanji": "～週間",
+    "arti": "~ minggu"
+  },
+  {
+    "kata": "～かげつ",
+    "kanji": "～か月",
+    "arti": "~ bulan"
+  },
+  {
+    "kata": "～ねん",
+    "kanji": "～年",
+    "arti": "~ tahun"
+  },
+  {
+    "kata": "～ぐらい",
+    "kanji": "",
+    "arti": "Kira-kira ~"
+  },
+  {
+    "kata": "どのくらい",
+    "kanji": "",
+    "arti": "Berapa lama ?"
+  },
+  {
+    "kata": "ぜんぶで",
+    "kanji": "全部で",
+    "arti": "Semuanya"
+  },
+  {
+    "kata": "みんな",
+    "kanji": "",
+    "arti": "Semua"
+  },
+  {
+    "kata": "～だけ",
+    "kanji": "",
+    "arti": "Hanya ~"
+  },
+  {
+    "kata": "かしこまりました",
+    "kanji": "",
+    "arti": "Baik / mengerti"
+  },
+  {
+    "kata": "いいてんきですね",
+    "kanji": "いい天気ですね",
+    "arti": "Cuacanya bagus ya..."
+  },
+  {
+    "kata": "おでかけですか",
+    "kanji": "お出かけですか",
+    "arti": "Mau keluar ?"
+  },
+  {
+    "kata": "いってらっしゃい",
+    "kanji": "行ってらっしゃい",
+    "arti": "Hati-hati (berangkatnya)"
+  },
+  {
+    "kata": "いってきます",
+    "kanji": "行ってきます",
+    "arti": "Saya berangkat"
+  },
+  {
+    "kata": "ふなびん",
+    "kanji": "船便",
+    "arti": "Pos laut"
+  },
+  {
+    "kata": "こうくうびん",
+    "kanji": "航空便",
+    "arti": "Pos udara"
+  },
+  {
+    "kata": "エアメール",
+    "kanji": "",
+    "arti": "Pos udara"
+  },
+  {
+    "kata": "オーストラリア",
+    "kanji": "",
+    "arti": "Australia"
+  },
+  {
+    "kata": "ていしょく",
+    "kanji": "定食",
+    "arti": "Makanan paket"
+  },
+  {
+    "kata": "ランチ",
+    "kanji": "",
+    "arti": "Makan siang"
+  },
+  {
+    "kata": "てんどん",
+    "kanji": "天どん",
+    "arti": "Semangkuk Nasi dan tempura"
+  },
+  {
+    "kata": "おやこどん",
+    "kanji": "",
+    "arti": "Semangkuk Nasi, daging ayam dan telur"
+  },
+  {
+    "kata": "ぎゅうどん",
+    "kanji": "牛どん",
+    "arti": "Semangkuk nasi dan daging sapi"
+  },
+  {
+    "kata": "やきにく",
+    "kanji": "焼肉",
+    "arti": "Daging panggang"
+  },
+  {
+    "kata": "やさいため",
+    "kanji": "野菜ため",
+    "arti": "Sayur goreng"
+  },
+  {
+    "kata": "つけもの",
+    "kanji": "漬物",
+    "arti": "Asinan"
+  },
+  {
+    "kata": "みそしる",
+    "kanji": "みそ汁",
+    "arti": "Sup miso"
+  },
+  {
+    "kata": "おにぎり",
+    "kanji": "",
+    "arti": "Nasi kepal"
+  },
+  {
+    "kata": "てんぷら",
+    "kanji": "",
+    "arti": "Tempura"
+  },
+  {
+    "kata": "すし",
+    "kanji": "",
+    "arti": "Nasi dicampur cuka dan diberi ikan mentah"
+  },
+  {
+    "kata": "うどん",
+    "kanji": "",
+    "arti": "Mie jepang ukuran besar"
+  },
+  {
+    "kata": "そば",
+    "kanji": "",
+    "arti": "Mie jepang warna abu-abu"
+  },
+  {
+    "kata": "ラーメン",
+    "kanji": "",
+    "arti": "Mie jepang ukuran biasa"
+  },
+  {
+    "kata": "やきそば",
+    "kanji": "焼きそば",
+    "arti": "Mie goreng jepang"
+  },
+  {
+    "kata": "おこのみやき",
+    "kanji": "お好み焼き",
+    "arti": "Gorengan dicampur daging di loyang"
+  },
+  {
+    "kata": "カレーライス",
+    "kanji": "",
+    "arti": "Nasi kare"
+  },
+  {
+    "kata": "ハンバーグ",
+    "kanji": "",
+    "arti": "hamburger"
+  },
+  {
+    "kata": "コロッケ",
+    "kanji": "",
+    "arti": "Kroket"
+  },
+  {
+    "kata": "えびフライ",
+    "kanji": "",
+    "arti": "Udang goreng tepung"
+  },
+  {
+    "kata": "フライドチキン",
+    "kanji": "",
+    "arti": "Ayam goreng"
+  },
+  {
+    "kata": "サラダ",
+    "kanji": "",
+    "arti": "Salad"
+  },
+  {
+    "kata": "スープ",
+    "kanji": "",
+    "arti": "Sup"
+  },
+  {
+    "kata": "スパゲッティ",
+    "kanji": "",
+    "arti": "Spageti"
+  },
+  {
+    "kata": "ピザ",
+    "kanji": "",
+    "arti": "Pizza"
+  },
+  {
+    "kata": "トースト",
+    "kanji": "",
+    "arti": "Roti panggang"
+  },
+  {
+    "kata": "コーヒー",
+    "kanji": "",
+    "arti": "Kopi"
+  },
+  {
+    "kata": "こうちゃ",
+    "kanji": "紅茶",
+    "arti": "Teh"
+  },
+  {
+    "kata": "ココア",
+    "kanji": "",
+    "arti": "Minuman coklat"
+  },
+  {
+    "kata": "ジュース",
+    "kanji": "",
+    "arti": "Jus"
+  },
+  {
+    "kata": "コーラ",
+    "kanji": "",
+    "arti": "Coca cola"
+  }
+]

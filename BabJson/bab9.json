@@ -1,0 +1,402 @@
+[
+  {
+    "kata": "わかります",
+    "kanji": "分かります",
+    "arti": "Mengerti"
+  },
+  {
+    "kata": "あります",
+    "kanji": "",
+    "arti": "Ada / mempunyai"
+  },
+  {
+    "kata": "すき（な）",
+    "kanji": "好きな",
+    "arti": "Suka , gemar"
+  },
+  {
+    "kata": "きらい（な）",
+    "kanji": "嫌いな",
+    "arti": "Benci"
+  },
+  {
+    "kata": "じょうず（な）",
+    "kanji": "上手な",
+    "arti": "Pandai , pintar"
+  },
+  {
+    "kata": "へた（な）",
+    "kanji": "下手な",
+    "arti": "Tidak pandai , tidak pintar , bodoh"
+  },
+  {
+    "kata": "のみもの",
+    "kanji": "飲み物",
+    "arti": "Minuman"
+  },
+  {
+    "kata": "りょうり",
+    "kanji": "料理",
+    "arti": "Masakan"
+  },
+  {
+    "kata": "スポーツ",
+    "kanji": "",
+    "arti": "Olahraga"
+  },
+  {
+    "kata": "やきゅう",
+    "kanji": "野球",
+    "arti": "Baseball"
+  },
+  {
+    "kata": "ダンス",
+    "kanji": "",
+    "arti": "Dansa"
+  },
+  {
+    "kata": "りょこう",
+    "kanji": "旅行",
+    "arti": "Tamasya"
+  },
+  {
+    "kata": "おんがく",
+    "kanji": "音楽",
+    "arti": "Musik"
+  },
+  {
+    "kata": "うた",
+    "kanji": "歌",
+    "arti": "Lagu"
+  },
+  {
+    "kata": "クラシック",
+    "kanji": "",
+    "arti": "Klasik"
+  },
+  {
+    "kata": "ジャズ",
+    "kanji": "",
+    "arti": "Jaz"
+  },
+  {
+    "kata": "コンサート",
+    "kanji": "",
+    "arti": "Konser"
+  },
+  {
+    "kata": "カラオケ",
+    "kanji": "",
+    "arti": "Karaoke"
+  },
+  {
+    "kata": "かぶき",
+    "kanji": "歌舞伎",
+    "arti": "Kabuki (drama tradisional jepang)"
+  },
+  {
+    "kata": "え",
+    "kanji": "絵",
+    "arti": "Gambar"
+  },
+  {
+    "kata": "じ",
+    "kanji": "字",
+    "arti": "Huruf"
+  },
+  {
+    "kata": "かんじ",
+    "kanji": "漢字",
+    "arti": "Kanji"
+  },
+  {
+    "kata": "ひらがな",
+    "kanji": "",
+    "arti": "Hiragana"
+  },
+  {
+    "kata": "かたかな",
+    "kanji": "",
+    "arti": "Katakana"
+  },
+  {
+    "kata": "ローマじ",
+    "kanji": "",
+    "arti": "Huruf latin"
+  },
+  {
+    "kata": "こまかいおかね",
+    "kanji": "細かいお金",
+    "arti": "Uang kecil, receh"
+  },
+  {
+    "kata": "チケット",
+    "kanji": "",
+    "arti": "Tiket"
+  },
+  {
+    "kata": "じかん",
+    "kanji": "時間",
+    "arti": "Waktu"
+  },
+  {
+    "kata": "ようじ",
+    "kanji": "用事",
+    "arti": "Urusan"
+  },
+  {
+    "kata": "やくそく",
+    "kanji": "約束",
+    "arti": "Janji"
+  },
+  {
+    "kata": "アルバイト",
+    "kanji": "",
+    "arti": "Kerja paruh waktu"
+  },
+  {
+    "kata": "ごしゅじん",
+    "kanji": "ご主人",
+    "arti": "Suami orang lain"
+  },
+  {
+    "kata": "おっと／しゅじん",
+    "kanji": "夫／主人",
+    "arti": "Suami"
+  },
+  {
+    "kata": "おくさん",
+    "kanji": "奥さん",
+    "arti": "Istri orang lain"
+  },
+  {
+    "kata": "つま／かない",
+    "kanji": "妻／家内",
+    "arti": "Istri"
+  },
+  {
+    "kata": "こども",
+    "kanji": "子供",
+    "arti": "Anak"
+  },
+  {
+    "kata": "よく",
+    "kanji": "",
+    "arti": "Dengan baik"
+  },
+  {
+    "kata": "だいたい",
+    "kanji": "",
+    "arti": "Kira-kira"
+  },
+  {
+    "kata": "たくさん",
+    "kanji": "",
+    "arti": "Banyak"
+  },
+  {
+    "kata": "すこし",
+    "kanji": "少し",
+    "arti": "Sedikit"
+  },
+  {
+    "kata": "ぜんぜん",
+    "kanji": "全然",
+    "arti": "Sama sekali"
+  },
+  {
+    "kata": "はやく",
+    "kanji": "早く／速く",
+    "arti": "Dengan Cepat"
+  },
+  {
+    "kata": "～から",
+    "kanji": "",
+    "arti": "Karena"
+  },
+  {
+    "kata": "どうして",
+    "kanji": "",
+    "arti": "Kenapa"
+  },
+  {
+    "kata": "かしてください",
+    "kanji": "貸してください",
+    "arti": "Tolong pinjamkan"
+  },
+  {
+    "kata": "いいですよ",
+    "kanji": "",
+    "arti": "Boleh"
+  },
+  {
+    "kata": "ざんねんです",
+    "kanji": "残念です",
+    "arti": "Sayang sekali"
+  },
+  {
+    "kata": "いっしょにいかがですか",
+    "kanji": "",
+    "arti": "Bagaimana kalau bersama-sama"
+  },
+  {
+    "kata": "～ちょっと。。。。",
+    "kanji": "",
+    "arti": "Maaf, saya tidak bisa"
+  },
+  {
+    "kata": "だめですか",
+    "kanji": "",
+    "arti": "Tidak bisa ya / tidak boleh ya"
+  },
+  {
+    "kata": "またこんどおねがいします",
+    "kanji": "また今度お願いします",
+    "arti": "Maaf lain kali saja"
+  },
+  {
+    "kata": "ポップス",
+    "kanji": "",
+    "arti": "Pop"
+  },
+  {
+    "kata": "ロック",
+    "kanji": "",
+    "arti": "Rock"
+  },
+  {
+    "kata": "ラテン",
+    "kanji": "",
+    "arti": "Musik latin"
+  },
+  {
+    "kata": "みんよう",
+    "kanji": "民謡",
+    "arti": "Musik rakyat / nyanyian daerah"
+  },
+  {
+    "kata": "えんか",
+    "kanji": "演歌",
+    "arti": "Lagu tradisional jepang populer"
+  },
+  {
+    "kata": "ミュージカル",
+    "kanji": "",
+    "arti": "Drama musikal"
+  },
+  {
+    "kata": "オペラ",
+    "kanji": "",
+    "arti": "Opera"
+  },
+  {
+    "kata": "ホラー",
+    "kanji": "",
+    "arti": "Film horor"
+  },
+  {
+    "kata": "アニメ",
+    "kanji": "",
+    "arti": "Film kartun , animasi"
+  },
+  {
+    "kata": "ドキュメンタリー",
+    "kanji": "",
+    "arti": "Film dokumentasi"
+  },
+  {
+    "kata": "れんあい",
+    "kanji": "恋愛",
+    "arti": "Film percintaan"
+  },
+  {
+    "kata": "ミステリー",
+    "kanji": "",
+    "arti": "Film misteri"
+  },
+  {
+    "kata": "ぶんげい",
+    "kanji": "文芸",
+    "arti": "Film kesusastraan"
+  },
+  {
+    "kata": "せんそう",
+    "kanji": "戦争",
+    "arti": "Film peperangan"
+  },
+  {
+    "kata": "アクション",
+    "kanji": "",
+    "arti": "Film action"
+  },
+  {
+    "kata": "きげき",
+    "kanji": "喜劇",
+    "arti": "Film komedi"
+  },
+  {
+    "kata": "ソフトボール",
+    "kanji": "",
+    "arti": "Softball"
+  },
+  {
+    "kata": "サッカー",
+    "kanji": "",
+    "arti": "Sepak bola"
+  },
+  {
+    "kata": "ラグビー",
+    "kanji": "",
+    "arti": "Rugby"
+  },
+  {
+    "kata": "バレーボール",
+    "kanji": "",
+    "arti": "Voli"
+  },
+  {
+    "kata": "テニス",
+    "kanji": "",
+    "arti": "Tenis"
+  },
+  {
+    "kata": "ボウリング",
+    "kanji": "",
+    "arti": "Bowling"
+  },
+  {
+    "kata": "スキー",
+    "kanji": "",
+    "arti": "Sky"
+  },
+  {
+    "kata": "スケート",
+    "kanji": "",
+    "arti": "Skate"
+  },
+  {
+    "kata": "たっきゅう／ピンポン",
+    "kanji": "卓球",
+    "arti": "Pingpong"
+  },
+  {
+    "kata": "すもう",
+    "kanji": "相撲",
+    "arti": "Sumo"
+  },
+  {
+    "kata": "じゅうどう",
+    "kanji": "柔道",
+    "arti": "Judo"
+  },
+  {
+    "kata": "けんどう",
+    "kanji": "剣道",
+    "arti": "Kendo"
+  },
+  {
+    "kata": "すいえい",
+    "kanji": "水泳",
+    "arti": "Renang"
+  }
+]

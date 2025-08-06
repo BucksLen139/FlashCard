@@ -1,0 +1,227 @@
+[
+  {
+    "kata": "ふえます",
+    "kanji": "増えます",
+    "arti": "Meningkat"
+  },
+  {
+    "kata": "へります",
+    "kanji": "減ります",
+    "arti": "Menurun"
+  },
+  {
+    "kata": "あがります",
+    "kanji": "上がります",
+    "arti": "Naik"
+  },
+  {
+    "kata": "さがります",
+    "kanji": "下がります",
+    "arti": "Turun"
+  },
+  {
+    "kata": "きれます",
+    "kanji": "切れます",
+    "arti": "Putus"
+  },
+  {
+    "kata": "とれます",
+    "kanji": "",
+    "arti": "Lepas"
+  },
+  {
+    "kata": "おちます",
+    "kanji": "落ちます",
+    "arti": "Jatuh"
+  },
+  {
+    "kata": "なくなります",
+    "kanji": "",
+    "arti": "Habis"
+  },
+  {
+    "kata": "じょうぶな",
+    "kanji": "丈夫な",
+    "arti": "Kuat, sehat"
+  },
+  {
+    "kata": "へんな",
+    "kanji": "変な",
+    "arti": "Aneh"
+  },
+  {
+    "kata": "しあわせな",
+    "kanji": "幸せな",
+    "arti": "Bahagia"
+  },
+  {
+    "kata": "うまい",
+    "kanji": "",
+    "arti": "Enak, ahli dalam"
+  },
+  {
+    "kata": "まずい",
+    "kanji": "",
+    "arti": "Tidak enak"
+  },
+  {
+    "kata": "つまらない",
+    "kanji": "",
+    "arti": "Bosan, tidak menarik"
+  },
+  {
+    "kata": "ガソリン",
+    "kanji": "",
+    "arti": "Bensin"
+  },
+  {
+    "kata": "ひ",
+    "kanji": "火",
+    "arti": "Api"
+  },
+  {
+    "kata": "だんぼう",
+    "kanji": "暖房",
+    "arti": "Pemanas"
+  },
+  {
+    "kata": "れいぼう",
+    "kanji": "冷房",
+    "arti": "AC"
+  },
+  {
+    "kata": "センス",
+    "kanji": "",
+    "arti": "Selera (punya selera pakaian)"
+  },
+  {
+    "kata": "いまにも",
+    "kanji": "今にも",
+    "arti": "Sekarangpun"
+  },
+  {
+    "kata": "かいいん",
+    "kanji": "会員",
+    "arti": "Anggota"
+  },
+  {
+    "kata": "てきとうな",
+    "kanji": "適当な",
+    "arti": "Cocok"
+  },
+  {
+    "kata": "ねんれい",
+    "kanji": "年齢",
+    "arti": "Umur"
+  },
+  {
+    "kata": "しゅうにゅう",
+    "kanji": "収入",
+    "arti": "Pendapatan, penghasilan"
+  },
+  {
+    "kata": "ぴったり",
+    "kanji": "",
+    "arti": "Pas sekali"
+  },
+  {
+    "kata": "そのうえ",
+    "kanji": "",
+    "arti": "Lagi pula"
+  },
+  {
+    "kata": "～といいます",
+    "kanji": "",
+    "arti": "Bernama -"
+  },
+  {
+    "kata": "ばら",
+    "kanji": "",
+    "arti": "Bunga mawar"
+  },
+  {
+    "kata": "ドライブ",
+    "kanji": "",
+    "arti": "Bepergian naik mobil"
+  },
+  {
+    "kata": "あかるい",
+    "kanji": "明るい",
+    "arti": "Ceria"
+  },
+  {
+    "kata": "くらい",
+    "kanji": "暗い",
+    "arti": "Muram"
+  },
+  {
+    "kata": "かっぱつな",
+    "kanji": "活発な",
+    "arti": "Aktif"
+  },
+  {
+    "kata": "せいじつな",
+    "kanji": "誠実な",
+    "arti": "Tulus"
+  },
+  {
+    "kata": "わがままな",
+    "kanji": "",
+    "arti": "Egois"
+  },
+  {
+    "kata": "つめたい",
+    "kanji": "冷たい",
+    "arti": "Kaku, dingin"
+  },
+  {
+    "kata": "きびしい",
+    "kanji": "厳しい",
+    "arti": "Keras, disiplin"
+  },
+  {
+    "kata": "きがながい",
+    "kanji": "気が長い",
+    "arti": "Penyabar"
+  },
+  {
+    "kata": "きがみじかい",
+    "kanji": "気が短い",
+    "arti": "Cepat marah, tidak sabar"
+  },
+  {
+    "kata": "がんこな",
+    "kanji": "頑固な",
+    "arti": "Keras kepala"
+  },
+  {
+    "kata": "すなおな",
+    "kanji": "素直な",
+    "arti": "Penurut"
+  },
+  {
+    "kata": "きがつよい",
+    "kanji": "気が強い",
+    "arti": "Berkemauan keras"
+  },
+  {
+    "kata": "きがよわい",
+    "kanji": "気が弱い",
+    "arti": "Penakut, berjiwa lemah"
+  },
+  {
+    "kata": "いじわるな",
+    "kanji": "意地悪な",
+    "arti": "Jahat"
+  },
+  {
+    "kata": "かちきな",
+    "kanji": "勝気な",
+    "arti": "Tidak mau kalah"
+  },
+  {
+    "kata": "しんけいしつな",
+    "kanji": "神経質な",
+    "arti": "Penggugup, mudah gelisah"
+  }
+]

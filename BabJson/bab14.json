@@ -1,0 +1,357 @@
+[
+  {
+    "kata": "つけます",
+    "kanji": "",
+    "arti": "Menyalakan, memasang, menghidupkan"
+  },
+  {
+    "kata": "けします",
+    "kanji": "消します",
+    "arti": "Mematikan, memadamkan"
+  },
+  {
+    "kata": "あけます",
+    "kanji": "開けます",
+    "arti": "Membuka"
+  },
+  {
+    "kata": "しめます",
+    "kanji": "閉めます",
+    "arti": "Menutup"
+  },
+  {
+    "kata": "いそぎます",
+    "kanji": "急ぎます",
+    "arti": "Buru-buru"
+  },
+  {
+    "kata": "まちます",
+    "kanji": "待ちます",
+    "arti": "Menunggu"
+  },
+  {
+    "kata": "もちます",
+    "kanji": "持ちます",
+    "arti": "Membawa"
+  },
+  {
+    "kata": "とります",
+    "kanji": "取ります",
+    "arti": "Mengambil"
+  },
+  {
+    "kata": "てつだいます",
+    "kanji": "手伝います",
+    "arti": "Membantu"
+  },
+  {
+    "kata": "よびます",
+    "kanji": "呼びます",
+    "arti": "Memanggil"
+  },
+  {
+    "kata": "はなします",
+    "kanji": "話します",
+    "arti": "Berbicara"
+  },
+  {
+    "kata": "つかいます",
+    "kanji": "使います",
+    "arti": "Memakai"
+  },
+  {
+    "kata": "とめます",
+    "kanji": "止めます",
+    "arti": "Menghentikan"
+  },
+  {
+    "kata": "みせます",
+    "kanji": "見せます",
+    "arti": "Memperlihatkan"
+  },
+  {
+    "kata": "おしえます",
+    "kanji": "教えます",
+    "arti": "Memberitahu"
+  },
+  {
+    "kata": "すわります",
+    "kanji": "座ります",
+    "arti": "Duduk"
+  },
+  {
+    "kata": "たちます",
+    "kanji": "立ちます",
+    "arti": "Berdiri"
+  },
+  {
+    "kata": "はいります",
+    "kanji": "入ります",
+    "arti": "Masuk"
+  },
+  {
+    "kata": "でます",
+    "kanji": "出ます",
+    "arti": "Keluar"
+  },
+  {
+    "kata": "ふります",
+    "kanji": "降ります",
+    "arti": "Turun hujan"
+  },
+  {
+    "kata": "コピーします",
+    "kanji": "",
+    "arti": "Memfotocopy"
+  },
+  {
+    "kata": "でんき",
+    "kanji": "電気",
+    "arti": "Listrik, lampu"
+  },
+  {
+    "kata": "エアコン",
+    "kanji": "",
+    "arti": "AC"
+  },
+  {
+    "kata": "パスポート",
+    "kanji": "",
+    "arti": "Paspor"
+  },
+  {
+    "kata": "なまえ",
+    "kanji": "名前",
+    "arti": "Nama"
+  },
+  {
+    "kata": "じゅうしょ",
+    "kanji": "住所",
+    "arti": "Alamat"
+  },
+  {
+    "kata": "ちず",
+    "kanji": "地図",
+    "arti": "Peta"
+  },
+  {
+    "kata": "しお",
+    "kanji": "塩",
+    "arti": "Garam"
+  },
+  {
+    "kata": "さとう",
+    "kanji": "佐藤",
+    "arti": "Gula"
+  },
+  {
+    "kata": "もんだい",
+    "kanji": "問題",
+    "arti": "Masalah, soal"
+  },
+  {
+    "kata": "こたえ",
+    "kanji": "答え",
+    "arti": "Jawaban"
+  },
+  {
+    "kata": "よみかた",
+    "kanji": "読み方",
+    "arti": "Cara membaca"
+  },
+  {
+    "kata": "～かた",
+    "kanji": "～方",
+    "arti": "Cara~"
+  },
+  {
+    "kata": "まっすぐ",
+    "kanji": "",
+    "arti": "Lurus"
+  },
+  {
+    "kata": "ゆっくり",
+    "kanji": "",
+    "arti": "Pelan-pelan, istirahat dengan baik"
+  },
+  {
+    "kata": "すぐ",
+    "kanji": "",
+    "arti": "Segera, langsung"
+  },
+  {
+    "kata": "また",
+    "kanji": "",
+    "arti": "Lagi"
+  },
+  {
+    "kata": "あとで",
+    "kanji": "",
+    "arti": "Nanti"
+  },
+  {
+    "kata": "もうすこし",
+    "kanji": "もう少し",
+    "arti": "Sedikit lagi"
+  },
+  {
+    "kata": "もう～",
+    "kanji": "",
+    "arti": "~lagi"
+  },
+  {
+    "kata": "さあ",
+    "kanji": "",
+    "arti": "Mari"
+  },
+  {
+    "kata": "あれ？",
+    "kanji": "",
+    "arti": "Ah (saat heran atau kaget)"
+  },
+  {
+    "kata": "これでおねがいします",
+    "kanji": "これでお願いします",
+    "arti": "Minta dengan ini"
+  },
+  {
+    "kata": "おつり",
+    "kanji": "お釣り",
+    "arti": "Kembalian"
+  },
+  {
+    "kata": "きっぷうりば",
+    "kanji": "切符売り場",
+    "arti": "Loket penjualan karcis"
+  },
+  {
+    "kata": "じどうけんばいき",
+    "kanji": "自動券売機",
+    "arti": "Mesin karcis otomatis"
+  },
+  {
+    "kata": "せいさんき",
+    "kanji": "精算機",
+    "arti": "Alat penghitung otomatis"
+  },
+  {
+    "kata": "かいさつぐち",
+    "kanji": "改札口",
+    "arti": "Pintu pemeriksaan karcis"
+  },
+  {
+    "kata": "でぐち",
+    "kanji": "出口",
+    "arti": "Pintu keluar"
+  },
+  {
+    "kata": "いりぐち",
+    "kanji": "入口",
+    "arti": "Pintu masuk"
+  },
+  {
+    "kata": "ひがしぐち",
+    "kanji": "東口",
+    "arti": "Pintu timur"
+  },
+  {
+    "kata": "にしぐち",
+    "kanji": "西口",
+    "arti": "Pintu barat"
+  },
+  {
+    "kata": "みなみぐち",
+    "kanji": "南口",
+    "arti": "Pintu selatan"
+  },
+  {
+    "kata": "きたぐち",
+    "kanji": "北口",
+    "arti": "Pintu utara"
+  },
+  {
+    "kata": "ちゅうおうぐち",
+    "kanji": "中央口",
+    "arti": "Pintu tengah"
+  },
+  {
+    "kata": "プラットホーム",
+    "kanji": "",
+    "arti": "Peron"
+  },
+  {
+    "kata": "ばいてん",
+    "kanji": "売店",
+    "arti": "Kios, kedai"
+  },
+  {
+    "kata": "コインロッカー",
+    "kanji": "",
+    "arti": "Loker"
+  },
+  {
+    "kata": "タクシーのりば",
+    "kanji": "",
+    "arti": "Tempat naik taksi"
+  },
+  {
+    "kata": "バスターミナル",
+    "kanji": "",
+    "arti": "Terminal bis"
+  },
+  {
+    "kata": "バスてい",
+    "kanji": "バス停",
+    "arti": "Halte bis"
+  },
+  {
+    "kata": "かいそく",
+    "kanji": "快速",
+    "arti": "Kereta cepat yang lewat pinggir kota"
+  },
+  {
+    "kata": "じゅんきゅう",
+    "kanji": "準急",
+    "arti": "Kereta semi cepat"
+  },
+  {
+    "kata": "じこくひょう",
+    "kanji": "時刻表",
+    "arti": "Jadwal keberangkatan bis,kereta dll"
+  },
+  {
+    "kata": "～はつ",
+    "kanji": "～発",
+    "arti": "Berangkat dari / berangkat pukul"
+  },
+  {
+    "kata": "～ちゃく",
+    "kanji": "～着",
+    "arti": "Berangkat ke / tiba pukul"
+  },
+  {
+    "kata": "とうきょういき",
+    "kanji": "東京行き",
+    "arti": "Tujuan tokyo"
+  },
+  {
+    "kata": "ていきけん",
+    "kanji": "定期券",
+    "arti": "Kartu langganan berjangka"
+  },
+  {
+    "kata": "かいすうけん",
+    "kanji": "回数券",
+    "arti": "Karcis kupon"
+  },
+  {
+    "kata": "かたみち",
+    "kanji": "片道",
+    "arti": "Sekali jalan"
+  },
+  {
+    "kata": "おうふく",
+    "kanji": "往復",
+    "arti": "Pulang pergi"
+  }
+]

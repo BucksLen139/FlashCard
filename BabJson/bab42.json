@@ -1,0 +1,387 @@
+[
+  {
+    "kata": "つつみます",
+    "kanji": "包みます",
+    "arti": "Membungkus"
+  },
+  {
+    "kata": "わかします",
+    "kanji": "沸かします",
+    "arti": "Merebus"
+  },
+  {
+    "kata": "まぜます",
+    "kanji": "混ぜます",
+    "arti": "Mencampur"
+  },
+  {
+    "kata": "けいさんします",
+    "kanji": "計算します",
+    "arti": "Menghitung"
+  },
+  {
+    "kata": "あつい",
+    "kanji": "厚い",
+    "arti": "Tebal"
+  },
+  {
+    "kata": "うすい",
+    "kanji": "薄い",
+    "arti": "Tipis"
+  },
+  {
+    "kata": "べんごし",
+    "kanji": "弁護士",
+    "arti": "Pengacara"
+  },
+  {
+    "kata": "おんがくか",
+    "kanji": "音楽家",
+    "arti": "Ahli musik, pemusik"
+  },
+  {
+    "kata": "きょういく",
+    "kanji": "教育",
+    "arti": "Pendidikan"
+  },
+  {
+    "kata": "れきし",
+    "kanji": "歴史",
+    "arti": "Sejarah"
+  },
+  {
+    "kata": "ぶんか",
+    "kanji": "文化",
+    "arti": "Kebudayaan"
+  },
+  {
+    "kata": "しゃかい",
+    "kanji": "社会",
+    "arti": "Masyarakat"
+  },
+  {
+    "kata": "ほうりつ",
+    "kanji": "法律",
+    "arti": "Hukum"
+  },
+  {
+    "kata": "せんそう",
+    "kanji": "戦争",
+    "arti": "Perang"
+  },
+  {
+    "kata": "へいわ",
+    "kanji": "平和",
+    "arti": "Damai"
+  },
+  {
+    "kata": "もくてき",
+    "kanji": "目的",
+    "arti": "Tujuan,makud"
+  },
+  {
+    "kata": "あんぜん",
+    "kanji": "安全",
+    "arti": "Keselamatan, keamanan"
+  },
+  {
+    "kata": "ろんぶん",
+    "kanji": "論文",
+    "arti": "Tesis, skripsi"
+  },
+  {
+    "kata": "かんけい",
+    "kanji": "関係",
+    "arti": "Hubungan"
+  },
+  {
+    "kata": "ミキサー",
+    "kanji": "",
+    "arti": "Blender"
+  },
+  {
+    "kata": "やかん",
+    "kanji": "",
+    "arti": "Ceret, teko"
+  },
+  {
+    "kata": "せんぬき",
+    "kanji": "栓抜き",
+    "arti": "Pembuka tutup botol"
+  },
+  {
+    "kata": "かんきり",
+    "kanji": "缶切り",
+    "arti": "Pembuka kaleng"
+  },
+  {
+    "kata": "かんづめ",
+    "kanji": "缶詰",
+    "arti": "Makanan kaleng"
+  },
+  {
+    "kata": "ふろしき",
+    "kanji": "",
+    "arti": "Kain pembungkus untuk membawa barang"
+  },
+  {
+    "kata": "そろばん",
+    "kanji": "",
+    "arti": "Alat hitung cina, sempoa"
+  },
+  {
+    "kata": "たいおんけい",
+    "kanji": "体温計",
+    "arti": "Termometer"
+  },
+  {
+    "kata": "ざいりょう",
+    "kanji": "材料",
+    "arti": "Bahan-bahan"
+  },
+  {
+    "kata": "いし",
+    "kanji": "石",
+    "arti": "Batu"
+  },
+  {
+    "kata": "ピラミッド",
+    "kanji": "",
+    "arti": "Piramida"
+  },
+  {
+    "kata": "データ",
+    "kanji": "",
+    "arti": "Data"
+  },
+  {
+    "kata": "ファイル",
+    "kanji": "",
+    "arti": "File"
+  },
+  {
+    "kata": "なぜ",
+    "kanji": "",
+    "arti": "Mengapa, kenapa?"
+  },
+  {
+    "kata": "こくれん",
+    "kanji": "国連",
+    "arti": "Negara kesatuan"
+  },
+  {
+    "kata": "ローン",
+    "kanji": "",
+    "arti": "Kredit"
+  },
+  {
+    "kata": "セット",
+    "kanji": "",
+    "arti": "Set"
+  },
+  {
+    "kata": "あと",
+    "kanji": "",
+    "arti": "Sisa"
+  },
+  {
+    "kata": "カップラーメン",
+    "kanji": "",
+    "arti": "Mie instan gelas"
+  },
+  {
+    "kata": "インスタントラーメン",
+    "kanji": "",
+    "arti": "Mie instan"
+  },
+  {
+    "kata": "なべ",
+    "kanji": "",
+    "arti": "Panci"
+  },
+  {
+    "kata": "どんぶり",
+    "kanji": "",
+    "arti": "Mangkok besar"
+  },
+  {
+    "kata": "しょくひん",
+    "kanji": "食品",
+    "arti": "Makanan"
+  },
+  {
+    "kata": "ちょうさ",
+    "kanji": "調査",
+    "arti": "Penyelidikan"
+  },
+  {
+    "kata": "カップ",
+    "kanji": "",
+    "arti": "Gelas"
+  },
+  {
+    "kata": "～のかわりに",
+    "kanji": "～の代わりに",
+    "arti": "Pengganti -"
+  },
+  {
+    "kata": "とじる",
+    "kanji": "",
+    "arti": "Menjilid"
+  },
+  {
+    "kata": "ホッチキス",
+    "kanji": "",
+    "arti": "Hekter/stapler"
+  },
+  {
+    "kata": "はさむ",
+    "kanji": "",
+    "arti": "Menjepit"
+  },
+  {
+    "kata": "クリップ",
+    "kanji": "",
+    "arti": "Klip"
+  },
+  {
+    "kata": "とめる",
+    "kanji": "留める",
+    "arti": "Menyematkan"
+  },
+  {
+    "kata": "がびょう／おしピン",
+    "kanji": "画びょう／押しピン",
+    "arti": "Paku payung"
+  },
+  {
+    "kata": "きる",
+    "kanji": "切る",
+    "arti": "Memotong"
+  },
+  {
+    "kata": "カッター",
+    "kanji": "",
+    "arti": "Cutter"
+  },
+  {
+    "kata": "はさみ",
+    "kanji": "鋏",
+    "arti": "Gunting"
+  },
+  {
+    "kata": "はる",
+    "kanji": "",
+    "arti": "Menempelkan"
+  },
+  {
+    "kata": "セロテープ",
+    "kanji": "",
+    "arti": "Selotip"
+  },
+  {
+    "kata": "ガムテープ",
+    "kanji": "",
+    "arti": "Selotip kertas"
+  },
+  {
+    "kata": "のり",
+    "kanji": "",
+    "arti": "Lem"
+  },
+  {
+    "kata": "けずる",
+    "kanji": "削る",
+    "arti": "Meruncingkan"
+  },
+  {
+    "kata": "えんぴつけずり",
+    "kanji": "鉛筆削り",
+    "arti": "Peruncing pensil"
+  },
+  {
+    "kata": "ファイルする",
+    "kanji": "",
+    "arti": "Mengarsipkan"
+  },
+  {
+    "kata": "けす",
+    "kanji": "消す",
+    "arti": "Menghapus"
+  },
+  {
+    "kata": "けしゴム",
+    "kanji": "",
+    "arti": "Penghapus karet"
+  },
+  {
+    "kata": "しゅうせいえき",
+    "kanji": "修正液",
+    "arti": "Tip ex"
+  },
+  {
+    "kata": "パンチ",
+    "kanji": "",
+    "arti": "Alat pelubang kertas"
+  },
+  {
+    "kata": "あなをあける",
+    "kanji": "穴をあける",
+    "arti": "Melubangi"
+  },
+  {
+    "kata": "けいさんする",
+    "kanji": "計算する",
+    "arti": "Menghitung"
+  },
+  {
+    "kata": "でんたく",
+    "kanji": "電卓",
+    "arti": "Kalkulator"
+  },
+  {
+    "kata": "のこぎり",
+    "kanji": "",
+    "arti": "Gergaji"
+  },
+  {
+    "kata": "くぎをうつ",
+    "kanji": "くぎを打つ",
+    "arti": "Memaku"
+  },
+  {
+    "kata": "かなづち",
+    "kanji": "金づち",
+    "arti": "Palu besi"
+  },
+  {
+    "kata": "せんをひく",
+    "kanji": "線を引く",
+    "arti": "Membuat garis"
+  },
+  {
+    "kata": "じょうぎ",
+    "kanji": "定規",
+    "arti": "Penggaris"
+  },
+  {
+    "kata": "ものさし",
+    "kanji": "",
+    "arti": "Penggaris"
+  },
+  {
+    "kata": "ペンチ",
+    "kanji": "",
+    "arti": "Tang"
+  },
+  {
+    "kata": "ねじをしめる",
+    "kanji": "ねじを締める",
+    "arti": "Memasang sekrup"
+  },
+  {
+    "kata": "ゆるめる",
+    "kanji": "緩める",
+    "arti": "Melonggarkan"
+  }
+]

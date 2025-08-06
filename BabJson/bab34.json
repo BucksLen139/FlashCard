@@ -1,0 +1,447 @@
+[
+  {
+    "kata": "みがきます（を）",
+    "kanji": "磨きます",
+    "arti": "Menggosok (gigi)"
+  },
+  {
+    "kata": "くみたてます",
+    "kanji": "組み立てます",
+    "arti": "Merakit"
+  },
+  {
+    "kata": "おります",
+    "kanji": "折ります",
+    "arti": "Melipat,mematahkan"
+  },
+  {
+    "kata": "きがつきます（に）",
+    "kanji": "気がつきます",
+    "arti": "Menyadari"
+  },
+  {
+    "kata": "つけます",
+    "kanji": "",
+    "arti": "Membubuhi"
+  },
+  {
+    "kata": "みつかります（が）",
+    "kanji": "見つかります",
+    "arti": "Ketemu,ditemukan"
+  },
+  {
+    "kata": "します（を）",
+    "kanji": "",
+    "arti": "Memakai (aksesoris)"
+  },
+  {
+    "kata": "しつもんします",
+    "kanji": "質問します",
+    "arti": "Bertanya"
+  },
+  {
+    "kata": "ほそい",
+    "kanji": "細い",
+    "arti": "Tipis"
+  },
+  {
+    "kata": "ふとい",
+    "kanji": "太い",
+    "arti": "Tebal"
+  },
+  {
+    "kata": "ぼんおどり",
+    "kanji": "盆踊り",
+    "arti": "Tarian pada festifal bon"
+  },
+  {
+    "kata": "スポーツクラブ",
+    "kanji": "",
+    "arti": "Klup olahraga"
+  },
+  {
+    "kata": "かぐ",
+    "kanji": "家具",
+    "arti": "Perabot rumah tangga"
+  },
+  {
+    "kata": "キー",
+    "kanji": "",
+    "arti": "Tombol jari, tuts"
+  },
+  {
+    "kata": "シートベルト",
+    "kanji": "",
+    "arti": "Sabuk pengaman"
+  },
+  {
+    "kata": "せつめいしょ",
+    "kanji": "説明書",
+    "arti": "Lembaran/buku petunjuk"
+  },
+  {
+    "kata": "ず",
+    "kanji": "図",
+    "arti": "Gambar"
+  },
+  {
+    "kata": "せん",
+    "kanji": "線",
+    "arti": "Garis"
+  },
+  {
+    "kata": "やじるし",
+    "kanji": "矢印",
+    "arti": "Tanda panah"
+  },
+  {
+    "kata": "くろ",
+    "kanji": "黒",
+    "arti": "Hitam"
+  },
+  {
+    "kata": "しろ",
+    "kanji": "白",
+    "arti": "Putih"
+  },
+  {
+    "kata": "あか",
+    "kanji": "赤",
+    "arti": "Merah"
+  },
+  {
+    "kata": "あお",
+    "kanji": "青",
+    "arti": "Biru"
+  },
+  {
+    "kata": "こん",
+    "kanji": "紺",
+    "arti": "Biru tua"
+  },
+  {
+    "kata": "きいろ",
+    "kanji": "黄色",
+    "arti": "Kuning"
+  },
+  {
+    "kata": "ちゃいろ",
+    "kanji": "茶色",
+    "arti": "Coklat"
+  },
+  {
+    "kata": "しょうゆ",
+    "kanji": "",
+    "arti": "Kecap asin jepang"
+  },
+  {
+    "kata": "ソース",
+    "kanji": "",
+    "arti": "Saus"
+  },
+  {
+    "kata": "～か～",
+    "kanji": "",
+    "arti": "Atau"
+  },
+  {
+    "kata": "ゆうべ",
+    "kanji": "昨夜",
+    "arti": "Tadi malam"
+  },
+  {
+    "kata": "さっき",
+    "kanji": "",
+    "arti": "Tadi"
+  },
+  {
+    "kata": "さどう",
+    "kanji": "茶道",
+    "arti": "Upacara minum teh"
+  },
+  {
+    "kata": "おちゃをたてます",
+    "kanji": "お茶をたてます",
+    "arti": "Membuat teh jepang"
+  },
+  {
+    "kata": "さきに",
+    "kanji": "先に",
+    "arti": "Terlebih dahulu, duluan"
+  },
+  {
+    "kata": "のせます",
+    "kanji": "載せます",
+    "arti": "Menaruh"
+  },
+  {
+    "kata": "これでいいですか",
+    "kanji": "",
+    "arti": "Ini sudah benarkan ?"
+  },
+  {
+    "kata": "にがい",
+    "kanji": "苦い",
+    "arti": "Pahit"
+  },
+  {
+    "kata": "おやこどんぶり",
+    "kanji": "親子どんぶり",
+    "arti": "Nasi yang atasanya daging ayam dan telur"
+  },
+  {
+    "kata": "ざいりょう",
+    "kanji": "材料",
+    "arti": "Bahan,material"
+  },
+  {
+    "kata": "～ぶん",
+    "kanji": "～分",
+    "arti": "Bagian, jatah (untuk kwantitas)"
+  },
+  {
+    "kata": "とりにく",
+    "kanji": "鶏肉",
+    "arti": "Daging ayam"
+  },
+  {
+    "kata": "～グラム",
+    "kanji": "",
+    "arti": "Gram"
+  },
+  {
+    "kata": "～こ",
+    "kanji": "～個",
+    "arti": "～Buah (benda yang kecil)"
+  },
+  {
+    "kata": "たまねぎ",
+    "kanji": "",
+    "arti": "Bawang bombai"
+  },
+  {
+    "kata": "よんぶんのいち",
+    "kanji": "",
+    "arti": "Seperempat, satu per empat"
+  },
+  {
+    "kata": "ちょうみりょう",
+    "kanji": "調味料",
+    "arti": "Bumbu masak"
+  },
+  {
+    "kata": "なべ",
+    "kanji": "",
+    "arti": "Panci"
+  },
+  {
+    "kata": "ひ",
+    "kanji": "✐",
+    "arti": "Api"
+  },
+  {
+    "kata": "ひにかけます",
+    "kanji": "",
+    "arti": "Meletakkan di atas api"
+  },
+  {
+    "kata": "どんぶり",
+    "kanji": "",
+    "arti": "Mangkok besar"
+  },
+  {
+    "kata": "にる",
+    "kanji": "煮る",
+    "arti": "Merebus"
+  },
+  {
+    "kata": "やく",
+    "kanji": "焼く",
+    "arti": "Memanggang, membakar"
+  },
+  {
+    "kata": "あげる",
+    "kanji": "揚げる",
+    "arti": "Menggoreng"
+  },
+  {
+    "kata": "いためる",
+    "kanji": "",
+    "arti": "Menumis"
+  },
+  {
+    "kata": "ゆでる",
+    "kanji": "",
+    "arti": "Merebus"
+  },
+  {
+    "kata": "むす",
+    "kanji": "蒸す",
+    "arti": "Mengukus"
+  },
+  {
+    "kata": "たく",
+    "kanji": "炊く",
+    "arti": "Menanak (nasi)"
+  },
+  {
+    "kata": "むく",
+    "kanji": "",
+    "arti": "Mengupas"
+  },
+  {
+    "kata": "きざむ",
+    "kanji": "刻む",
+    "arti": "Mencincang"
+  },
+  {
+    "kata": "かきまぜる",
+    "kanji": "かき混ぜる",
+    "arti": "Mengaduk"
+  },
+  {
+    "kata": "す",
+    "kanji": "酢",
+    "arti": "Cuka"
+  },
+  {
+    "kata": "みそ",
+    "kanji": "",
+    "arti": "Miso (tauco jepang)"
+  },
+  {
+    "kata": "あぶら",
+    "kanji": "油",
+    "arti": "Minyak"
+  },
+  {
+    "kata": "マヨネーズ",
+    "kanji": "",
+    "arti": "Mayones"
+  },
+  {
+    "kata": "ケチャップ",
+    "kanji": "",
+    "arti": "Saus tomat"
+  },
+  {
+    "kata": "からし（マスタード）",
+    "kanji": "",
+    "arti": "Mustard"
+  },
+  {
+    "kata": "こしょう",
+    "kanji": "",
+    "arti": "Merica"
+  },
+  {
+    "kata": "とうがらし",
+    "kanji": "",
+    "arti": "Cabe merah"
+  },
+  {
+    "kata": "わさび",
+    "kanji": "",
+    "arti": "Wasabi"
+  },
+  {
+    "kata": "しょうが",
+    "kanji": "",
+    "arti": "Jahe"
+  },
+  {
+    "kata": "カレーこ",
+    "kanji": "カレー粉",
+    "arti": "Tepung kari"
+  },
+  {
+    "kata": "だいどころようひん",
+    "kanji": "台所用品",
+    "arti": "Perabot dapur"
+  },
+  {
+    "kata": "やかん",
+    "kanji": "",
+    "arti": "Ceret, teko"
+  },
+  {
+    "kata": "ふた",
+    "kanji": "",
+    "arti": "Tutup gelas,panci,dll"
+  },
+  {
+    "kata": "おたま",
+    "kanji": "",
+    "arti": "Sendok sayur"
+  },
+  {
+    "kata": "まないた",
+    "kanji": "まな板",
+    "arti": "Talenan"
+  },
+  {
+    "kata": "ほうちょう",
+    "kanji": "包丁",
+    "arti": "Pisau dapur"
+  },
+  {
+    "kata": "ふきん",
+    "kanji": "",
+    "arti": "Kain lap dapur"
+  },
+  {
+    "kata": "フライパン",
+    "kanji": "",
+    "arti": "Wajan"
+  },
+  {
+    "kata": "でんしオープンレンジ",
+    "kanji": "",
+    "arti": "Oven microwave"
+  },
+  {
+    "kata": "すいはんき",
+    "kanji": "炊飯器",
+    "arti": "Rice cooker"
+  },
+  {
+    "kata": "しゃもじ",
+    "kanji": "",
+    "arti": "Sendok nasi"
+  },
+  {
+    "kata": "かんきり",
+    "kanji": "缶切り",
+    "arti": "Pembuka kaleng"
+  },
+  {
+    "kata": "せんぬき",
+    "kanji": "栓抜き",
+    "arti": "Pembuka botol"
+  },
+  {
+    "kata": "ざる",
+    "kanji": "",
+    "arti": "Saringan bambu"
+  },
+  {
+    "kata": "ポット",
+    "kanji": "",
+    "arti": "Termos"
+  },
+  {
+    "kata": "ガスだい",
+    "kanji": "ガス台",
+    "arti": "Kompor gas"
+  },
+  {
+    "kata": "ながしだい",
+    "kanji": "流し台",
+    "arti": "Bak untuk cuci piring"
+  },
+  {
+    "kata": "かんきせん",
+    "kanji": "換気扇",
+    "arti": "Kipas ventilasi"
+  }
+]

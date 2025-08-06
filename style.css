@@ -1,0 +1,480 @@
+/* GENERAL RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", sans-serif;
+  background-color: #e6f2ff;
+  color: #333;
+  min-height: 100vh;
+}
+
+/* NAVBAR */
+nav.navbar {
+  background-color: #ffffff;
+  padding: 1rem 2rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav.navbar h1 {
+  font-size: 1.5rem;
+  color: #007acc;
+}
+
+nav.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+
+nav.navbar ul li a {
+  text-decoration: none;
+  color: #007acc;
+  font-weight: 500;
+}
+
+/* CONTAINER */
+.container {
+  padding: 2rem;
+  max-width: 900px;
+  margin: auto;
+  text-align: center;
+}
+
+/* FLASHCARD AREA */
+.flashcard-area {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 2rem auto;
+}
+
+.flashcard-wrapper {
+  perspective: 1000px;
+}
+
+.flashcard {
+  width: 360px;
+  height: 250px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+  transform-style: preserve-3d;
+  transition: transform 0.6s;
+  position: relative;
+  cursor: pointer;
+}
+
+.flashcard.flipped {
+  transform: rotateY(180deg);
+}
+
+.flashcard .front,
+.flashcard .back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  padding: 1.5rem;
+  backface-visibility: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.8rem;
+  border-radius: 12px;
+  word-break: break-word;
+  overflow-wrap: break-word;
+  line-height: 1.5;
+  text-align: center;
+  color: #333;
+}
+
+.flashcard .back {
+  transform: rotateY(180deg);
+  background-color: #f0f8ff;
+}
+
+.flashcard .front {
+  background-color: #ffffff;
+}
+
+.hiragana {
+  font-size: clamp(1.6rem, 5vw, 2.5rem);
+  font-weight: bold;
+}
+
+.kanji {
+  font-size: 1.2rem;
+  color: black;
+  margin-top: 0.5rem;
+}
+
+.meaning {
+  font-size: 1.8rem;
+  font-weight: 500;
+  text-align: center;
+}
+
+/* BUTTONS */
+.card-controls,
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin-top: 1.5rem;
+}
+
+.nav-btn,
+button {
+  padding: 0.6rem 1.2rem;
+  font-size: 1rem;
+  border: none;
+  border-radius: 6px;
+  background-color: #007acc;
+  color: white;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+button:hover,
+.nav-btn:hover {
+  background-color: #005fa3;
+}
+
+#progress,
+#counter {
+  font-weight: 600;
+  font-size: 1rem;
+  color: #007acc;
+  margin: 0.5rem 0;
+}
+
+/* PROGRESS BAR */
+.progress-bar {
+  height: 10px;
+  background: #ddd;
+  border-radius: 8px;
+  overflow: hidden;
+  width: 100%;
+  max-width: 360px;
+  margin: 0.5rem auto 1rem;
+}
+
+#bar {
+  height: 10px;
+  background: #007acc;
+  width: 0%;
+  transition: width 0.3s ease;
+}
+
+/* LATIHAN FORM */
+.latihan-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  align-items: center;
+  margin-top: 2rem;
+}
+
+.form-section {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.form-section label {
+  background-color: #ffffff;
+  padding: 0.8rem 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  font-weight: 500;
+}
+
+.form-section input[type="checkbox"] {
+  display: none;
+}
+
+.form-section input[type="checkbox"]:checked + label,
+.form-section label:hover {
+  background-color: #007acc;
+  color: #ffffff;
+}
+
+/* LATIHAN QUIZ */
+.quiz-box {
+  background: #ffffff;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  margin-top: 2rem;
+}
+
+.quiz-options {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin: 1rem 0;
+}
+
+.option-btn {
+  padding: 0.8rem 1rem;
+  border: 1px solid #007acc;
+  background: #f5fbff;
+  color: #007acc;
+  font-size: 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.option-btn:hover {
+  background-color: #007acc;
+  color: white;
+}
+
+#feedback {
+  font-weight: 600;
+  margin-top: 1rem;
+}
+
+/* DARK MODE */
+.dark-mode {
+  background-color: #2e2e2e;
+  color: #f0f0f0;
+}
+
+.dark-mode nav.navbar {
+  background-color: #444;
+}
+
+.dark-mode nav.navbar ul li a {
+  color: #fff;
+}
+
+.dark-mode .flashcard {
+  background: #3a3a3a;
+  color: #fff;
+}
+
+.dark-mode .flashcard .back {
+  background: #555;
+}
+
+.dark-mode .quiz-box,
+.dark-mode .option-btn {
+  background-color: #444;
+  color: white;
+  border-color: #666;
+}
+
+.dark-mode .progress-bar {
+  background: #555;
+}
+
+.dark-mode #bar {
+  background: #00aaff;
+}
+
+.dark-mode .nav-btn {
+  background-color: #00aaff;
+}
+
+.dark-mode .nav-btn:hover {
+  background-color: #0088cc;
+}
+
+.dark-mode .flashcard .front,
+.dark-mode .flashcard .back {
+  color: #ffffff;
+}
+
+.dark-mode .kanji {
+  color: black;
+}
+
+.dark-mode,
+.hiragana {
+  color: black;
+}
+
+.dark-mode .katakana {
+  color: black;
+}
+
+/* INDEX: CARD BAB */
+.bab-card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.bab-card {
+  background: #ffffff;
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  text-decoration: none;
+  color: #333;
+  transition: transform 0.3s, background 0.3s;
+  text-align: center;
+  cursor: pointer;
+}
+
+.bab-card:hover {
+  transform: translateY(-5px);
+  background: #f0f8ff;
+}
+
+.bab-card h3 {
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+  color: #007acc;
+}
+
+/* DARK MODE support */
+.dark-mode .bab-card {
+  background: #3a3a3a;
+  color: #fff;
+}
+
+.dark-mode .bab-card:hover {
+  background: #444;
+}
+
+.dark-mode .bab-card h3 {
+  color: #00aaff;
+}
+
+.dark-mode .sidebar {
+  background-color: #2e2e2e;
+}
+
+.dark-mode .sidebar ul li a {
+  color: #ffffff;
+}
+
+.dark-mode .container {
+  color: white;
+}
+
+.dark-mode .custom-checkbox {
+  color: #007acc;
+}
+
+/* Hamburger Menu */
+.hamburger {
+  display: none;
+  font-size: 1.8rem;
+  cursor: pointer;
+  color: #007acc;
+}
+
+/* Sidebar */
+.sidebar {
+  position: fixed;
+  top: 0;
+  right: -250px;
+  width: 220px;
+  height: 100%;
+  background-color: #ffffff;
+  box-shadow: 2px 0 6px rgba(0, 0, 0, 0.2);
+  padding: 2rem 1rem;
+  transition: right 0.3s ease;
+  z-index: 1000;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar ul li {
+  margin: 1rem 0;
+}
+
+.sidebar ul li a {
+  text-decoration: none;
+  color: #007acc;
+  font-weight: 600;
+}
+
+/* Tampilkan sidebar saat aktif */
+.sidebar.active {
+  right: 0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+  }
+
+  .hamburger {
+    display: block;
+  }
+}
+
+body.no-scroll {
+  overflow: hidden;
+}
+
+/* SEMBUNYIKAN NAVBAR UL DI MOBILE */
+@media (max-width: 768px) {
+  nav.navbar ul {
+    display: none;
+  }
+
+  /* Tapi kalau sidebar belum aktif, hamburger tetap kelihatan */
+  #sidebar.active + nav.navbar ul {
+    display: none;
+  }
+}
+
+#hamburger {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  #hamburger {
+    display: block;
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+  }
+}
+
+/* Navbar link hover */
+nav.navbar ul li a:hover {
+  color: #005fa3;
+  text-decoration: underline;
+}
+
+/* Sidebar link hover */
+.sidebar ul li a:hover {
+  color: #005fa3;
+  text-decoration: underline;
+}
+/* Smooth hover transitions */
+nav.navbar ul li a,
+.sidebar ul li a,
+.bab-card,
+.bab-card h3,
+button,
+.nav-btn,
+.option-btn,
+.form-section label {
+  transition: color 0.3s, background 0.3s, transform 0.3s, text-decoration 0.3s;
+}

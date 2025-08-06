@@ -1,0 +1,287 @@
+[
+  {
+    "kata": "なきます",
+    "kanji": "泣きます",
+    "arti": "Menangis"
+  },
+  {
+    "kata": "わらいます",
+    "kanji": "笑います",
+    "arti": "Tertawa"
+  },
+  {
+    "kata": "かわきます",
+    "kanji": "乾きます",
+    "arti": "Mengeringkan"
+  },
+  {
+    "kata": "ぬれます",
+    "kanji": "",
+    "arti": "Basah"
+  },
+  {
+    "kata": "すべります",
+    "kanji": "滑ります",
+    "arti": "Terpeleset"
+  },
+  {
+    "kata": "おきます",
+    "kanji": "起きます",
+    "arti": "Terjadi (kecelakaan)"
+  },
+  {
+    "kata": "ちょうせつします",
+    "kanji": "調節します",
+    "arti": "Mencocokkan"
+  },
+  {
+    "kata": "あんぜんな",
+    "kanji": "安全な",
+    "arti": "Tidak berbahaya, aman"
+  },
+  {
+    "kata": "ていねいな",
+    "kanji": "丁寧な",
+    "arti": "Sopan,hati-hati,rapi"
+  },
+  {
+    "kata": "こまかい",
+    "kanji": "細かい",
+    "arti": "Kecil, receh"
+  },
+  {
+    "kata": "こい",
+    "kanji": "濃い",
+    "arti": "Kental (rasa), tua (warna)"
+  },
+  {
+    "kata": "うすい",
+    "kanji": "薄い",
+    "arti": "Encer (rasa), tua (warna)"
+  },
+  {
+    "kata": "くうき",
+    "kanji": "空気",
+    "arti": "Udara"
+  },
+  {
+    "kata": "なみだ",
+    "kanji": "涙",
+    "arti": "Air mata"
+  },
+  {
+    "kata": "わしょく",
+    "kanji": "和食",
+    "arti": "Makanan jepang"
+  },
+  {
+    "kata": "ようしょく",
+    "kanji": "洋食",
+    "arti": "Makanan barat"
+  },
+  {
+    "kata": "おかず",
+    "kanji": "",
+    "arti": "Lauk pauk"
+  },
+  {
+    "kata": "りょう",
+    "kanji": "量",
+    "arti": "Jumlah, kuantitas"
+  },
+  {
+    "kata": "～ばい",
+    "kanji": "～倍",
+    "arti": "- kali"
+  },
+  {
+    "kata": "はんぶん",
+    "kanji": "半分",
+    "arti": "Setengah"
+  },
+  {
+    "kata": "シングル",
+    "kanji": "",
+    "arti": "Kamar untuk seorang (di hotel)"
+  },
+  {
+    "kata": "ツイン",
+    "kanji": "",
+    "arti": "Kamar untuk dua orang (di hotel)"
+  },
+  {
+    "kata": "たんす",
+    "kanji": "",
+    "arti": "Lemari"
+  },
+  {
+    "kata": "せんたくもの",
+    "kanji": "洗濯物",
+    "arti": "Cucian"
+  },
+  {
+    "kata": "りゆう",
+    "kanji": "理由",
+    "arti": "Alasan"
+  },
+  {
+    "kata": "どうなさいますか",
+    "kanji": "",
+    "arti": "Anda mau bagaimana ?"
+  },
+  {
+    "kata": "カット",
+    "kanji": "",
+    "arti": "Potong (rambut)"
+  },
+  {
+    "kata": "シャンプー",
+    "kanji": "",
+    "arti": "Shampo"
+  },
+  {
+    "kata": "どういうふうになさいますか",
+    "kanji": "",
+    "arti": "Bagaimana modelnya?/mau model apa?"
+  },
+  {
+    "kata": "ショート",
+    "kanji": "",
+    "arti": "Potong pendek"
+  },
+  {
+    "kata": "～みたいにしてください",
+    "kanji": "",
+    "arti": "Tolong buat seperti ----"
+  },
+  {
+    "kata": "これでよろしいでしょうか",
+    "kanji": "",
+    "arti": "Begini cocok ?"
+  },
+  {
+    "kata": "いやがります",
+    "kanji": "嫌がります",
+    "arti": "Merasa keberatan"
+  },
+  {
+    "kata": "じゅんじょ",
+    "kanji": "順序",
+    "arti": "Urutan"
+  },
+  {
+    "kata": "ひょうげん",
+    "kanji": "表現",
+    "arti": "Ungkapan"
+  },
+  {
+    "kata": "わかれます",
+    "kanji": "別れます",
+    "arti": "Berpisah"
+  },
+  {
+    "kata": "これら",
+    "kanji": "",
+    "arti": "Kata-kata ini"
+  },
+  {
+    "kata": "えんぎがわるい",
+    "kanji": "縁起が悪い",
+    "arti": "Membawa sial"
+  },
+  {
+    "kata": "びよういん",
+    "kanji": "美容院",
+    "arti": "Salon"
+  },
+  {
+    "kata": "りはつてん",
+    "kanji": "理髪店",
+    "arti": "Pangkas rambut"
+  },
+  {
+    "kata": "パーマ",
+    "kanji": "",
+    "arti": "Keriting"
+  },
+  {
+    "kata": "セット",
+    "kanji": "",
+    "arti": "Tata rambut (sanggul dll)"
+  },
+  {
+    "kata": "リンス",
+    "kanji": "",
+    "arti": "Conditioner"
+  },
+  {
+    "kata": "トリートメント",
+    "kanji": "",
+    "arti": "Perawatan rambut"
+  },
+  {
+    "kata": "ブロー",
+    "kanji": "",
+    "arti": "Blow"
+  },
+  {
+    "kata": "ヘアダイ",
+    "kanji": "",
+    "arti": "Pewarna rambut"
+  },
+  {
+    "kata": "そる",
+    "kanji": "",
+    "arti": "Mencukur (jenggot/kumis)"
+  },
+  {
+    "kata": "わける",
+    "kanji": "",
+    "arti": "Membelah (rambut)"
+  },
+  {
+    "kata": "ボブ",
+    "kanji": "",
+    "arti": "Bob"
+  },
+  {
+    "kata": "レイヤーカット",
+    "kanji": "",
+    "arti": "Ditrap/dipotong trap"
+  },
+  {
+    "kata": "ソバージュ",
+    "kanji": "",
+    "arti": "Keriting spiral"
+  },
+  {
+    "kata": "おかっぽ",
+    "kanji": "",
+    "arti": "Bob lurus"
+  },
+  {
+    "kata": "みつあみ",
+    "kanji": "三つ編み",
+    "arti": "Kepang tiga"
+  },
+  {
+    "kata": "ポニーテール",
+    "kanji": "",
+    "arti": "Buntut kuda"
+  },
+  {
+    "kata": "まるがり",
+    "kanji": "丸刈り",
+    "arti": "Cepak"
+  },
+  {
+    "kata": "ちょうはつ",
+    "kanji": "長髪",
+    "arti": "Rambut panjang"
+  },
+  {
+    "kata": "リーゼント",
+    "kanji": "",
+    "arti": "Potongan jambul"
+  }
+]

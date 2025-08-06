@@ -1,0 +1,392 @@
+[
+  {
+    "kata": "はじまります",
+    "kanji": "始まります",
+    "arti": "Mulai, dimulai"
+  },
+  {
+    "kata": "つづけます",
+    "kanji": "続けます",
+    "arti": "Meneruskan, melanjutkan"
+  },
+  {
+    "kata": "みつけます",
+    "kanji": "見つけます",
+    "arti": "Menemukan"
+  },
+  {
+    "kata": "うけます",
+    "kanji": "受けます",
+    "arti": "Menempuh , mengikuti (ujian)"
+  },
+  {
+    "kata": "にゅうがくします",
+    "kanji": "入学します",
+    "arti": "Masuk (universitas)"
+  },
+  {
+    "kata": "そつぎょうします",
+    "kanji": "卒業します",
+    "arti": "Lulus (universitas)"
+  },
+  {
+    "kata": "しゅっせきします",
+    "kanji": "出席します",
+    "arti": "Menghadiri"
+  },
+  {
+    "kata": "きゅうけいします",
+    "kanji": "休憩します",
+    "arti": "Beristirahat, istirahat sebentar"
+  },
+  {
+    "kata": "れんきゅう",
+    "kanji": "連休",
+    "arti": "Hari-hari libur yang berurutan"
+  },
+  {
+    "kata": "さくぶん",
+    "kanji": "作文",
+    "arti": "Karangan"
+  },
+  {
+    "kata": "てんらんかい",
+    "kanji": "展覧会",
+    "arti": "Pameran"
+  },
+  {
+    "kata": "けっこんしき",
+    "kanji": "結婚式",
+    "arti": "Upacara perkawinan"
+  },
+  {
+    "kata": "おそうしき",
+    "kanji": "お葬式",
+    "arti": "Upacara kematian"
+  },
+  {
+    "kata": "しき",
+    "kanji": "式",
+    "arti": "Upacara"
+  },
+  {
+    "kata": "ほんしゃ",
+    "kanji": "本社",
+    "arti": "Kantor pusat"
+  },
+  {
+    "kata": "してん",
+    "kanji": "支店",
+    "arti": "Kantor cabang"
+  },
+  {
+    "kata": "きょうかい",
+    "kanji": "教会",
+    "arti": "Gereja"
+  },
+  {
+    "kata": "だいがくいん",
+    "kanji": "大学院",
+    "arti": "Pasca sarjana"
+  },
+  {
+    "kata": "どうぶつえん",
+    "kanji": "動物園",
+    "arti": "Kebun binatang"
+  },
+  {
+    "kata": "おんせん",
+    "kanji": "温泉",
+    "arti": "Sumber air panas, pemandian air panas"
+  },
+  {
+    "kata": "おきゃく",
+    "kanji": "お客",
+    "arti": "Tamu, langganan"
+  },
+  {
+    "kata": "だれか",
+    "kanji": "",
+    "arti": "Seseorang"
+  },
+  {
+    "kata": "～のほう",
+    "kanji": "～の方",
+    "arti": "(tempat duduk) bagian"
+  },
+  {
+    "kata": "ずっと",
+    "kanji": "",
+    "arti": "Terus menerus, selamanya"
+  },
+  {
+    "kata": "のこります",
+    "kanji": "残ります",
+    "arti": "Tinggal, sisa"
+  },
+  {
+    "kata": "つきに",
+    "kanji": "月に",
+    "arti": "Sebulan"
+  },
+  {
+    "kata": "ふつうの",
+    "kanji": "普通の",
+    "arti": "Umum, biasa"
+  },
+  {
+    "kata": "インターネット",
+    "kanji": "",
+    "arti": "Internet"
+  },
+  {
+    "kata": "むら",
+    "kanji": "村",
+    "arti": "Kampung, desa"
+  },
+  {
+    "kata": "えいがかん",
+    "kanji": "映画館",
+    "arti": "Gedung bioskop"
+  },
+  {
+    "kata": "そら",
+    "kanji": "空",
+    "arti": "Langit"
+  },
+  {
+    "kata": "とじます",
+    "kanji": "閉じます",
+    "arti": "Menutup, memejamkan"
+  },
+  {
+    "kata": "とかい",
+    "kanji": "都会",
+    "arti": "Kota"
+  },
+  {
+    "kata": "こどもたち",
+    "kanji": "子供たち",
+    "arti": "Anak-anak"
+  },
+  {
+    "kata": "じゆうに",
+    "kanji": "自由に",
+    "arti": "Dengan bebas"
+  },
+  {
+    "kata": "せかいじゅう",
+    "kanji": "世界中",
+    "arti": "Seluruh dunia"
+  },
+  {
+    "kata": "あつまります",
+    "kanji": "集まります",
+    "arti": "Berkumpul"
+  },
+  {
+    "kata": "うつくしい",
+    "kanji": "美しい",
+    "arti": "Indah"
+  },
+  {
+    "kata": "しぜん",
+    "kanji": "自然",
+    "arti": "Alam"
+  },
+  {
+    "kata": "すばらしさ",
+    "kanji": "",
+    "arti": "Kebaikan,kenijakan"
+  },
+  {
+    "kata": "きがつきます",
+    "kanji": "気が付きます",
+    "arti": "Menyadari"
+  },
+  {
+    "kata": "せんもん",
+    "kanji": "専門",
+    "arti": "Bidang keilmuan"
+  },
+  {
+    "kata": "いがく",
+    "kanji": "医学",
+    "arti": "Kedokteran"
+  },
+  {
+    "kata": "やくがく",
+    "kanji": "薬学",
+    "arti": "Farmasi"
+  },
+  {
+    "kata": "かがく",
+    "kanji": "化学",
+    "arti": "Kimia"
+  },
+  {
+    "kata": "せいかがく",
+    "kanji": "生化学",
+    "arti": "Biokimia"
+  },
+  {
+    "kata": "せいぶつがく",
+    "kanji": "生物学",
+    "arti": "Biologi"
+  },
+  {
+    "kata": "のうがく",
+    "kanji": "農学",
+    "arti": "Pertanian"
+  },
+  {
+    "kata": "ちがく",
+    "kanji": "地学",
+    "arti": "Geologi"
+  },
+  {
+    "kata": "ちりがく",
+    "kanji": "地理学",
+    "arti": "Geografi"
+  },
+  {
+    "kata": "すうがく",
+    "kanji": "数学",
+    "arti": "Matematika"
+  },
+  {
+    "kata": "ぶつりがく",
+    "kanji": "物理学",
+    "arti": "Fisika"
+  },
+  {
+    "kata": "こうがく",
+    "kanji": "工学",
+    "arti": "Teknik"
+  },
+  {
+    "kata": "どぼくこうがく",
+    "kanji": "土木工学",
+    "arti": "Teknik sipil"
+  },
+  {
+    "kata": "でんしこうがく",
+    "kanji": "電子工学",
+    "arti": "Elektronika"
+  },
+  {
+    "kata": "でんきこうがく",
+    "kanji": "電気工学",
+    "arti": "Teknik listrik"
+  },
+  {
+    "kata": "きかいこうがく",
+    "kanji": "機械工学",
+    "arti": "Teknik mesin"
+  },
+  {
+    "kata": "コンピューターこうがく",
+    "kanji": "",
+    "arti": "Informatika"
+  },
+  {
+    "kata": "いでんしこうがく",
+    "kanji": "遺伝子工学",
+    "arti": "Genetika"
+  },
+  {
+    "kata": "けんちくがく",
+    "kanji": "建築学",
+    "arti": "Arsitektur"
+  },
+  {
+    "kata": "てんもんがく",
+    "kanji": "天文学",
+    "arti": "Astronomi"
+  },
+  {
+    "kata": "かんきょうかがく",
+    "kanji": "環境科学",
+    "arti": "Ilmu tata lingkungan"
+  },
+  {
+    "kata": "せいじがく",
+    "kanji": "政治学",
+    "arti": "Ilmu politik"
+  },
+  {
+    "kata": "こくさいかんけいがく",
+    "kanji": "国際関係学",
+    "arti": "Hubungan internasional"
+  },
+  {
+    "kata": "ほうりつがく",
+    "kanji": "法律学",
+    "arti": "Hukum"
+  },
+  {
+    "kata": "けいざいがく",
+    "kanji": "経済学",
+    "arti": "Ekonomi"
+  },
+  {
+    "kata": "けいえいがく",
+    "kanji": "経営学",
+    "arti": "Manajemen bisnis"
+  },
+  {
+    "kata": "しゃかいがく",
+    "kanji": "社会学",
+    "arti": "Sosiologi"
+  },
+  {
+    "kata": "きょういくがく",
+    "kanji": "教育学",
+    "arti": "Kependidikan"
+  },
+  {
+    "kata": "ぶんがく",
+    "kanji": "文学",
+    "arti": "Sastra"
+  },
+  {
+    "kata": "げんごがく",
+    "kanji": "言語学",
+    "arti": "Linguistik"
+  },
+  {
+    "kata": "しんりがく",
+    "kanji": "心理学",
+    "arti": "Psikologi"
+  },
+  {
+    "kata": "てつがく",
+    "kanji": "哲学",
+    "arti": "Filsafat"
+  },
+  {
+    "kata": "しゅうきょうがく",
+    "kanji": "宗教学",
+    "arti": "Teologi"
+  },
+  {
+    "kata": "げいじゅつ",
+    "kanji": "芸術",
+    "arti": "Seni"
+  },
+  {
+    "kata": "びじゅつ",
+    "kanji": "美術",
+    "arti": "Seni murni"
+  },
+  {
+    "kata": "おんがく",
+    "kanji": "音楽",
+    "arti": "Seni musik"
+  },
+  {
+    "kata": "たいいくがく",
+    "kanji": "体育学",
+    "arti": "Pendidikan jasmani"
+  }
+]

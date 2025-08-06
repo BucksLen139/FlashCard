@@ -1,0 +1,244 @@
+<!-- latihan.html -->
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Latihan - FlashCard Jepang</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <h1>FlashCard Jepang</h1>
+      <ul class="nav-links">
+        <li><a href="/index.html">Beranda</a></li>
+        <li><a href="/Latihan/latihan.html">Latihan</a></li>
+        <li><a href="/Hiragana/Hiragana.html">Hiragana</a></li>
+        <li><a href="/Katakana/Katakana.html">Katakana</a></li>
+        <li><a href="/Listening/Listening.html">Listening</a></li>
+      </ul>
+      <button id="toggleDark" class="nav-btn">🌙</button>
+      <div class="hamburger" id="hamburger">&#9776;</div>
+    </nav>
+
+    <!-- Sidebar -->
+    <div class="sidebar" id="sidebar">
+      <ul>
+        <li><a href="/index.html">Beranda</a></li>
+        <li><a href="/Latihan/latihan.html">Latihan</a></li>
+        <li><a href="/Hiragana/Hiragana.html">Hiragana</a></li>
+        <li><a href="/Katakana/Katakana.html">Katakana</a></li>
+        <li><a href="/Listening/Listening.html">Listening</a></li>
+      </ul>
+    </div>
+
+    <main class="container">
+      <h2>Pilih Materi</h2>
+      <form id="latihanForm" class="latihan-form">
+        <div class="form-section" id="babCheckboxes">
+          <!-- Akan diisi lewat JS -->
+        </div>
+        <button type="submit" class="nav-btn">Mulai Latihan</button>
+      </form>
+
+      <section id="quizSection" style="display: none">
+        <div class="progress-container">
+          <div id="progressBar" class="progress-bar"></div>
+          <p id="progressText"></p>
+        </div>
+
+        <div class="quiz-box">
+          <h3 id="quizQuestion"></h3>
+          <div id="quizOptions" class="quiz-options"></div>
+          <p id="feedback"></p>
+          <button id="nextBtn" class="nav-btn" style="display: none">
+            Soal Berikutnya
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <script>
+      const hamburger = document.getElementById("hamburger");
+      const sidebar = document.getElementById("sidebar");
+
+      hamburger.addEventListener("click", () => {
+        sidebar.classList.toggle("active");
+        document.body.classList.toggle("no-scroll");
+      });
+
+      document.addEventListener("click", function (e) {
+        const sidebar = document.getElementById("sidebar");
+        const hamburger = document.getElementById("hamburger");
+
+        // Kalau sidebar sedang aktif DAN yang diklik bukan sidebar atau hamburger
+        if (
+          sidebar.classList.contains("active") &&
+          !sidebar.contains(e.target) &&
+          !hamburger.contains(e.target)
+        ) {
+          sidebar.classList.remove("active");
+        }
+      });
+      // Generate 52 checkbox (Hiragana, Katakana, Bab 1-50)
+      const babContainer = document.getElementById("babCheckboxes");
+      const staticBabs = [
+        { id: "hiragana", label: "Hiragana" },
+        { id: "katakana", label: "Katakana" },
+      ];
+
+      staticBabs.forEach((bab) => {
+        babContainer.innerHTML += `
+        <div class="custom-checkbox">
+          <input type="checkbox" id="${bab.id}" name="bab" value="${bab.id}">
+          <label for="${bab.id}">${bab.label}</label>
+        </div>
+      `;
+      });
+
+      for (let i = 1; i <= 50; i++) {
+        const id = `bab${i}`;
+        babContainer.innerHTML += `
+        <div class="custom-checkbox">
+          <input type="checkbox" id="${id}" name="bab" value="${id}">
+          <label for="${id}">Bab ${i}</label>
+        </div>
+      `;
+      }
+
+      // Latihan logic
+      const latihanForm = document.getElementById("latihanForm");
+      const quizSection = document.getElementById("quizSection");
+      const quizQuestion = document.getElementById("quizQuestion");
+      const quizOptions = document.getElementById("quizOptions");
+      const feedback = document.getElementById("feedback");
+      const nextBtn = document.getElementById("nextBtn");
+      const progressText = document.getElementById("progressText");
+      const progressBar = document.getElementById("progressBar");
+      const toggle = document.getElementById("toggleDark");
+      toggle.addEventListener("click", () => {
+        document.body.classList.toggle("dark-mode");
+        localStorage.setItem(
+          "theme",
+          document.body.classList.contains("dark-mode") ? "dark" : "light"
+        );
+      });
+
+      window.addEventListener("load", () => {
+        const saved = localStorage.getItem("theme");
+        if (saved === "dark") {
+          document.body.classList.add("dark-mode");
+        }
+      });
+
+      let soal = [];
+      let current = 0;
+      let benar = 0;
+
+      latihanForm.addEventListener("submit", async (e) => {
+        e.preventDefault();
+        soal = [];
+        current = 0;
+        benar = 0;
+
+        const pilihan = Array.from(
+          document.querySelectorAll('input[name="bab"]:checked')
+        ).map((el) => el.value);
+        if (pilihan.length === 0) {
+          alert("Pilih minimal 1 materi.");
+          return;
+        }
+
+        for (const bab of pilihan) {
+          try {
+            const res = await fetch(`/BabJson/${bab}.json`);
+            const data = await res.json();
+            data.forEach((item) => {
+              soal.push({
+                pertanyaan: item.kata,
+                jawaban: item.arti,
+                pilihan: acakPilihan(item.arti, data),
+              });
+            });
+          } catch (err) {
+            console.error(`Gagal load: ${bab}.json`);
+          }
+        }
+
+        soal = shuffle(soal);
+        latihanForm.style.display = "none";
+        quizSection.style.display = "block";
+        tampilSoal();
+      });
+
+      function tampilSoal() {
+        const q = soal[current];
+        quizQuestion.innerText = `Apa arti dari: ${q.pertanyaan}`;
+        quizOptions.innerHTML = "";
+        q.pilihan.forEach((pil) => {
+          const btn = document.createElement("button");
+          btn.innerText = pil;
+          btn.className = "option-btn";
+          btn.onclick = () => cekJawaban(pil, q.jawaban);
+          quizOptions.appendChild(btn);
+        });
+        updateProgress();
+      }
+
+      function cekJawaban(pilih, benarJawab) {
+        if (pilih === benarJawab) {
+          feedback.innerText = "✅ Benar";
+          benar++;
+        } else {
+          feedback.innerText = `❌ Salah. Jawaban: ${benarJawab}`;
+        }
+        nextBtn.style.display = "inline-block";
+        Array.from(document.querySelectorAll(".option-btn")).forEach(
+          (btn) => (btn.disabled = true)
+        );
+      }
+
+      nextBtn.onclick = () => {
+        current++;
+        feedback.innerText = "";
+        nextBtn.style.display = "none";
+        if (current < soal.length) {
+          tampilSoal();
+        } else {
+          quizQuestion.innerText = `Selesai! Skor: ${(
+            (benar / soal.length) *
+            100
+          ).toFixed(0)}%`;
+          quizOptions.innerHTML = "";
+          progressText.innerText = "";
+          progressBar.style.width = "100%";
+        }
+      };
+
+      function acakPilihan(jawaban, data) {
+        const pilihan = [jawaban];
+        while (pilihan.length < 4) {
+          const acak = data[Math.floor(Math.random() * data.length)].arti;
+          if (!pilihan.includes(acak)) pilihan.push(acak);
+        }
+        return shuffle(pilihan);
+      }
+
+      function shuffle(arr) {
+        for (let i = arr.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          [arr[i], arr[j]] = [arr[j], arr[i]];
+        }
+        return arr;
+      }
+
+      function updateProgress() {
+        const persentase = (((current + 1) / soal.length) * 100).toFixed(0);
+        progressText.innerText = `${current + 1} / ${
+          soal.length
+        } (${persentase}%)`;
+        progressBar.style.width = `${persentase}%`;
+      }
+    </script>
+  </body>
+</html>

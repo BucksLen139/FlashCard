@@ -1,0 +1,252 @@
+[
+  {
+    "kata": "そだてます",
+    "kanji": "育てます",
+    "arti": "Memelihara, membesarkan"
+  },
+  {
+    "kata": "はこびます",
+    "kanji": "運びます",
+    "arti": "Membawa, mengangkut"
+  },
+  {
+    "kata": "なくなります",
+    "kanji": "亡くなります",
+    "arti": "Meninggal (hormat)"
+  },
+  {
+    "kata": "にゅういんします",
+    "kanji": "入院します",
+    "arti": "Masuk rumah sakit"
+  },
+  {
+    "kata": "たいいんします",
+    "kanji": "退院します",
+    "arti": "Keluar dari rumah sakit"
+  },
+  {
+    "kata": "いれます （を）",
+    "kanji": "入れます",
+    "arti": "Menghidupkan (aliran listrik)"
+  },
+  {
+    "kata": "きります （を）",
+    "kanji": "切ります",
+    "arti": "Mematikan (aliran listrik)"
+  },
+  {
+    "kata": "かけます （を）",
+    "kanji": "掛けます",
+    "arti": "Mengunci"
+  },
+  {
+    "kata": "きもちがいい",
+    "kanji": "気持ちがいい",
+    "arti": "Senang, merasa enak"
+  },
+  {
+    "kata": "きもちがわるい",
+    "kanji": "気持ちが悪い",
+    "arti": "Jijik, merasa tidak enak"
+  },
+  {
+    "kata": "おおきな～",
+    "kanji": "大きな～",
+    "arti": "Besar"
+  },
+  {
+    "kata": "ちいさな～",
+    "kanji": "小さな～",
+    "arti": "Kecil"
+  },
+  {
+    "kata": "あかちゃん",
+    "kanji": "赤ちゃん",
+    "arti": "Bayi"
+  },
+  {
+    "kata": "しょうがっこう",
+    "kanji": "小学校",
+    "arti": "SD"
+  },
+  {
+    "kata": "ちゅうがっこう",
+    "kanji": "中学校",
+    "arti": "SMP"
+  },
+  {
+    "kata": "えきまえ",
+    "kanji": "駅前",
+    "arti": "Depan stasiun"
+  },
+  {
+    "kata": "かいがん",
+    "kanji": "海岸",
+    "arti": "Pantai"
+  },
+  {
+    "kata": "うそ",
+    "kanji": "",
+    "arti": "Bohong, kebohongan"
+  },
+  {
+    "kata": "しょるい",
+    "kanji": "書類",
+    "arti": "Dokumen , surat"
+  },
+  {
+    "kata": "でんげん",
+    "kanji": "電源",
+    "arti": "Aliran listrik"
+  },
+  {
+    "kata": "～せい",
+    "kanji": "～製",
+    "arti": "Buatan -"
+  },
+  {
+    "kata": "あ、いけない",
+    "kanji": "",
+    "arti": "Aduh celaka (dipakai saat keliru/gagal)"
+  },
+  {
+    "kata": "おさきにしつれいします",
+    "kanji": "お先に失礼します",
+    "arti": "Saya permisi duluan"
+  },
+  {
+    "kata": "かいらん",
+    "kanji": "回覧",
+    "arti": "Edaran"
+  },
+  {
+    "kata": "けんきゅうしつ",
+    "kanji": "研究室",
+    "arti": "Ruang penelitian"
+  },
+  {
+    "kata": "きちんと",
+    "kanji": "",
+    "arti": "Dengan rapi"
+  },
+  {
+    "kata": "せいりします",
+    "kanji": "整理します",
+    "arti": "Merapikan"
+  },
+  {
+    "kata": "～さつ",
+    "kanji": "～冊",
+    "arti": "Buah (satuan untuk buku)"
+  },
+  {
+    "kata": "はんこ",
+    "kanji": "",
+    "arti": "Cap/stempel"
+  },
+  {
+    "kata": "おします （を）",
+    "kanji": "押します",
+    "arti": "Mencap/menyetempel"
+  },
+  {
+    "kata": "ふたご",
+    "kanji": "双子",
+    "arti": "Kembar"
+  },
+  {
+    "kata": "しまい",
+    "kanji": "姉妹",
+    "arti": "Saudara perempuan"
+  },
+  {
+    "kata": "５ねんせい",
+    "kanji": "５年生",
+    "arti": "Kelas 5"
+  },
+  {
+    "kata": "にています",
+    "kanji": "似ています",
+    "arti": "Mirip, menyerupai"
+  },
+  {
+    "kata": "せいかく",
+    "kanji": "性格",
+    "arti": "Sifat, tabiat"
+  },
+  {
+    "kata": "おとなしい",
+    "kanji": "",
+    "arti": "Pendiam, patuh"
+  },
+  {
+    "kata": "せわをします",
+    "kanji": "世話をします",
+    "arti": "Mengurus"
+  },
+  {
+    "kata": "じかんがたちます",
+    "kanji": "時間がたちます",
+    "arti": "Waktu berlalu"
+  },
+  {
+    "kata": "だいすきな",
+    "kanji": "大好きな",
+    "arti": "Suka sekali"
+  },
+  {
+    "kata": "～てん",
+    "kanji": "～点",
+    "arti": "Angka- , skor -"
+  },
+  {
+    "kata": "クラス",
+    "kanji": "",
+    "arti": "Kelas"
+  },
+  {
+    "kata": "けんかします",
+    "kanji": "",
+    "arti": "Bertengkar, berkelahi"
+  },
+  {
+    "kata": "ふしぎな",
+    "kanji": "不思議な",
+    "arti": "Luar biasa, aneh"
+  },
+  {
+    "kata": "ねんちゅうぎょうじ",
+    "kanji": "年中行事",
+    "arti": "Acara tahunan di jepang"
+  },
+  {
+    "kata": "おしょうがつ",
+    "kanji": "お正月",
+    "arti": "Tahun baru"
+  },
+  {
+    "kata": "ひなまつり",
+    "kanji": "",
+    "arti": "Festival anak perempuan"
+  },
+  {
+    "kata": "たなばた",
+    "kanji": "七夕",
+    "arti": "Festival bintang"
+  },
+  {
+    "kata": "おぼん",
+    "kanji": "お盆",
+    "arti": "Festival bon"
+  },
+  {
+    "kata": "おつきみ",
+    "kanji": "お月見",
+    "arti": "Memandang bulan"
+  },
+  {
+    "kata": "おおみそか",
+    "kanji": "大みそか",
+    "arti": "Hari terakhir tahun"
+  }
+]

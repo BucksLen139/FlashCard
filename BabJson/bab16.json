@@ -1,0 +1,287 @@
+[
+  {
+    "kata": "のります（に）",
+    "kanji": "乗ります",
+    "arti": "Naik"
+  },
+  {
+    "kata": "おります（を）",
+    "kanji": "降ります",
+    "arti": "Turun"
+  },
+  {
+    "kata": "のりかえます",
+    "kanji": "乗り換えます",
+    "arti": "Ganti, pindah kendaraan"
+  },
+  {
+    "kata": "あびます（を）",
+    "kanji": "浴びます",
+    "arti": "Mandi"
+  },
+  {
+    "kata": "いれます",
+    "kanji": "入れます",
+    "arti": "Memasukkan"
+  },
+  {
+    "kata": "だします",
+    "kanji": "出します",
+    "arti": "Mengeluarkan"
+  },
+  {
+    "kata": "おろします（を）",
+    "kanji": "下ろします",
+    "arti": "Mengeluarkan/mengambil uang"
+  },
+  {
+    "kata": "はいります",
+    "kanji": "入ります",
+    "arti": "Masuk"
+  },
+  {
+    "kata": "でます",
+    "kanji": "出ます",
+    "arti": "Keluar"
+  },
+  {
+    "kata": "おします",
+    "kanji": "押します",
+    "arti": "Menekan"
+  },
+  {
+    "kata": "のみます",
+    "kanji": "飲みます",
+    "arti": "Minum"
+  },
+  {
+    "kata": "はじめます",
+    "kanji": "始めます",
+    "arti": "Mulai"
+  },
+  {
+    "kata": "けんがくします",
+    "kanji": "見学します",
+    "arti": "Mengunjungi"
+  },
+  {
+    "kata": "でんわします",
+    "kanji": "電話します",
+    "arti": "Menelepon"
+  },
+  {
+    "kata": "わかい",
+    "kanji": "若い",
+    "arti": "Muda"
+  },
+  {
+    "kata": "ながい",
+    "kanji": "長い",
+    "arti": "Panjang"
+  },
+  {
+    "kata": "みじかい",
+    "kanji": "短い",
+    "arti": "Pendek"
+  },
+  {
+    "kata": "あかるい",
+    "kanji": "明るい",
+    "arti": "Terang"
+  },
+  {
+    "kata": "くらい",
+    "kanji": "暗い",
+    "arti": "Gelap"
+  },
+  {
+    "kata": "からだ",
+    "kanji": "体",
+    "arti": "Badan"
+  },
+  {
+    "kata": "あたま",
+    "kanji": "頭",
+    "arti": "Kepala"
+  },
+  {
+    "kata": "かみ",
+    "kanji": "髪",
+    "arti": "Rambut"
+  },
+  {
+    "kata": "かお",
+    "kanji": "顔",
+    "arti": "Wajah"
+  },
+  {
+    "kata": "め",
+    "kanji": "目",
+    "arti": "Mata"
+  },
+  {
+    "kata": "みみ",
+    "kanji": "耳",
+    "arti": "Telinga"
+  },
+  {
+    "kata": "はな",
+    "kanji": "鼻",
+    "arti": "Hidung"
+  },
+  {
+    "kata": "くち",
+    "kanji": "口",
+    "arti": "Mulut"
+  },
+  {
+    "kata": "は",
+    "kanji": "歯",
+    "arti": "Gigi"
+  },
+  {
+    "kata": "おなか",
+    "kanji": "",
+    "arti": "Perut"
+  },
+  {
+    "kata": "あし",
+    "kanji": "足",
+    "arti": "Kaki"
+  },
+  {
+    "kata": "せ",
+    "kanji": "背",
+    "arti": "Punggung"
+  },
+  {
+    "kata": "サービス",
+    "kanji": "",
+    "arti": "Pelayanan"
+  },
+  {
+    "kata": "ジョギング",
+    "kanji": "",
+    "arti": "Joging"
+  },
+  {
+    "kata": "シャワー",
+    "kanji": "",
+    "arti": "Shower"
+  },
+  {
+    "kata": "みどり",
+    "kanji": "緑",
+    "arti": "Hijau"
+  },
+  {
+    "kata": "おてら",
+    "kanji": "お寺",
+    "arti": "Kuil"
+  },
+  {
+    "kata": "じんじゃ",
+    "kanji": "神社",
+    "arti": "Wihara"
+  },
+  {
+    "kata": "～ばん",
+    "kanji": "～番",
+    "arti": "Nomer"
+  },
+  {
+    "kata": "どうやって",
+    "kanji": "",
+    "arti": "Dengan cara bagaimana, bagaimana caranya ?"
+  },
+  {
+    "kata": "どの～",
+    "kanji": "",
+    "arti": "Yang mana?"
+  },
+  {
+    "kata": "どれ",
+    "kanji": "",
+    "arti": "Mana ?"
+  },
+  {
+    "kata": "すごいですね",
+    "kanji": "",
+    "arti": "Hebat"
+  },
+  {
+    "kata": "いいえ、まだまだです",
+    "kanji": "",
+    "arti": "Tidak, belum memuaskan"
+  },
+  {
+    "kata": "おひきだし",
+    "kanji": "お引き出し",
+    "arti": "Penarikan uang"
+  },
+  {
+    "kata": "まず",
+    "kanji": "",
+    "arti": "Pertama-tama, terlebih dahulu"
+  },
+  {
+    "kata": "つぎに",
+    "kanji": "次に",
+    "arti": "Kemudian, berikutnya"
+  },
+  {
+    "kata": "キャッシュカード",
+    "kanji": "",
+    "arti": "Kartu ATM"
+  },
+  {
+    "kata": "あんしょうばんごう",
+    "kanji": "暗証番号",
+    "arti": "PIN"
+  },
+  {
+    "kata": "きんがく",
+    "kanji": "金額",
+    "arti": "Jumlah uang"
+  },
+  {
+    "kata": "かくにん",
+    "kanji": "確認",
+    "arti": "Memastikan"
+  },
+  {
+    "kata": "ボタン",
+    "kanji": "",
+    "arti": "Tombol"
+  },
+  {
+    "kata": "ゆきまつり",
+    "kanji": "雪祭り",
+    "arti": "Pesta salju"
+  },
+  {
+    "kata": "おあずけいれ",
+    "kanji": "お預入れ",
+    "arti": "Menambahkan saldo"
+  },
+  {
+    "kata": "おふりこみ",
+    "kanji": "お振込み",
+    "arti": "Pembayaran"
+  },
+  {
+    "kata": "おふりかえ",
+    "kanji": "お振り替え",
+    "arti": "Pengiriman"
+  },
+  {
+    "kata": "つうちょうきにゅう",
+    "kanji": "通帳記入",
+    "arti": "Pembaharuan buku catatan bank"
+  },
+  {
+    "kata": "ざんだかしょうかい",
+    "kanji": "残高照会",
+    "arti": "Cek saldo"
+  }
+]

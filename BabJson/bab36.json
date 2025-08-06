@@ -1,0 +1,367 @@
+[
+  {
+    "kata": "とどきます （が）",
+    "kanji": "届きます",
+    "arti": "Sampai (barang)"
+  },
+  {
+    "kata": "でます （に）",
+    "kanji": "出ます",
+    "arti": "Ikut (pertandingan)"
+  },
+  {
+    "kata": "うちます （を）",
+    "kanji": "打ちます",
+    "arti": "Mengetik"
+  },
+  {
+    "kata": "ちょきんします",
+    "kanji": "貯金します",
+    "arti": "Menabung"
+  },
+  {
+    "kata": "ふとります",
+    "kanji": "太ります",
+    "arti": "Menjadi gemuk"
+  },
+  {
+    "kata": "やせます",
+    "kanji": "",
+    "arti": "Menjadi kurus"
+  },
+  {
+    "kata": "すぎます （７じを）",
+    "kanji": "過ぎます",
+    "arti": "Berlalu,melewati (pukul 7)"
+  },
+  {
+    "kata": "なれます （に）",
+    "kanji": "慣れます",
+    "arti": "Terbiasa"
+  },
+  {
+    "kata": "かたい",
+    "kanji": "硬い",
+    "arti": "Keras"
+  },
+  {
+    "kata": "やわらかい",
+    "kanji": "軟らかい",
+    "arti": "Lunak"
+  },
+  {
+    "kata": "でんし～",
+    "kanji": "電子～",
+    "arti": "- elektronik"
+  },
+  {
+    "kata": "けいたい～",
+    "kanji": "携帯～",
+    "arti": "- yang mudah dibawa"
+  },
+  {
+    "kata": "こうじょう",
+    "kanji": "工場",
+    "arti": "Pabrik"
+  },
+  {
+    "kata": "けんこう",
+    "kanji": "健康",
+    "arti": "Kesehatan"
+  },
+  {
+    "kata": "けんどう",
+    "kanji": "剣道",
+    "arti": "Kendo"
+  },
+  {
+    "kata": "まいしゅう",
+    "kanji": "毎週",
+    "arti": "Setiap minggu"
+  },
+  {
+    "kata": "まいつき",
+    "kanji": "毎月",
+    "arti": "Setiap bulan"
+  },
+  {
+    "kata": "まいとし／まいねん",
+    "kanji": "毎年",
+    "arti": "Setiap tahun"
+  },
+  {
+    "kata": "やっと",
+    "kanji": "",
+    "arti": "Akhirnya"
+  },
+  {
+    "kata": "かなり",
+    "kanji": "",
+    "arti": "Lumayan, agak"
+  },
+  {
+    "kata": "かならず",
+    "kanji": "必ず",
+    "arti": "Selalu,pasti"
+  },
+  {
+    "kata": "ぜったいに",
+    "kanji": "絶対に",
+    "arti": "Sama sekali,bagaimanapun (diikuti bentuk negatif)"
+  },
+  {
+    "kata": "じょうずに",
+    "kanji": "上手に",
+    "arti": "Dengan pandai"
+  },
+  {
+    "kata": "できるだけ",
+    "kanji": "",
+    "arti": "Sedapat mungkin, sebisa mungkin,sebisanya"
+  },
+  {
+    "kata": "このごろ",
+    "kanji": "",
+    "arti": "Akhir-akhir ini"
+  },
+  {
+    "kata": "～ずつ",
+    "kanji": "",
+    "arti": "- demi -"
+  },
+  {
+    "kata": "そのほうが～",
+    "kanji": "",
+    "arti": "Yang itu lebih -"
+  },
+  {
+    "kata": "おきゃくさま",
+    "kanji": "お客様",
+    "arti": "Langganan, tamu"
+  },
+  {
+    "kata": "とくべつな",
+    "kanji": "特別な",
+    "arti": "Istimewa, khusus"
+  },
+  {
+    "kata": "していらっしゃいます",
+    "kanji": "",
+    "arti": "Sedang melakukan (hormat)"
+  },
+  {
+    "kata": "すいえい",
+    "kanji": "水泳",
+    "arti": "Renang"
+  },
+  {
+    "kata": "～とか～とか",
+    "kanji": "",
+    "arti": "Atau,atau dan lain-lain"
+  },
+  {
+    "kata": "タンゴ",
+    "kanji": "",
+    "arti": "Tango(tarian argentina)"
+  },
+  {
+    "kata": "チャレンジします",
+    "kanji": "",
+    "arti": "Menantang"
+  },
+  {
+    "kata": "きもち",
+    "kanji": "気持ち",
+    "arti": "Keinginan,perasaan"
+  },
+  {
+    "kata": "のりもの",
+    "kanji": "乗り物",
+    "arti": "Kendaraan"
+  },
+  {
+    "kata": "れきし",
+    "kanji": "歴史",
+    "arti": "Sejarah"
+  },
+  {
+    "kata": "～せいき",
+    "kanji": "～世紀",
+    "arti": "Abad"
+  },
+  {
+    "kata": "とおく",
+    "kanji": "遠く",
+    "arti": "Jauh, tempat yang jauh"
+  },
+  {
+    "kata": "きしゃ",
+    "kanji": "汽車",
+    "arti": "Kereta api"
+  },
+  {
+    "kata": "きせん",
+    "kanji": "汽船",
+    "arti": "Kapal api"
+  },
+  {
+    "kata": "おおぜいの～",
+    "kanji": "大勢の～",
+    "arti": "Banyak (orang)"
+  },
+  {
+    "kata": "はこびます",
+    "kanji": "運びます",
+    "arti": "Membawa, mengangkut"
+  },
+  {
+    "kata": "とびます",
+    "kanji": "飛びます",
+    "arti": "Terbang"
+  },
+  {
+    "kata": "あんぜんな",
+    "kanji": "安全な",
+    "arti": "Aman"
+  },
+  {
+    "kata": "うちゅう",
+    "kanji": "宇宙",
+    "arti": "Luar angkasa"
+  },
+  {
+    "kata": "ちきゅう",
+    "kanji": "地球",
+    "arti": "Bumi"
+  },
+  {
+    "kata": "きそくただしいせいかつをする",
+    "kanji": "",
+    "arti": "Hidup secara teratur"
+  },
+  {
+    "kata": "はやね、はやおきをする",
+    "kanji": "",
+    "arti": "Cepat tidur dan bangun lebih awal"
+  },
+  {
+    "kata": "うんどうする",
+    "kanji": "",
+    "arti": "Berolahraga"
+  },
+  {
+    "kata": "よくあるく",
+    "kanji": "",
+    "arti": "Banyak berjalan kaki"
+  },
+  {
+    "kata": "すききらいがない",
+    "kanji": "",
+    "arti": "Tidak pilih-pilih makanan"
+  },
+  {
+    "kata": "えいようのバランスをかんがえてたべる",
+    "kanji": "",
+    "arti": "Makan dengan mempertimbangkan keseimbangan gizi"
+  },
+  {
+    "kata": "けんこうしだんをうける",
+    "kanji": "",
+    "arti": "Memeriksa kesehatan"
+  },
+  {
+    "kata": "よふかしをする",
+    "kanji": "",
+    "arti": "Sering bergadang"
+  },
+  {
+    "kata": "あまりうんどうしない",
+    "kanji": "",
+    "arti": "Kurang berolahraga"
+  },
+  {
+    "kata": "すききらいがある",
+    "kanji": "",
+    "arti": "Pilih-pilih makanan"
+  },
+  {
+    "kata": "よくインスタントしょくひんをたべる",
+    "kanji": "",
+    "arti": "Sering mengkonsumsi makanan instan"
+  },
+  {
+    "kata": "がいしょくがおおい",
+    "kanji": "",
+    "arti": "Sering makan di luar"
+  },
+  {
+    "kata": "たばこをすう",
+    "kanji": "",
+    "arti": "Banyak merokok"
+  },
+  {
+    "kata": "よくおさけをのむ",
+    "kanji": "",
+    "arti": "Sering minum-minuman keras"
+  },
+  {
+    "kata": "えいようそ",
+    "kanji": "栄養素",
+    "arti": "Nutrisi"
+  },
+  {
+    "kata": "ふくむ",
+    "kanji": "含む",
+    "arti": "mengandung"
+  },
+  {
+    "kata": "たんすいかぶつ",
+    "kanji": "炭水化物",
+    "arti": "Karbohidrat"
+  },
+  {
+    "kata": "いも",
+    "kanji": "",
+    "arti": "Lemak"
+  },
+  {
+    "kata": "しぼう",
+    "kanji": "脂肪",
+    "arti": "Umbi-umbian"
+  },
+  {
+    "kata": "とうふ",
+    "kanji": "",
+    "arti": "Tahu"
+  },
+  {
+    "kata": "たんぱくしつ",
+    "kanji": "たんぱく質",
+    "arti": "Protein"
+  },
+  {
+    "kata": "まめ",
+    "kanji": "豆",
+    "arti": "Kacang-kacangan"
+  },
+  {
+    "kata": "のり",
+    "kanji": "",
+    "arti": "Rumput laut kering"
+  },
+  {
+    "kata": "カルシウム",
+    "kanji": "",
+    "arti": "Kalsium"
+  },
+  {
+    "kata": "かいそう",
+    "kanji": "海草",
+    "arti": "Rumput laut basah"
+  },
+  {
+    "kata": "ビタミン",
+    "kanji": "",
+    "arti": "Vitamin"
+  }
+]

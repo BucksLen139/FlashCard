@@ -1,0 +1,277 @@
+[
+  {
+    "kata": "おぼえます",
+    "kanji": "覚えます",
+    "arti": "Mengingat"
+  },
+  {
+    "kata": "わすれます",
+    "kanji": "忘れます",
+    "arti": "Lupa"
+  },
+  {
+    "kata": "なくします",
+    "kanji": "",
+    "arti": "Kehilangan, hilang"
+  },
+  {
+    "kata": "はらいます",
+    "kanji": "払います",
+    "arti": "Membayar"
+  },
+  {
+    "kata": "かえします",
+    "kanji": "返します",
+    "arti": "Mengembalikan"
+  },
+  {
+    "kata": "でかけます",
+    "kanji": "出かけます",
+    "arti": "Keluar rumah"
+  },
+  {
+    "kata": "ぬぎます",
+    "kanji": "脱ぎます",
+    "arti": "Melepas pakaian"
+  },
+  {
+    "kata": "もっていきます",
+    "kanji": "持って行きます",
+    "arti": "Membawa pergi"
+  },
+  {
+    "kata": "もってきます",
+    "kanji": "持って来ます",
+    "arti": "Membawa datang"
+  },
+  {
+    "kata": "しんぱいします",
+    "kanji": "心配します",
+    "arti": "Khawatir"
+  },
+  {
+    "kata": "ざんぎょうします",
+    "kanji": "残業します",
+    "arti": "Lembur"
+  },
+  {
+    "kata": "しゅっちょうします",
+    "kanji": "出張します",
+    "arti": "Dinas"
+  },
+  {
+    "kata": "たいせつな",
+    "kanji": "大切な",
+    "arti": "Penting"
+  },
+  {
+    "kata": "だいじょうぶな",
+    "kanji": "大丈夫な",
+    "arti": "Tidak apa-apa"
+  },
+  {
+    "kata": "あぶない",
+    "kanji": "危ない",
+    "arti": "Berbahaya"
+  },
+  {
+    "kata": "きんえん",
+    "kanji": "禁煙",
+    "arti": "Dilarang merokok"
+  },
+  {
+    "kata": "けんこうほけんしょう",
+    "kanji": "健康保険証",
+    "arti": "Kartu asuransi kesehatan"
+  },
+  {
+    "kata": "ねつ",
+    "kanji": "熱",
+    "arti": "Demam"
+  },
+  {
+    "kata": "びょうき",
+    "kanji": "病気",
+    "arti": "Sakit"
+  },
+  {
+    "kata": "くすり",
+    "kanji": "薬",
+    "arti": "Obat"
+  },
+  {
+    "kata": "おふろ",
+    "kanji": "",
+    "arti": "Kamar mandi"
+  },
+  {
+    "kata": "うわぎ",
+    "kanji": "上着",
+    "arti": "Baju,jaket"
+  },
+  {
+    "kata": "したぎ",
+    "kanji": "下着",
+    "arti": "Pakaian dalam"
+  },
+  {
+    "kata": "までに",
+    "kanji": "",
+    "arti": "Sampai dengan ( menyatakan batas waktu )"
+  },
+  {
+    "kata": "ですから",
+    "kanji": "",
+    "arti": "Oleh karena itu"
+  },
+  {
+    "kata": "どうしましたか",
+    "kanji": "",
+    "arti": "Apa yang terjadi , ada masalah apa?"
+  },
+  {
+    "kata": "のど",
+    "kanji": "",
+    "arti": "Tenggorokan"
+  },
+  {
+    "kata": "いたい",
+    "kanji": "痛い",
+    "arti": "Sakit (nyeri)"
+  },
+  {
+    "kata": "かぜ",
+    "kanji": "",
+    "arti": "Masuk angin"
+  },
+  {
+    "kata": "それから",
+    "kanji": "",
+    "arti": "Setelah itu, kemudian , dan"
+  },
+  {
+    "kata": "おだいじに",
+    "kanji": "お大事に",
+    "arti": "Semoga lekas sembuh"
+  },
+  {
+    "kata": "あたまがいたい",
+    "kanji": "頭が痛い",
+    "arti": "Sakit kepala"
+  },
+  {
+    "kata": "おなががいたい",
+    "kanji": "",
+    "arti": "Sakit perut"
+  },
+  {
+    "kata": "はがいたい",
+    "kanji": "歯が痛い",
+    "arti": "Sakit gigi"
+  },
+  {
+    "kata": "ねつがあります",
+    "kanji": "熱があります",
+    "arti": "Demam"
+  },
+  {
+    "kata": "せきがでます",
+    "kanji": "せきが出ます",
+    "arti": "Batuk"
+  },
+  {
+    "kata": "はなみずがでます",
+    "kanji": "鼻水が出ます",
+    "arti": "Pilek"
+  },
+  {
+    "kata": "ちがでます",
+    "kanji": "血が出ます",
+    "arti": "Berdarah"
+  },
+  {
+    "kata": "はきけがします",
+    "kanji": "吐き気がします",
+    "arti": "Mual"
+  },
+  {
+    "kata": "さむけがします",
+    "kanji": "寒気がします",
+    "arti": "Kedinginan"
+  },
+  {
+    "kata": "めまいがします",
+    "kanji": "",
+    "arti": "Pusing"
+  },
+  {
+    "kata": "げりをします",
+    "kanji": "下痢をします",
+    "arti": "Mencret, diare"
+  },
+  {
+    "kata": "べんぴをします",
+    "kanji": "便秘をします",
+    "arti": "Sembelit"
+  },
+  {
+    "kata": "けがをします",
+    "kanji": "",
+    "arti": "Terluka"
+  },
+  {
+    "kata": "やけどをします",
+    "kanji": "",
+    "arti": "Terbakar"
+  },
+  {
+    "kata": "しょくよくがありません",
+    "kanji": "食欲がありません",
+    "arti": "Tidak nafsu makan"
+  },
+  {
+    "kata": "かたがこります",
+    "kanji": "肩が凝ります",
+    "arti": "Bahu pegal"
+  },
+  {
+    "kata": "からだがだるい",
+    "kanji": "体がだるい",
+    "arti": "Badan lemas"
+  },
+  {
+    "kata": "かゆい",
+    "kanji": "",
+    "arti": "Gatal"
+  },
+  {
+    "kata": "インフルエンザ",
+    "kanji": "",
+    "arti": "Flu, influenza"
+  },
+  {
+    "kata": "もうちょう",
+    "kanji": "盲腸",
+    "arti": "Usus buntu"
+  },
+  {
+    "kata": "ぎっくりごし",
+    "kanji": "ぎっくり腰",
+    "arti": "Sakit pinggang"
+  },
+  {
+    "kata": "ねんざ",
+    "kanji": "",
+    "arti": "Keseleo"
+  },
+  {
+    "kata": "こっせつ",
+    "kanji": "骨折",
+    "arti": "Patah tulang"
+  },
+  {
+    "kata": "ふつかよい",
+    "kanji": "二日酔い",
+    "arti": "Efek sesudah minum"
+  }
+]

@@ -1,0 +1,347 @@
+[
+  {
+    "kata": "にげます",
+    "kanji": "逃げます",
+    "arti": "Melarikan diri"
+  },
+  {
+    "kata": "さわぎます",
+    "kanji": "騒ぎます",
+    "arti": "Berbuat gaduh, ribut"
+  },
+  {
+    "kata": "あきらめます",
+    "kanji": "",
+    "arti": "Menerima nasib, putus asa"
+  },
+  {
+    "kata": "なげます",
+    "kanji": "投げます",
+    "arti": "Melempar"
+  },
+  {
+    "kata": "まもります",
+    "kanji": "守ります",
+    "arti": "Mematuhi"
+  },
+  {
+    "kata": "あげます",
+    "kanji": "上げます",
+    "arti": "Menaikkan"
+  },
+  {
+    "kata": "さげます",
+    "kanji": "下げます",
+    "arti": "Menurunkan"
+  },
+  {
+    "kata": "つたえます",
+    "kanji": "伝えます",
+    "arti": "Menyampaikan"
+  },
+  {
+    "kata": "ちゅういします（に）",
+    "kanji": "注意します",
+    "arti": "Memperhatikan"
+  },
+  {
+    "kata": "はずします（せきを）",
+    "kanji": "外します",
+    "arti": "Tidak ada (ditempat)"
+  },
+  {
+    "kata": "だめな",
+    "kanji": "",
+    "arti": "Jangan,tidak boleh,tidak bisa"
+  },
+  {
+    "kata": "せき",
+    "kanji": "席",
+    "arti": "Tempat duduk"
+  },
+  {
+    "kata": "ファイト",
+    "kanji": "",
+    "arti": "Berjuang"
+  },
+  {
+    "kata": "マーク",
+    "kanji": "",
+    "arti": "Tanda"
+  },
+  {
+    "kata": "ボール",
+    "kanji": "",
+    "arti": "Bola"
+  },
+  {
+    "kata": "せんたくき",
+    "kanji": "洗濯機",
+    "arti": "Mesin cuci"
+  },
+  {
+    "kata": "～き",
+    "kanji": "～機",
+    "arti": "Mesin ～"
+  },
+  {
+    "kata": "きそく",
+    "kanji": "規則",
+    "arti": "Peraturan"
+  },
+  {
+    "kata": "しようきんし",
+    "kanji": "使用禁止",
+    "arti": "Dilarang pakai"
+  },
+  {
+    "kata": "たちいりきんし",
+    "kanji": "立入禁止",
+    "arti": "Dilarang masuk"
+  },
+  {
+    "kata": "いりぐち",
+    "kanji": "入口",
+    "arti": "Pintu masuk"
+  },
+  {
+    "kata": "でぐち",
+    "kanji": "出口",
+    "arti": "Pintu keluar"
+  },
+  {
+    "kata": "ひじょうぐち",
+    "kanji": "非常口",
+    "arti": "Pintu darurat"
+  },
+  {
+    "kata": "むりょう",
+    "kanji": "無料",
+    "arti": "Gratis"
+  },
+  {
+    "kata": "ほんじつきゅうぎょう",
+    "kanji": "本日休業",
+    "arti": "Hari ini tutup"
+  },
+  {
+    "kata": "えいぎょうちゅう",
+    "kanji": "営業中",
+    "arti": "Buka"
+  },
+  {
+    "kata": "しようちゅう",
+    "kanji": "使用中",
+    "arti": "Sedang dipakai"
+  },
+  {
+    "kata": "～ちゅう",
+    "kanji": "～中",
+    "arti": "Sedang～/dalam ～"
+  },
+  {
+    "kata": "どういう～",
+    "kanji": "",
+    "arti": "Apa ～/ bagaimana ～"
+  },
+  {
+    "kata": "もう",
+    "kanji": "",
+    "arti": "Tidak ～lagi (diikuti dengan bentuk negatif)"
+  },
+  {
+    "kata": "あと～",
+    "kanji": "",
+    "arti": "Tinggal ～lagi"
+  },
+  {
+    "kata": "ちゅうしゃいはん",
+    "kanji": "駐車違反",
+    "arti": "Pelanggaran parkir"
+  },
+  {
+    "kata": "そりゃあ",
+    "kanji": "",
+    "arti": "Hal itu"
+  },
+  {
+    "kata": "～いない",
+    "kanji": "～以内",
+    "arti": "Dalam ～"
+  },
+  {
+    "kata": "けいさつ",
+    "kanji": "警察",
+    "arti": "Polisi"
+  },
+  {
+    "kata": "ばっきん",
+    "kanji": "罰金",
+    "arti": "Denda"
+  },
+  {
+    "kata": "でんぽう",
+    "kanji": "電報",
+    "arti": "Telegram"
+  },
+  {
+    "kata": "ひとびと",
+    "kanji": "人々",
+    "arti": "Orang-orang"
+  },
+  {
+    "kata": "きゅうよう",
+    "kanji": "急用",
+    "arti": "Urusan/tugas mendadak"
+  },
+  {
+    "kata": "うちます（を）",
+    "kanji": "打ちます",
+    "arti": "Mengirim (telegram)"
+  },
+  {
+    "kata": "でんぽうだい",
+    "kanji": "電報代",
+    "arti": "Biaya telegram"
+  },
+  {
+    "kata": "できるだけ",
+    "kanji": "",
+    "arti": "Sebisa mungkin / sedapat mungkin"
+  },
+  {
+    "kata": "みじかく",
+    "kanji": "短く",
+    "arti": "Dengan pendek/singkat"
+  },
+  {
+    "kata": "また",
+    "kanji": "",
+    "arti": "Dan"
+  },
+  {
+    "kata": "たとえば",
+    "kanji": "例えば",
+    "arti": "Misalnya,contohnya"
+  },
+  {
+    "kata": "キトク",
+    "kanji": "",
+    "arti": "Yang gawat, koma"
+  },
+  {
+    "kata": "おもいびょうき",
+    "kanji": "重い病気",
+    "arti": "Sakit keras/parah"
+  },
+  {
+    "kata": "あす",
+    "kanji": "明日",
+    "arti": "Besok"
+  },
+  {
+    "kata": "るす",
+    "kanji": "留守",
+    "arti": "Tidak ada di rumah"
+  },
+  {
+    "kata": "るすばん",
+    "kanji": "留守番",
+    "arti": "Penjaga rumah (ketika yang punya rumah bepergian)"
+  },
+  {
+    "kata": "おいわい",
+    "kanji": "お祝い",
+    "arti": "Perayaan"
+  },
+  {
+    "kata": "なくなります",
+    "kanji": "亡くなります",
+    "arti": "Meninggal"
+  },
+  {
+    "kata": "かなしみ",
+    "kanji": "悲しみ",
+    "arti": "Kesedihan,rasa sedih"
+  },
+  {
+    "kata": "りようします",
+    "kanji": "利用します",
+    "arti": "Memakai,menggunakan"
+  },
+  {
+    "kata": "ひょうしき",
+    "kanji": "標識",
+    "arti": "Petunjuk"
+  },
+  {
+    "kata": "じゅんびちゅう",
+    "kanji": "準備中",
+    "arti": "Dalam persiapan"
+  },
+  {
+    "kata": "へいてん",
+    "kanji": "閉店",
+    "arti": "Tutup"
+  },
+  {
+    "kata": "ていきゅうび",
+    "kanji": "定休日",
+    "arti": "Hari libur tetap"
+  },
+  {
+    "kata": "けしょうしつ",
+    "kanji": "化粧室",
+    "arti": "Kamar kecil"
+  },
+  {
+    "kata": "きんえんせき",
+    "kanji": "禁煙席",
+    "arti": "Tempat duduk bebas rokok"
+  },
+  {
+    "kata": "よやくせき",
+    "kanji": "予約席",
+    "arti": "Tempat duduk yang telah dipesan"
+  },
+  {
+    "kata": "かきげんきん",
+    "kanji": "✐気厳禁",
+    "arti": "Mudah terbakar, larangan menyalakan api"
+  },
+  {
+    "kata": "われものちゅうい",
+    "kanji": "割れ物注意",
+    "arti": ""
+  },
+  {
+    "kata": "うんてんしょしんしゃちゅうい",
+    "kanji": "運転初心者注意",
+    "arti": "Tanda bagi pengemudi yang baru mendapatkan SIM"
+  },
+  {
+    "kata": "こうじちゅう",
+    "kanji": "工事中",
+    "arti": "Dalam perbaikan"
+  },
+  {
+    "kata": "えんそけいひょうはくざいふか",
+    "kanji": "塩素系漂白剤不可",
+    "arti": "Jangan gunakan pemutih"
+  },
+  {
+    "kata": "てあらい",
+    "kanji": "手洗い",
+    "arti": "Cuci dengan tangan"
+  },
+  {
+    "kata": "アイロン（ていおん）",
+    "kanji": "アイロン（低温）",
+    "arti": "Harus disetrika dalam suhu rendah"
+  },
+  {
+    "kata": "ドライクリーニング",
+    "kanji": "",
+    "arti": "Hanya untuk di dry cleaning"
+  }
+]

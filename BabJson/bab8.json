@@ -1,0 +1,337 @@
+[
+  {
+    "kata": "ハンサム（な）",
+    "kanji": "",
+    "arti": "Tampan / gagah / ganteng"
+  },
+  {
+    "kata": "きれい（な）",
+    "kanji": "",
+    "arti": "Cantik / bersih"
+  },
+  {
+    "kata": "しずか（な）",
+    "kanji": "静香（な）",
+    "arti": "Sunyi / tenang"
+  },
+  {
+    "kata": "にぎやか（な）",
+    "kanji": "",
+    "arti": "Ramai"
+  },
+  {
+    "kata": "ゆうめい（な）",
+    "kanji": "有名（な）",
+    "arti": "Terkenal"
+  },
+  {
+    "kata": "しんせつ（な）",
+    "kanji": "新設（な）",
+    "arti": "Baik hati"
+  },
+  {
+    "kata": "げんき（な）",
+    "kanji": "元気（な）",
+    "arti": "Sehat"
+  },
+  {
+    "kata": "ひま（な）",
+    "kanji": "暇（な）",
+    "arti": "Senggang"
+  },
+  {
+    "kata": "べんり（な）",
+    "kanji": "便利（な）",
+    "arti": "Praktis"
+  },
+  {
+    "kata": "すてき（な）",
+    "kanji": "",
+    "arti": "Bagus"
+  },
+  {
+    "kata": "おおきい",
+    "kanji": "大きい",
+    "arti": "Besar"
+  },
+  {
+    "kata": "ちいさい",
+    "kanji": "小さい",
+    "arti": "Kecil"
+  },
+  {
+    "kata": "あたらしい",
+    "kanji": "新しい",
+    "arti": "Baru"
+  },
+  {
+    "kata": "ふるい",
+    "kanji": "古い",
+    "arti": "Lama / tua"
+  },
+  {
+    "kata": "いい（よい）",
+    "kanji": "",
+    "arti": "Baik / bagus"
+  },
+  {
+    "kata": "わるい",
+    "kanji": "悪い",
+    "arti": "Jelek"
+  },
+  {
+    "kata": "あつい",
+    "kanji": "暑い、熱い",
+    "arti": "Panas"
+  },
+  {
+    "kata": "さむい",
+    "kanji": "寒い",
+    "arti": "Dingin suhu"
+  },
+  {
+    "kata": "つめたい",
+    "kanji": "冷たい",
+    "arti": "Dingin benda"
+  },
+  {
+    "kata": "むずかしい",
+    "kanji": "難しい",
+    "arti": "Sulit / susah"
+  },
+  {
+    "kata": "やさしい",
+    "kanji": "易しい",
+    "arti": "Mudah / gampang"
+  },
+  {
+    "kata": "たかい",
+    "kanji": "高い",
+    "arti": "Mahal / tinggi"
+  },
+  {
+    "kata": "やすい",
+    "kanji": "安い",
+    "arti": "Murah"
+  },
+  {
+    "kata": "ひくい",
+    "kanji": "低い",
+    "arti": "Rendah"
+  },
+  {
+    "kata": "おもしろい",
+    "kanji": "",
+    "arti": "Menarik"
+  },
+  {
+    "kata": "おいしい",
+    "kanji": "",
+    "arti": "Enak"
+  },
+  {
+    "kata": "いそがしい",
+    "kanji": "忙しい",
+    "arti": "Sibuk"
+  },
+  {
+    "kata": "たのしい",
+    "kanji": "楽しい",
+    "arti": "Senang"
+  },
+  {
+    "kata": "しろい",
+    "kanji": "白い",
+    "arti": "Putih"
+  },
+  {
+    "kata": "くろい",
+    "kanji": "黒い",
+    "arti": "Hitam"
+  },
+  {
+    "kata": "あかい",
+    "kanji": "赤い",
+    "arti": "Merah"
+  },
+  {
+    "kata": "あおい",
+    "kanji": "青い",
+    "arti": "Biru"
+  },
+  {
+    "kata": "さくら",
+    "kanji": "桜",
+    "arti": "Sakura"
+  },
+  {
+    "kata": "やま",
+    "kanji": "山",
+    "arti": "Gunung"
+  },
+  {
+    "kata": "まち",
+    "kanji": "町",
+    "arti": "Kota"
+  },
+  {
+    "kata": "たべもの",
+    "kanji": "食べ物",
+    "arti": "Makanan"
+  },
+  {
+    "kata": "ところ",
+    "kanji": "所",
+    "arti": "Tempat"
+  },
+  {
+    "kata": "りょう",
+    "kanji": "寮",
+    "arti": "Asrama"
+  },
+  {
+    "kata": "レストラン",
+    "kanji": "",
+    "arti": "Restoran"
+  },
+  {
+    "kata": "せいかつ",
+    "kanji": "生活",
+    "arti": "Kehidupan"
+  },
+  {
+    "kata": "しごと",
+    "kanji": "仕事",
+    "arti": "Pekerjaan"
+  },
+  {
+    "kata": "どう",
+    "kanji": "",
+    "arti": "Bagaimana?"
+  },
+  {
+    "kata": "どんな～",
+    "kanji": "",
+    "arti": "Yang bagaimana ?"
+  },
+  {
+    "kata": "とても",
+    "kanji": "",
+    "arti": "Sangat / ~sekali"
+  },
+  {
+    "kata": "あまり",
+    "kanji": "",
+    "arti": "Tidak begitu ~ / kurang begitu ~"
+  },
+  {
+    "kata": "そして",
+    "kanji": "",
+    "arti": "Kemudian"
+  },
+  {
+    "kata": "～が～",
+    "kanji": "",
+    "arti": "Tetapi"
+  },
+  {
+    "kata": "おげんきですか",
+    "kanji": "お元気ですか",
+    "arti": "Apa kabar ?"
+  },
+  {
+    "kata": "そうですね",
+    "kanji": "",
+    "arti": "Bagaimana ya?"
+  },
+  {
+    "kata": "～もういっぱいいかがですか",
+    "kanji": "",
+    "arti": "Mau nambah secangkir lagi ?"
+  },
+  {
+    "kata": "（いいえ）けっこうです",
+    "kanji": "",
+    "arti": "Cukup"
+  },
+  {
+    "kata": "そろそろしつれいします",
+    "kanji": "そろそろ失礼します",
+    "arti": "Maaf saya mau pamit dulu"
+  },
+  {
+    "kata": "いいえ",
+    "kanji": "",
+    "arti": "Sama-sama"
+  },
+  {
+    "kata": "またいらっしゃってください",
+    "kanji": "",
+    "arti": "Silakan datang lagi"
+  },
+  {
+    "kata": "シャンハイ",
+    "kanji": "",
+    "arti": "Shanghai"
+  },
+  {
+    "kata": "みどり",
+    "kanji": "",
+    "arti": "Hijau"
+  },
+  {
+    "kata": "むらさき",
+    "kanji": "",
+    "arti": "Ungu"
+  },
+  {
+    "kata": "きいろい",
+    "kanji": "",
+    "arti": "Kuning"
+  },
+  {
+    "kata": "ちゃいろい",
+    "kanji": "",
+    "arti": "coklat"
+  },
+  {
+    "kata": "ピンク",
+    "kanji": "",
+    "arti": "Merah muda"
+  },
+  {
+    "kata": "オレンジ",
+    "kanji": "",
+    "arti": "Oranye"
+  },
+  {
+    "kata": "グレー",
+    "kanji": "",
+    "arti": "Abu-abu"
+  },
+  {
+    "kata": "ベージュ",
+    "kanji": "",
+    "arti": "krem"
+  },
+  {
+    "kata": "はる",
+    "kanji": "春",
+    "arti": "Musim semi"
+  },
+  {
+    "kata": "なつ",
+    "kanji": "夏",
+    "arti": "Musim panas"
+  },
+  {
+    "kata": "あき",
+    "kanji": "秋",
+    "arti": "Musim gugur"
+  },
+  {
+    "kata": "ふゆ",
+    "kanji": "冬",
+    "arti": "Musim dingin"
+  }
+]

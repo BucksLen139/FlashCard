@@ -1,0 +1,452 @@
+[
+  {
+    "kata": "たべます",
+    "kanji": "食べます",
+    "arti": "Makan"
+  },
+  {
+    "kata": "のみます",
+    "kanji": "飲みます",
+    "arti": "Minum"
+  },
+  {
+    "kata": "すいます",
+    "kanji": "吸います",
+    "arti": "Menghisap / merokok"
+  },
+  {
+    "kata": "みます",
+    "kanji": "見ます",
+    "arti": "Melihat / menonton"
+  },
+  {
+    "kata": "ききます",
+    "kanji": "聞きます",
+    "arti": "Mendengar"
+  },
+  {
+    "kata": "よみます",
+    "kanji": "読みます",
+    "arti": "Membaca"
+  },
+  {
+    "kata": "かきます",
+    "kanji": "書きます",
+    "arti": "Menulis / menggambar"
+  },
+  {
+    "kata": "かいます",
+    "kanji": "買います",
+    "arti": "Membeli"
+  },
+  {
+    "kata": "とります",
+    "kanji": "撮ります",
+    "arti": "Mengambi (foto) / memotret"
+  },
+  {
+    "kata": "します",
+    "kanji": "",
+    "arti": "Melakukan / mengerjakan / berbuat"
+  },
+  {
+    "kata": "あいます",
+    "kanji": "会います",
+    "arti": "Bertemu"
+  },
+  {
+    "kata": "ごはん",
+    "kanji": "ご飯",
+    "arti": "Nasi"
+  },
+  {
+    "kata": "あさごはん",
+    "kanji": "朝ご飯",
+    "arti": "Makan pagi / sarapan"
+  },
+  {
+    "kata": "ひるごはん",
+    "kanji": "昼ご飯",
+    "arti": "Makan siang"
+  },
+  {
+    "kata": "ばんごはん",
+    "kanji": "晩ご飯",
+    "arti": "Makan malam"
+  },
+  {
+    "kata": "パン",
+    "kanji": "",
+    "arti": "Roti"
+  },
+  {
+    "kata": "たまご",
+    "kanji": "卵",
+    "arti": "Telur"
+  },
+  {
+    "kata": "にく",
+    "kanji": "肉",
+    "arti": "Daging"
+  },
+  {
+    "kata": "さかな",
+    "kanji": "魚",
+    "arti": "Ikan"
+  },
+  {
+    "kata": "やさい",
+    "kanji": "野菜",
+    "arti": "Sayuran"
+  },
+  {
+    "kata": "くだもの",
+    "kanji": "果物",
+    "arti": "Buah-buahan"
+  },
+  {
+    "kata": "みず",
+    "kanji": "水",
+    "arti": "Air"
+  },
+  {
+    "kata": "おちゃ",
+    "kanji": "お茶",
+    "arti": "Teh jepang / teh hijau"
+  },
+  {
+    "kata": "こうちゃ",
+    "kanji": "紅茶",
+    "arti": "Teh"
+  },
+  {
+    "kata": "ぎゅうにゅう",
+    "kanji": "牛乳",
+    "arti": "Susu"
+  },
+  {
+    "kata": "ジュース",
+    "kanji": "",
+    "arti": "Jus"
+  },
+  {
+    "kata": "ビール",
+    "kanji": "",
+    "arti": "Bir"
+  },
+  {
+    "kata": "おさけ",
+    "kanji": "お酒",
+    "arti": "Minuman keras"
+  },
+  {
+    "kata": "たばこ",
+    "kanji": "",
+    "arti": "Rokok"
+  },
+  {
+    "kata": "てがみ",
+    "kanji": "手紙",
+    "arti": "Surat"
+  },
+  {
+    "kata": "レポート",
+    "kanji": "",
+    "arti": "Laporan"
+  },
+  {
+    "kata": "しゃしん",
+    "kanji": "写真",
+    "arti": "Foto"
+  },
+  {
+    "kata": "ビデオ",
+    "kanji": "",
+    "arti": "Kaset video"
+  },
+  {
+    "kata": "みせ",
+    "kanji": "店",
+    "arti": "Toko"
+  },
+  {
+    "kata": "にわ",
+    "kanji": "庭",
+    "arti": "Halaman"
+  },
+  {
+    "kata": "しゅくだい",
+    "kanji": "宿題",
+    "arti": "Pekerjaan rumah / PR"
+  },
+  {
+    "kata": "テニス",
+    "kanji": "",
+    "arti": "Tenis"
+  },
+  {
+    "kata": "サッカー",
+    "kanji": "",
+    "arti": "Sepak bola"
+  },
+  {
+    "kata": "はなみ",
+    "kanji": "花見",
+    "arti": "Hanami (menikmati bunga sakura)"
+  },
+  {
+    "kata": "なに",
+    "kanji": "何",
+    "arti": "Apa"
+  },
+  {
+    "kata": "いっしょに",
+    "kanji": "",
+    "arti": "Bersama-sama"
+  },
+  {
+    "kata": "ちょっと",
+    "kanji": "",
+    "arti": "Sebentar / sedikit"
+  },
+  {
+    "kata": "いつも",
+    "kanji": "",
+    "arti": "Selalu"
+  },
+  {
+    "kata": "ときどき",
+    "kanji": "時々",
+    "arti": "Kadang-kadang"
+  },
+  {
+    "kata": "それから",
+    "kanji": "",
+    "arti": "Setelah itu / kemudian"
+  },
+  {
+    "kata": "ええ",
+    "kanji": "",
+    "arti": "Ya"
+  },
+  {
+    "kata": "いいですね",
+    "kanji": "",
+    "arti": "Bagus ya / baik ya"
+  },
+  {
+    "kata": "わかりました",
+    "kanji": "分かりました",
+    "arti": "Mengerti / baik"
+  },
+  {
+    "kata": "じゃ、また",
+    "kanji": "",
+    "arti": "Ok, sampai jumpa besok"
+  },
+  {
+    "kata": "メキシコ",
+    "kanji": "",
+    "arti": "Meksiko"
+  },
+  {
+    "kata": "きゅうり",
+    "kanji": "",
+    "arti": "Timun"
+  },
+  {
+    "kata": "トマト",
+    "kanji": "",
+    "arti": "Tomat"
+  },
+  {
+    "kata": "なす",
+    "kanji": "",
+    "arti": "Terong"
+  },
+  {
+    "kata": "まめ",
+    "kanji": "",
+    "arti": "Kacang-kacangan"
+  },
+  {
+    "kata": "キャベツ",
+    "kanji": "",
+    "arti": "Kol"
+  },
+  {
+    "kata": "ねぎ",
+    "kanji": "",
+    "arti": "Daun bawang"
+  },
+  {
+    "kata": "はくさい",
+    "kanji": "",
+    "arti": "Sawi"
+  },
+  {
+    "kata": "ほうれんそう",
+    "kanji": "",
+    "arti": "Bayam"
+  },
+  {
+    "kata": "レタス",
+    "kanji": "",
+    "arti": "Letas"
+  },
+  {
+    "kata": "じゃがいも",
+    "kanji": "",
+    "arti": "Kentang"
+  },
+  {
+    "kata": "だいこん",
+    "kanji": "",
+    "arti": "Lobak"
+  },
+  {
+    "kata": "たまねぎ",
+    "kanji": "",
+    "arti": "Bawang"
+  },
+  {
+    "kata": "にんじん",
+    "kanji": "",
+    "arti": "Wortel"
+  },
+  {
+    "kata": "いちご",
+    "kanji": "",
+    "arti": "Stroberi"
+  },
+  {
+    "kata": "もも",
+    "kanji": "",
+    "arti": "Buah peach"
+  },
+  {
+    "kata": "すいか",
+    "kanji": "",
+    "arti": "Semangka"
+  },
+  {
+    "kata": "ぶどう",
+    "kanji": "",
+    "arti": "Anggur"
+  },
+  {
+    "kata": "なし",
+    "kanji": "",
+    "arti": "Pir"
+  },
+  {
+    "kata": "かき",
+    "kanji": "",
+    "arti": "Kesemek"
+  },
+  {
+    "kata": "みかん",
+    "kanji": "",
+    "arti": "Jeruk"
+  },
+  {
+    "kata": "りんご",
+    "kanji": "",
+    "arti": "Apel"
+  },
+  {
+    "kata": "バナナ",
+    "kanji": "",
+    "arti": "Pisang"
+  },
+  {
+    "kata": "ぎゅうにく",
+    "kanji": "",
+    "arti": "Daging sapi"
+  },
+  {
+    "kata": "とりにく",
+    "kanji": "",
+    "arti": "Daging ayam"
+  },
+  {
+    "kata": "ぶたにく",
+    "kanji": "",
+    "arti": "Daging babi"
+  },
+  {
+    "kata": "ソーセージ",
+    "kanji": "",
+    "arti": "Sosis"
+  },
+  {
+    "kata": "ハム",
+    "kanji": "",
+    "arti": "Ham"
+  },
+  {
+    "kata": "あじ",
+    "kanji": "",
+    "arti": "Ikan mackerel"
+  },
+  {
+    "kata": "いわし",
+    "kanji": "",
+    "arti": "Ikan sarden"
+  },
+  {
+    "kata": "さば",
+    "kanji": "",
+    "arti": "Ikan kembung"
+  },
+  {
+    "kata": "さんま",
+    "kanji": "",
+    "arti": "Ikan sauri pasifik"
+  },
+  {
+    "kata": "さけ",
+    "kanji": "",
+    "arti": "Ikan salmon"
+  },
+  {
+    "kata": "まぐろ",
+    "kanji": "",
+    "arti": "Ikan tuna"
+  },
+  {
+    "kata": "たい",
+    "kanji": "",
+    "arti": "Ikan kakap"
+  },
+  {
+    "kata": "たら",
+    "kanji": "",
+    "arti": "Ikan gabus"
+  },
+  {
+    "kata": "えび",
+    "kanji": "",
+    "arti": "Udang"
+  },
+  {
+    "kata": "かに",
+    "kanji": "",
+    "arti": "Kepiting"
+  },
+  {
+    "kata": "いか",
+    "kanji": "",
+    "arti": "Cumi-cumi"
+  },
+  {
+    "kata": "たこ",
+    "kanji": "",
+    "arti": "Gurita"
+  },
+  {
+    "kata": "こめ",
+    "kanji": "",
+    "arti": "Beras"
+  }
+]

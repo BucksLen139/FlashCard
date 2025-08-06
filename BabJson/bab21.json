@@ -1,0 +1,302 @@
+[
+  {
+    "kata": "おもいます",
+    "kanji": "思います",
+    "arti": "Mengira, berfikir"
+  },
+  {
+    "kata": "いいます",
+    "kanji": "言います",
+    "arti": "Berkata, mengatakan"
+  },
+  {
+    "kata": "かちます",
+    "kanji": "勝ちます",
+    "arti": "Menang"
+  },
+  {
+    "kata": "まけます",
+    "kanji": "負けます",
+    "arti": "Kalah"
+  },
+  {
+    "kata": "やくにたちます",
+    "kanji": "役に立ちます",
+    "arti": "Bermanfaat, berguna"
+  },
+  {
+    "kata": "うごきます",
+    "kanji": "動きます",
+    "arti": "Pindah, bergerak"
+  },
+  {
+    "kata": "やめます（を）",
+    "kanji": "",
+    "arti": "Berhenti"
+  },
+  {
+    "kata": "きをつけます",
+    "kanji": "気を付けます",
+    "arti": "Berhati-hati, berwaspada"
+  },
+  {
+    "kata": "りゅうがくします",
+    "kanji": "留学します",
+    "arti": "Studi di luar negeri"
+  },
+  {
+    "kata": "むだな",
+    "kanji": "",
+    "arti": "Sia-sia, tidak berguna"
+  },
+  {
+    "kata": "ふべんな",
+    "kanji": "不便な",
+    "arti": "Tidak praktis"
+  },
+  {
+    "kata": "すごい",
+    "kanji": "",
+    "arti": "Hebat"
+  },
+  {
+    "kata": "ほんとう",
+    "kanji": "",
+    "arti": "Betul ,benar"
+  },
+  {
+    "kata": "うそ",
+    "kanji": "",
+    "arti": "Bohong"
+  },
+  {
+    "kata": "じどうしゃ",
+    "kanji": "自動車",
+    "arti": "Mobil"
+  },
+  {
+    "kata": "こうつう",
+    "kanji": "交通",
+    "arti": "Lalu lintas"
+  },
+  {
+    "kata": "ぶっか",
+    "kanji": "物価",
+    "arti": "Harga barang"
+  },
+  {
+    "kata": "ニュース",
+    "kanji": "",
+    "arti": "Siaran, pengumuman"
+  },
+  {
+    "kata": "アニメ",
+    "kanji": "",
+    "arti": "Animasi"
+  },
+  {
+    "kata": "マンガ",
+    "kanji": "",
+    "arti": "Komik"
+  },
+  {
+    "kata": "デザイン",
+    "kanji": "",
+    "arti": "Desain, model"
+  },
+  {
+    "kata": "ゆめ",
+    "kanji": "夢",
+    "arti": "Mimpi"
+  },
+  {
+    "kata": "てんさい",
+    "kanji": "天才",
+    "arti": "Genius"
+  },
+  {
+    "kata": "しあい",
+    "kanji": "試合",
+    "arti": "Pertandingan"
+  },
+  {
+    "kata": "いけん",
+    "kanji": "意見",
+    "arti": "Pendapat"
+  },
+  {
+    "kata": "はなし",
+    "kanji": "話",
+    "arti": "Cerita"
+  },
+  {
+    "kata": "ちきゅう",
+    "kanji": "地球",
+    "arti": "Bumi"
+  },
+  {
+    "kata": "つき",
+    "kanji": "月",
+    "arti": "Bulan"
+  },
+  {
+    "kata": "さいきん",
+    "kanji": "最近",
+    "arti": "Akhir-akhir ini"
+  },
+  {
+    "kata": "たぶん",
+    "kanji": "",
+    "arti": "Mungkin, barangkali"
+  },
+  {
+    "kata": "きっと",
+    "kanji": "",
+    "arti": "Pasti"
+  },
+  {
+    "kata": "ほんとうに",
+    "kanji": "",
+    "arti": "Betul-betul"
+  },
+  {
+    "kata": "そんなに",
+    "kanji": "",
+    "arti": "Tidak begitu (diikuti kata negatif)"
+  },
+  {
+    "kata": "～について",
+    "kanji": "",
+    "arti": "Tentang ~"
+  },
+  {
+    "kata": "ひさしぶりですね",
+    "kanji": "久しぶりですね",
+    "arti": "Sudah lama tidak bertemu ya"
+  },
+  {
+    "kata": "もちろん",
+    "kanji": "",
+    "arti": "Tentu saja"
+  },
+  {
+    "kata": "やくしょくめい",
+    "kanji": "役職名",
+    "arti": "Nama-nama jabatan"
+  },
+  {
+    "kata": "とどうふけん",
+    "kanji": "都道府県",
+    "arti": "Prefektur"
+  },
+  {
+    "kata": "し",
+    "kanji": "市",
+    "arti": "Kota"
+  },
+  {
+    "kata": "まち",
+    "kanji": "町",
+    "arti": "Distrik,daerah"
+  },
+  {
+    "kata": "むら",
+    "kanji": "村",
+    "arti": "Desa"
+  },
+  {
+    "kata": "しゅしょう（ないかくそうりだいじん）",
+    "kanji": "首相（内閣総理大臣）",
+    "arti": "Perdana menteri"
+  },
+  {
+    "kata": "ちじ",
+    "kanji": "知事",
+    "arti": "Gubernur"
+  },
+  {
+    "kata": "しちょう",
+    "kanji": "市長",
+    "arti": "Wali kota"
+  },
+  {
+    "kata": "ちょうちょう",
+    "kanji": "町長",
+    "arti": "Kepala daerah"
+  },
+  {
+    "kata": "そんちょう",
+    "kanji": "村長",
+    "arti": "Kepala desa"
+  },
+  {
+    "kata": "がくちょう",
+    "kanji": "学長",
+    "arti": "Rektor"
+  },
+  {
+    "kata": "こうちょう",
+    "kanji": "校長",
+    "arti": "Kepala sekolah"
+  },
+  {
+    "kata": "えんちょう",
+    "kanji": "園長",
+    "arti": "Kepala TK"
+  },
+  {
+    "kata": "かいちょう",
+    "kanji": "会長",
+    "arti": "Ketua"
+  },
+  {
+    "kata": "じゅうやく",
+    "kanji": "重役",
+    "arti": "Direktur"
+  },
+  {
+    "kata": "ぶちょう",
+    "kanji": "部長",
+    "arti": "Kepala bagian"
+  },
+  {
+    "kata": "かちょう",
+    "kanji": "課長",
+    "arti": "Kepala seksi"
+  },
+  {
+    "kata": "とうどり",
+    "kanji": "頭取",
+    "arti": "Direktur bank"
+  },
+  {
+    "kata": "してんちょう",
+    "kanji": "支店長",
+    "arti": "Kepala kantor cabang"
+  },
+  {
+    "kata": "えきちょう",
+    "kanji": "駅長",
+    "arti": "Kepala stasiun"
+  },
+  {
+    "kata": "いんちょう",
+    "kanji": "院長",
+    "arti": "Direktur rumah sakit"
+  },
+  {
+    "kata": "かんごしちょう",
+    "kanji": "看護師長",
+    "arti": "Kepala perawat"
+  },
+  {
+    "kata": "けいさつ",
+    "kanji": "警察",
+    "arti": "Kantor polisi"
+  },
+  {
+    "kata": "しょちょう",
+    "kanji": "署長",
+    "arti": "Kepala kantor polisi"
+  }
+]

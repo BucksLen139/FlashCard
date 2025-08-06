@@ -1,0 +1,217 @@
+[
+  {
+    "kata": "つとめます",
+    "kanji": "努めます",
+    "arti": "Bekerja (untuk perusahaan)"
+  },
+  {
+    "kata": "やすみます",
+    "kanji": "休みます",
+    "arti": "Beristirahat"
+  },
+  {
+    "kata": "かけます",
+    "kanji": "掛けます",
+    "arti": "Duduk (di kursi)"
+  },
+  {
+    "kata": "すごします",
+    "kanji": "過ごします",
+    "arti": "Menghabiskan (waktu)"
+  },
+  {
+    "kata": "よります",
+    "kanji": "寄ります",
+    "arti": "Mampir (ke)"
+  },
+  {
+    "kata": "いらっしゃいます",
+    "kanji": "",
+    "arti": "Ada,pergi,datang (bentuk hormat います、いきます、きます)"
+  },
+  {
+    "kata": "めしあがります",
+    "kanji": "召し上がります",
+    "arti": "Makan,minum (bentuk hormat たべます、のみます)"
+  },
+  {
+    "kata": "おっしゃいます",
+    "kanji": "",
+    "arti": "Mengatakan (bentuk hormat いいます)"
+  },
+  {
+    "kata": "なさいます",
+    "kanji": "",
+    "arti": "Melakukan (bentuk hormat します)"
+  },
+  {
+    "kata": "ごらんになります",
+    "kanji": "ご覧になります",
+    "arti": "Melihat (bentuk hormat みます)"
+  },
+  {
+    "kata": "ごぞんじです",
+    "kanji": "ご存じです",
+    "arti": "Mengetahui,kenal (bentuk hormat しっています)"
+  },
+  {
+    "kata": "あいさつ",
+    "kanji": "",
+    "arti": "Salam"
+  },
+  {
+    "kata": "はいざら",
+    "kanji": "灰皿",
+    "arti": "Asbak"
+  },
+  {
+    "kata": "りょかん",
+    "kanji": "旅館",
+    "arti": "Penginapan ala jepang"
+  },
+  {
+    "kata": "かいじょう",
+    "kanji": "会場",
+    "arti": "Tempat pertemuan"
+  },
+  {
+    "kata": "バスてい",
+    "kanji": "バス停",
+    "arti": "Halte bis"
+  },
+  {
+    "kata": "ぼうえき",
+    "kanji": "貿易",
+    "arti": "Perdagangan"
+  },
+  {
+    "kata": "～さま",
+    "kanji": "～様",
+    "arti": "Kata hormat ～さん"
+  },
+  {
+    "kata": "かえりに",
+    "kanji": "帰りに",
+    "arti": "Pada waktu pulang"
+  },
+  {
+    "kata": "たまに",
+    "kanji": "",
+    "arti": "Sesekali"
+  },
+  {
+    "kata": "ちょっとも",
+    "kanji": "",
+    "arti": "Sama sekali (diikuti bentuk negatif)"
+  },
+  {
+    "kata": "えんりょなく",
+    "kanji": "遠慮なく",
+    "arti": "Tanpa malu-malu"
+  },
+  {
+    "kata": "～ねん～くみ",
+    "kanji": "～年～組",
+    "arti": "Kelas---,---"
+  },
+  {
+    "kata": "では",
+    "kanji": "",
+    "arti": "Kalau begitu (bentuk hormat じゃ)"
+  },
+  {
+    "kata": "だします",
+    "kanji": "出します",
+    "arti": "Demam"
+  },
+  {
+    "kata": "よろしくおつたえてください",
+    "kanji": "",
+    "arti": "Tolong sampaikan salam saya"
+  },
+  {
+    "kata": "しつれいいたします",
+    "kanji": "失礼いたします",
+    "arti": "Permisi (bentuk merendah しつれいします)"
+  },
+  {
+    "kata": "こうし",
+    "kanji": "講師",
+    "arti": "Pembicara"
+  },
+  {
+    "kata": "おおくの～",
+    "kanji": "多くの～",
+    "arti": "Banyak---"
+  },
+  {
+    "kata": "さくひん",
+    "kanji": "作品",
+    "arti": "Karya"
+  },
+  {
+    "kata": "じゅしょうします",
+    "kanji": "受賞します",
+    "arti": "Menerima hadiah"
+  },
+  {
+    "kata": "せかいてきに",
+    "kanji": "世界的に",
+    "arti": "Seluruh dunia"
+  },
+  {
+    "kata": "さっか",
+    "kanji": "作家",
+    "arti": "Pengarang"
+  },
+  {
+    "kata": "ちょうなん",
+    "kanji": "長男",
+    "arti": "Anak laki-laki tertua"
+  },
+  {
+    "kata": "しょうがい",
+    "kanji": "障害",
+    "arti": "Cacat"
+  },
+  {
+    "kata": "おもちです",
+    "kanji": "お持ちです",
+    "arti": "Mempunyai (bentuk hormat もっています)"
+  },
+  {
+    "kata": "さっきょく",
+    "kanji": "作曲",
+    "arti": "Gubahan lagu, komposisi lagu"
+  },
+  {
+    "kata": "かつどう",
+    "kanji": "活動",
+    "arti": "Kegiatan"
+  },
+  {
+    "kata": "それでは",
+    "kanji": "",
+    "arti": "Baiklah"
+  },
+  {
+    "kata": "おたく",
+    "kanji": "お宅",
+    "arti": "Rumah"
+  },
+  {
+    "kata": "～でございます",
+    "kanji": "",
+    "arti": "Kata sopan です"
+  },
+  {
+    "kata": "～ともうします",
+    "kanji": "",
+    "arti": "Kata merendah です"
+  },
+  {
+    "kata": "～でいらっしゃいます",
+    "kanji": "",
+    "arti": "Kata hormat です"
+  }
+]

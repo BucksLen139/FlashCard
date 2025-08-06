@@ -1,0 +1,322 @@
+[
+  {
+    "kata": "みます",
+    "kanji": "見ます。診ます",
+    "arti": "Melihat , memeriksa"
+  },
+  {
+    "kata": "さがします",
+    "kanji": "探します",
+    "arti": "Mencari"
+  },
+  {
+    "kata": "おくれます（じかんに）",
+    "kanji": "遅れます",
+    "arti": "Terlambat"
+  },
+  {
+    "kata": "まにあいます（じかんに）",
+    "kanji": "間に合います",
+    "arti": "Tepat waktu"
+  },
+  {
+    "kata": "やります",
+    "kanji": "",
+    "arti": "Melakukan, mengerjakan"
+  },
+  {
+    "kata": "さんかします（パーティーに）",
+    "kanji": "参加します",
+    "arti": "Turut serta, ikut , berpartisipasi"
+  },
+  {
+    "kata": "もうしこみます",
+    "kanji": "申し込みます",
+    "arti": "Mendaftar"
+  },
+  {
+    "kata": "つごうがいい",
+    "kanji": "都合がいい",
+    "arti": "Tidak ada halangan"
+  },
+  {
+    "kata": "つごうがわるい",
+    "kanji": "都合が悪い",
+    "arti": "Ada halangan"
+  },
+  {
+    "kata": "きぶんがいい",
+    "kanji": "気分がいい",
+    "arti": "Kondisi badan / perasaan baik"
+  },
+  {
+    "kata": "きぶんがわるい",
+    "kanji": "気分が悪い",
+    "arti": "Tidak enak badan"
+  },
+  {
+    "kata": "しんぶんしゃ",
+    "kanji": "新聞社",
+    "arti": "Perusahaan surat kabar"
+  },
+  {
+    "kata": "じゅうどう",
+    "kanji": "柔道",
+    "arti": "Judo(olahraga tradisional jepang)"
+  },
+  {
+    "kata": "うんどうかい",
+    "kanji": "運動会",
+    "arti": "Pesta olahraga, pertandingan olahraga"
+  },
+  {
+    "kata": "ばしょ",
+    "kanji": "場所",
+    "arti": "Tempat"
+  },
+  {
+    "kata": "ボランティア",
+    "kanji": "",
+    "arti": "Volunteer, sukarelawan"
+  },
+  {
+    "kata": "～べん",
+    "kanji": "～弁",
+    "arti": "Logat ~, dialek~"
+  },
+  {
+    "kata": "こんど",
+    "kanji": "今度",
+    "arti": "Berikutnya, lain kali"
+  },
+  {
+    "kata": "ずいぶん",
+    "kanji": "",
+    "arti": "Cukup (lebih dari perkiraan)"
+  },
+  {
+    "kata": "ちょくせつ",
+    "kanji": "直接",
+    "arti": "Langsung"
+  },
+  {
+    "kata": "いつでも",
+    "kanji": "",
+    "arti": "Kapanpun"
+  },
+  {
+    "kata": "どこでも",
+    "kanji": "",
+    "arti": "Dimanapun"
+  },
+  {
+    "kata": "だれでも",
+    "kanji": "",
+    "arti": "Siapapun"
+  },
+  {
+    "kata": "なんでも",
+    "kanji": "何でも",
+    "arti": "Apapun"
+  },
+  {
+    "kata": "こんな～",
+    "kanji": "",
+    "arti": "~seperti ini"
+  },
+  {
+    "kata": "そんな～",
+    "kanji": "",
+    "arti": "~seperti itu"
+  },
+  {
+    "kata": "あんな～",
+    "kanji": "",
+    "arti": "Seperti yang di sana"
+  },
+  {
+    "kata": "かたづきます（にもつが）",
+    "kanji": "片付きます",
+    "arti": "Dibereskan, dirapikan"
+  },
+  {
+    "kata": "ごみ",
+    "kanji": "",
+    "arti": "Sampah"
+  },
+  {
+    "kata": "だします",
+    "kanji": "出します",
+    "arti": "Membuang (sampah)"
+  },
+  {
+    "kata": "もえます",
+    "kanji": "燃えます",
+    "arti": "Dapat dibakar"
+  },
+  {
+    "kata": "げつ。すい。きん",
+    "kanji": "月。水。金",
+    "arti": "Senin.rabu.jumat"
+  },
+  {
+    "kata": "おきば",
+    "kanji": "置き場",
+    "arti": "Tempat pembuangan"
+  },
+  {
+    "kata": "よこ",
+    "kanji": "横",
+    "arti": "Sebelah"
+  },
+  {
+    "kata": "びん",
+    "kanji": "瓶",
+    "arti": "Botol"
+  },
+  {
+    "kata": "かん",
+    "kanji": "缶",
+    "arti": "Kaleng"
+  },
+  {
+    "kata": "おゆ",
+    "kanji": "お湯",
+    "arti": "Air panas"
+  },
+  {
+    "kata": "ガス",
+    "kanji": "",
+    "arti": "Gas"
+  },
+  {
+    "kata": "れんらくします",
+    "kanji": "連絡します",
+    "arti": "Menghubungi"
+  },
+  {
+    "kata": "こまったなあ",
+    "kanji": "困ったなあ",
+    "arti": "Payah ya. Gawat"
+  },
+  {
+    "kata": "でんしメール",
+    "kanji": "",
+    "arti": "Email"
+  },
+  {
+    "kata": "うちゅう",
+    "kanji": "宇宙",
+    "arti": "Luar angkasa"
+  },
+  {
+    "kata": "こわい",
+    "kanji": "怖い",
+    "arti": "Takut"
+  },
+  {
+    "kata": "うちゅうせん",
+    "kanji": "宇宙船",
+    "arti": "Pesawat ruang angkasa"
+  },
+  {
+    "kata": "べつの",
+    "kanji": "別の",
+    "arti": "Yang lain"
+  },
+  {
+    "kata": "うちゅうひこうし",
+    "kanji": "宇宙飛行士",
+    "arti": "Astronot"
+  },
+  {
+    "kata": "ごみのだしかた",
+    "kanji": "ごみの出し方",
+    "arti": "Cara membuang sampah"
+  },
+  {
+    "kata": "ごみしゅうしゅうびのおしらせ",
+    "kanji": "ごみ収集日のお知らせ",
+    "arti": "Pemberitahuan hari pembuangan sampah"
+  },
+  {
+    "kata": "かねんごみ／もえるごみ",
+    "kanji": "可燃ごみ／燃えるごみ",
+    "arti": "Sampah yang dapat dibakar"
+  },
+  {
+    "kata": "しゅうしゅうび",
+    "kanji": "収集日",
+    "arti": "Hari pengumpulan sampah"
+  },
+  {
+    "kata": "かみくず",
+    "kanji": "紙くず",
+    "arti": "Sampah kertas"
+  },
+  {
+    "kata": "なまごみ",
+    "kanji": "生ごみ",
+    "arti": "Sampah dapur"
+  },
+  {
+    "kata": "ふねんごみ／もえないごみ",
+    "kanji": "不燃ごみ／燃えないごみ",
+    "arti": "Sampah yang tidak dapat dibakar"
+  },
+  {
+    "kata": "ガラスせいひん",
+    "kanji": "ガラス製品",
+    "arti": "Barang-barang yang terbuat dari kaca"
+  },
+  {
+    "kata": "きんぞくせいだいだいどころようひん",
+    "kanji": "金属製台所用品",
+    "arti": "Barang yang dipakai di dapur dan terbuat dari logam"
+  },
+  {
+    "kata": "そだいごみ",
+    "kanji": "粗大ごみ",
+    "arti": "Sampah besar"
+  },
+  {
+    "kata": "かぐ",
+    "kanji": "家具",
+    "arti": "Perabot rumah tangga"
+  },
+  {
+    "kata": "かていでんかせいひん",
+    "kanji": "家庭電化製品",
+    "arti": "Barang-barang elektronik rumah tangga"
+  },
+  {
+    "kata": "しげんごみ",
+    "kanji": "資源ごみ",
+    "arti": "Sampah yang bisa didaur ulang"
+  },
+  {
+    "kata": "あきかん",
+    "kanji": "空き缶",
+    "arti": "Kaleng bekas"
+  },
+  {
+    "kata": "あきびん",
+    "kanji": "空きびん",
+    "arti": "Botol bekas"
+  },
+  {
+    "kata": "ふるしんぶん",
+    "kanji": "古新聞",
+    "arti": "Koran bekas"
+  },
+  {
+    "kata": "プラスチックせいひん",
+    "kanji": "プラスチック製品",
+    "arti": "Barang-barang yang terbuat dari plastik"
+  },
+  {
+    "kata": "だい３かようび",
+    "kanji": "第 3 ✐曜日",
+    "arti": "Hari selasa minggu ke 3"
+  }
+]

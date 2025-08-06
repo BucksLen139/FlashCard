@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bab 18 - Flashcard</title>
+    <link rel="stylesheet" href="../style.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <h1>FlashCard Jepang</h1>
+      <ul class="nav-links">
+        <li><a href="/index.html">Beranda</a></li>
+        <li><a href="/Latihan/latihan.html">Latihan</a></li>
+        <li><a href="/Hiragana/Hiragana.html">Hiragana</a></li>
+        <li><a href="/Katakana/Katakana.html">Katakana</a></li>
+        <li><a href="/Listening/Listening.html">Listening</a></li>
+      </ul>
+      <button id="toggleDark" class="nav-btn">🌙</button>
+      <div class="hamburger" id="hamburger">&#9776;</div>
+    </nav>
+
+    <!-- Sidebar -->
+    <div class="sidebar" id="sidebar">
+      <ul>
+        <li><a href="/index.html">Beranda</a></li>
+        <li><a href="/Latihan/latihan.html">Latihan</a></li>
+        <li><a href="/Hiragana/Hiragana.html">Hiragana</a></li>
+        <li><a href="/Katakana/Katakana.html">Katakana</a></li>
+        <li><a href="/Listening/Listening.html">Listening</a></li>
+      </ul>
+    </div>
+
+    <main class="container">
+      <div class="progress-container">
+        <div id="bar" class="progress-bar"></div>
+        <p id="progress">1 / 1</p>
+      </div>
+
+      <div class="flashcard-area">
+        <div class="flashcard-wrapper">
+          <div id="card" class="flashcard" onclick="flipCard()">
+            <div class="front">
+              <div class="hiragana" id="hiragana">—</div>
+              <div class="kanji" id="kanji">—</div>
+            </div>
+            <div class="back">
+              <div class="meaning" id="arti">—</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card-controls">
+        <button class="nav-btn" onclick="prevCard()">Kembali</button>
+        <button class="nav-btn" onclick="nextCard()">Lanjut</button>
+      </div>
+    </main>
+
+    <script>
+      const hamburger = document.getElementById("hamburger");
+      const sidebar = document.getElementById("sidebar");
+
+      hamburger.addEventListener("click", () => {
+        sidebar.classList.toggle("active");
+        document.body.classList.toggle("no-scroll");
+      });
+
+      document.addEventListener("click", function (e) {
+        const sidebar = document.getElementById("sidebar");
+        const hamburger = document.getElementById("hamburger");
+
+        // Kalau sidebar sedang aktif DAN yang diklik bukan sidebar atau hamburger
+        if (
+          sidebar.classList.contains("active") &&
+          !sidebar.contains(e.target) &&
+          !hamburger.contains(e.target)
+        ) {
+          sidebar.classList.remove("active");
+        }
+      });
+
+      const toggle = document.getElementById("toggleDark");
+      toggle.addEventListener("click", () => {
+        document.body.classList.toggle("dark-mode");
+        localStorage.setItem(
+          "theme",
+          document.body.classList.contains("dark-mode") ? "dark" : "light"
+        );
+      });
+
+      window.addEventListener("load", () => {
+        const saved = localStorage.getItem("theme");
+        if (saved === "dark") {
+          document.body.classList.add("dark-mode");
+        }
+      });
+
+      let current = 0;
+      let data = [];
+      let flipped = false;
+
+      async function loadData() {
+        const res = await fetch("/BabJson/bab18.json");
+        data = await res.json();
+        updateCard();
+      }
+
+      function updateCard() {
+        document.getElementById("hiragana").innerText =
+          data[current].kata || "—";
+        document.getElementById("kanji").innerText = data[current].kanji || "—";
+        document.getElementById("arti").innerText = data[current].arti || "—";
+
+        document.getElementById("progress").innerText = `${current + 1} / ${
+          data.length
+        }`;
+        document.getElementById("bar").style.width = `${
+          ((current + 1) / data.length) * 100
+        }%`;
+
+        document.getElementById("card").classList.remove("flipped");
+        flipped = false;
+      }
+
+      function flipCard() {
+        flipped = !flipped;
+        document.getElementById("card").classList.toggle("flipped");
+      }
+
+      function nextCard() {
+        if (current < data.length - 1) {
+          current++;
+          updateCard();
+        }
+      }
+
+      function prevCard() {
+        if (current > 0) {
+          current--;
+          updateCard();
+        }
+      }
+
+      loadData();
+    </script>
+  </body>
+</html>

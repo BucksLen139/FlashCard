@@ -1,0 +1,337 @@
+[
+  {
+    "kata": "ここ",
+    "kanji": "",
+    "arti": "Disini"
+  },
+  {
+    "kata": "そこ",
+    "kanji": "",
+    "arti": "Disitu"
+  },
+  {
+    "kata": "あそこ",
+    "kanji": "",
+    "arti": "Disana"
+  },
+  {
+    "kata": "どこ",
+    "kanji": "",
+    "arti": "Dimana?"
+  },
+  {
+    "kata": "こちら",
+    "kanji": "",
+    "arti": "Disini"
+  },
+  {
+    "kata": "そちら",
+    "kanji": "",
+    "arti": "Disitu"
+  },
+  {
+    "kata": "あちら",
+    "kanji": "",
+    "arti": "Disana"
+  },
+  {
+    "kata": "どちら",
+    "kanji": "",
+    "arti": "Dimana ?"
+  },
+  {
+    "kata": "きょうしつ",
+    "kanji": "教室",
+    "arti": "Ruang kelas"
+  },
+  {
+    "kata": "しょくどう",
+    "kanji": "食堂",
+    "arti": "Ruang makan, Kantin"
+  },
+  {
+    "kata": "じむしょ",
+    "kanji": "事務所",
+    "arti": "Kantor"
+  },
+  {
+    "kata": "かいぎしつ",
+    "kanji": "会議室",
+    "arti": "Ruang rapat"
+  },
+  {
+    "kata": "うけつけ",
+    "kanji": "受付",
+    "arti": "Meja informasi"
+  },
+  {
+    "kata": "ロビー",
+    "kanji": "",
+    "arti": "Ruang tunggu, lobi"
+  },
+  {
+    "kata": "へや",
+    "kanji": "部屋",
+    "arti": "Kamar"
+  },
+  {
+    "kata": "おてあらい",
+    "kanji": "お手洗い",
+    "arti": "Kamar kecil, WC"
+  },
+  {
+    "kata": "トイレ",
+    "kanji": "",
+    "arti": "Toilet"
+  },
+  {
+    "kata": "かいだん",
+    "kanji": "階段",
+    "arti": "Tangga"
+  },
+  {
+    "kata": "エレベーター",
+    "kanji": "",
+    "arti": "Lift"
+  },
+  {
+    "kata": "エスカレーター",
+    "kanji": "",
+    "arti": "Eskalator, tangga berjalan"
+  },
+  {
+    "kata": "じどうはんばいき",
+    "kanji": "自動販売機",
+    "arti": "Mesin jual otomatis"
+  },
+  {
+    "kata": "でんわ",
+    "kanji": "電話",
+    "arti": "Telepon"
+  },
+  {
+    "kata": "おくに",
+    "kanji": "お国",
+    "arti": "Negara"
+  },
+  {
+    "kata": "かいしゃ",
+    "kanji": "会社",
+    "arti": "Perusahaan"
+  },
+  {
+    "kata": "うち",
+    "kanji": "家",
+    "arti": "Rumah"
+  },
+  {
+    "kata": "くつ",
+    "kanji": "靴",
+    "arti": "Sepatu"
+  },
+  {
+    "kata": "ネクタイ",
+    "kanji": "",
+    "arti": "Dasi"
+  },
+  {
+    "kata": "ワイン",
+    "kanji": "",
+    "arti": "Anggur putih"
+  },
+  {
+    "kata": "うりば",
+    "kanji": "売り場",
+    "arti": "Tempat penjualan"
+  },
+  {
+    "kata": "ちか",
+    "kanji": "地下",
+    "arti": "Bawah tanah , basement"
+  },
+  {
+    "kata": "～かい",
+    "kanji": "～階",
+    "arti": "lantai～/ tingkat～"
+  },
+  {
+    "kata": "なんがい",
+    "kanji": "何階",
+    "arti": "Lantai berapa?"
+  },
+  {
+    "kata": "～えん",
+    "kanji": "～円",
+    "arti": "～yen"
+  },
+  {
+    "kata": "いくら",
+    "kanji": "",
+    "arti": "Berapa?"
+  },
+  {
+    "kata": "ひゃく",
+    "kanji": "百",
+    "arti": "Seratus"
+  },
+  {
+    "kata": "せん",
+    "kanji": "千",
+    "arti": "Seribu"
+  },
+  {
+    "kata": "まん",
+    "kanji": "万",
+    "arti": "Puluh ribu"
+  },
+  {
+    "kata": "すみません",
+    "kanji": "",
+    "arti": "Maaf"
+  },
+  {
+    "kata": "どうも",
+    "kanji": "",
+    "arti": "Terima kasih"
+  },
+  {
+    "kata": "いらっしゃいませ",
+    "kanji": "",
+    "arti": "Selamat datang"
+  },
+  {
+    "kata": "みせてください",
+    "kanji": "見せてください",
+    "arti": "Tolong perlihatkan"
+  },
+  {
+    "kata": "じゃ",
+    "kanji": "",
+    "arti": "Kalau begitu"
+  },
+  {
+    "kata": "～をください",
+    "kanji": "",
+    "arti": "Tolong ～"
+  },
+  {
+    "kata": "イタリア",
+    "kanji": "",
+    "arti": "Italia"
+  },
+  {
+    "kata": "スイス",
+    "kanji": "",
+    "arti": "Swis"
+  },
+  {
+    "kata": "フランス",
+    "kanji": "",
+    "arti": "Perancis"
+  },
+  {
+    "kata": "ジャカルタ",
+    "kanji": "",
+    "arti": "Jakarta"
+  },
+  {
+    "kata": "バンコク",
+    "kanji": "",
+    "arti": "Bangkok"
+  },
+  {
+    "kata": "ベルリン",
+    "kanji": "",
+    "arti": "Berlin"
+  },
+  {
+    "kata": "おくじょう",
+    "kanji": "屋上",
+    "arti": "Lantai atas"
+  },
+  {
+    "kata": "レストラン",
+    "kanji": "",
+    "arti": "Restoran"
+  },
+  {
+    "kata": "ゆうえんち",
+    "kanji": "遊園地",
+    "arti": "Tempat hiburan"
+  },
+  {
+    "kata": "もよおしものかいじょう",
+    "kanji": "催し物会場",
+    "arti": "Tempat pertunjukan"
+  },
+  {
+    "kata": "めがね",
+    "kanji": "眼鏡",
+    "arti": "Kacamata"
+  },
+  {
+    "kata": "スポーツようひん",
+    "kanji": "スポーツ用品",
+    "arti": "Peralatan olahraga"
+  },
+  {
+    "kata": "りょこうようひん",
+    "kanji": "旅行用品",
+    "arti": "Peralatan wisata"
+  },
+  {
+    "kata": "こどものふく",
+    "kanji": "子供の服",
+    "arti": "Pakaian anak"
+  },
+  {
+    "kata": "おもちゃ",
+    "kanji": "",
+    "arti": "Mainan"
+  },
+  {
+    "kata": "ぶんぼうぐ",
+    "kanji": "文房具",
+    "arti": "Alat tulis"
+  },
+  {
+    "kata": "かぐ",
+    "kanji": "家具",
+    "arti": "Perlengkapan rumah"
+  },
+  {
+    "kata": "しょっき",
+    "kanji": "食器",
+    "arti": "Peralatan makan"
+  },
+  {
+    "kata": "でんかせいひん",
+    "kanji": "電化製品",
+    "arti": "Barang elektronik"
+  },
+  {
+    "kata": "しんしふく",
+    "kanji": "紳士服",
+    "arti": "Pakaian pria"
+  },
+  {
+    "kata": "ふじんふく",
+    "kanji": "婦人服",
+    "arti": "Pakaian wanita"
+  },
+  {
+    "kata": "アクセサリー",
+    "kanji": "",
+    "arti": "Perhiasan, aksesoris"
+  },
+  {
+    "kata": "けしょうひん",
+    "kanji": "化粧品",
+    "arti": "Kosmetik"
+  },
+  {
+    "kata": "しょくひん",
+    "kanji": "食品",
+    "arti": "Makanan"
+  }
+]

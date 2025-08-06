@@ -1,0 +1,297 @@
+[
+  {
+    "kata": "あきます",
+    "kanji": "開きます",
+    "arti": "Terbuka"
+  },
+  {
+    "kata": "しまります",
+    "kanji": "閉まります",
+    "arti": "Tertutup"
+  },
+  {
+    "kata": "つきます",
+    "kanji": "",
+    "arti": "Menyala"
+  },
+  {
+    "kata": "きえます",
+    "kanji": "消えます",
+    "arti": "Mati,padam"
+  },
+  {
+    "kata": "こみます",
+    "kanji": "込みます",
+    "arti": "Ramai, macet"
+  },
+  {
+    "kata": "すきます",
+    "kanji": "",
+    "arti": "Sepi"
+  },
+  {
+    "kata": "こわれます",
+    "kanji": "壊れます",
+    "arti": "Rusak"
+  },
+  {
+    "kata": "われます",
+    "kanji": "割れます",
+    "arti": "Pecah"
+  },
+  {
+    "kata": "おれます",
+    "kanji": "折れます",
+    "arti": "Patah"
+  },
+  {
+    "kata": "やぶれます",
+    "kanji": "破れます",
+    "arti": "Sobek"
+  },
+  {
+    "kata": "よごれます",
+    "kanji": "汚れます",
+    "arti": "Menjadi kotor"
+  },
+  {
+    "kata": "つきます",
+    "kanji": "付きます",
+    "arti": "Ada"
+  },
+  {
+    "kata": "はずれます",
+    "kanji": "外れます",
+    "arti": "Terbuka"
+  },
+  {
+    "kata": "とまります",
+    "kanji": "止まれます",
+    "arti": "Berhenti"
+  },
+  {
+    "kata": "まちがえます",
+    "kanji": "間違えます",
+    "arti": "Berbuat salah, keliru"
+  },
+  {
+    "kata": "おとします",
+    "kanji": "落とします",
+    "arti": "Menjatuhkan, kehilangan"
+  },
+  {
+    "kata": "かかります",
+    "kanji": "掛かります",
+    "arti": "Terkunci"
+  },
+  {
+    "kata": "おさら",
+    "kanji": "お皿",
+    "arti": "Piring"
+  },
+  {
+    "kata": "おちゃわん",
+    "kanji": "",
+    "arti": "Mangkuk"
+  },
+  {
+    "kata": "コップ",
+    "kanji": "",
+    "arti": "Gelas"
+  },
+  {
+    "kata": "ガラス",
+    "kanji": "",
+    "arti": "Kaca"
+  },
+  {
+    "kata": "ふくろ",
+    "kanji": "袋",
+    "arti": "Kantong"
+  },
+  {
+    "kata": "さいふ",
+    "kanji": "財布",
+    "arti": "Dompet"
+  },
+  {
+    "kata": "えだ",
+    "kanji": "枝",
+    "arti": "Cabang, ranting pohon"
+  },
+  {
+    "kata": "えきいん",
+    "kanji": "駅員",
+    "arti": "Pegawai stasiun"
+  },
+  {
+    "kata": "このへん",
+    "kanji": "この辺",
+    "arti": "Sekitar sini"
+  },
+  {
+    "kata": "～へん",
+    "kanji": "～辺",
+    "arti": "Sekitar ~"
+  },
+  {
+    "kata": "このくらい",
+    "kanji": "",
+    "arti": "Kira-kira sebesar ini"
+  },
+  {
+    "kata": "おさきにどうぞ",
+    "kanji": "お先にどうぞ",
+    "arti": "Silakan duluan"
+  },
+  {
+    "kata": "よかった",
+    "kanji": "",
+    "arti": "Syukurlah"
+  },
+  {
+    "kata": "わすれもの",
+    "kanji": "忘れ物",
+    "arti": "Barang yang ketinggalan"
+  },
+  {
+    "kata": "～がわ",
+    "kanji": "～側",
+    "arti": "Sebelah~"
+  },
+  {
+    "kata": "ポケット",
+    "kanji": "",
+    "arti": "Saku"
+  },
+  {
+    "kata": "あみだな",
+    "kanji": "網棚",
+    "arti": "Rak (dalam kereta api)"
+  },
+  {
+    "kata": "たしか",
+    "kanji": "確か",
+    "arti": "Kalau tidak salah, pasti"
+  },
+  {
+    "kata": "じしん",
+    "kanji": "地震",
+    "arti": "Gempa bumi"
+  },
+  {
+    "kata": "かべ",
+    "kanji": "壁",
+    "arti": "Dinding"
+  },
+  {
+    "kata": "はり",
+    "kanji": "針",
+    "arti": "Jarum"
+  },
+  {
+    "kata": "さします",
+    "kanji": "指します",
+    "arti": "Menunjukkan"
+  },
+  {
+    "kata": "えきまえ",
+    "kanji": "駅前",
+    "arti": "Depan stasiun"
+  },
+  {
+    "kata": "たおれます",
+    "kanji": "倒れます",
+    "arti": "Jatuh,roboh"
+  },
+  {
+    "kata": "にし",
+    "kanji": "西",
+    "arti": "Barat"
+  },
+  {
+    "kata": "ほう",
+    "kanji": "方",
+    "arti": "Arah"
+  },
+  {
+    "kata": "じょうたい",
+    "kanji": "状態",
+    "arti": "Keadaan"
+  },
+  {
+    "kata": "ようす",
+    "kanji": "様子",
+    "arti": "Penampilan"
+  },
+  {
+    "kata": "ふとってる",
+    "kanji": "太ってる",
+    "arti": "Gemuk"
+  },
+  {
+    "kata": "やせている",
+    "kanji": "",
+    "arti": "Kurus"
+  },
+  {
+    "kata": "ふくらんでいる",
+    "kanji": "膨らんでいる",
+    "arti": "Gembung"
+  },
+  {
+    "kata": "あながあいている",
+    "kanji": "穴が開いている",
+    "arti": "Berlubang"
+  },
+  {
+    "kata": "まがっている",
+    "kanji": "曲がっている",
+    "arti": "Bengkok"
+  },
+  {
+    "kata": "ゆがんでいる",
+    "kanji": "",
+    "arti": "Mencong"
+  },
+  {
+    "kata": "へこんでいる",
+    "kanji": "",
+    "arti": "Penyok"
+  },
+  {
+    "kata": "ねじれている",
+    "kanji": "",
+    "arti": "Berbelit"
+  },
+  {
+    "kata": "かけている",
+    "kanji": "",
+    "arti": "Pecah pinggirnya"
+  },
+  {
+    "kata": "ひびがはいっている",
+    "kanji": "",
+    "arti": "Retak"
+  },
+  {
+    "kata": "くさっている",
+    "kanji": "腐っている",
+    "arti": "Busuk"
+  },
+  {
+    "kata": "かわいている",
+    "kanji": "乾いている",
+    "arti": "Kering"
+  },
+  {
+    "kata": "ぬれている",
+    "kanji": "",
+    "arti": "Basah"
+  },
+  {
+    "kata": "こおっている",
+    "kanji": "凍っている",
+    "arti": "Beku"
+  }
+]

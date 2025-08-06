@@ -1,0 +1,277 @@
+[
+  {
+    "kata": "あります",
+    "kanji": "",
+    "arti": "Ada (benda mati)"
+  },
+  {
+    "kata": "います",
+    "kanji": "",
+    "arti": "Ada (benda hidup)"
+  },
+  {
+    "kata": "いろいろ（な）",
+    "kanji": "",
+    "arti": "Berbagai / macam-macam"
+  },
+  {
+    "kata": "おとこのひと",
+    "kanji": "男の人",
+    "arti": "Orang laki-laki"
+  },
+  {
+    "kata": "おんなのひと",
+    "kanji": "女の人",
+    "arti": "Orang perempuan"
+  },
+  {
+    "kata": "おとこのこ",
+    "kanji": "男の子",
+    "arti": "Anak laki-laki"
+  },
+  {
+    "kata": "おんなのこ",
+    "kanji": "女の子",
+    "arti": "Anak perempuan"
+  },
+  {
+    "kata": "いぬ",
+    "kanji": "犬",
+    "arti": "Anjing"
+  },
+  {
+    "kata": "ねこ",
+    "kanji": "猫",
+    "arti": "Kucing"
+  },
+  {
+    "kata": "パンダ",
+    "kanji": "",
+    "arti": "Panda"
+  },
+  {
+    "kata": "ぞう",
+    "kanji": "像",
+    "arti": "Gajah"
+  },
+  {
+    "kata": "き",
+    "kanji": "木",
+    "arti": "Pohon"
+  },
+  {
+    "kata": "もの",
+    "kanji": "物",
+    "arti": "Barang"
+  },
+  {
+    "kata": "でんち",
+    "kanji": "電池",
+    "arti": "Baterai"
+  },
+  {
+    "kata": "はこ",
+    "kanji": "箱",
+    "arti": "Kotak"
+  },
+  {
+    "kata": "スイッチ",
+    "kanji": "",
+    "arti": "Saklar"
+  },
+  {
+    "kata": "れいぞうこ",
+    "kanji": "冷蔵庫",
+    "arti": "Kulkas"
+  },
+  {
+    "kata": "テーブル",
+    "kanji": "",
+    "arti": "Meja makan"
+  },
+  {
+    "kata": "ベッド",
+    "kanji": "",
+    "arti": "Tempat tidur"
+  },
+  {
+    "kata": "たな",
+    "kanji": "棚",
+    "arti": "Lemari"
+  },
+  {
+    "kata": "ドア",
+    "kanji": "",
+    "arti": "Pintu"
+  },
+  {
+    "kata": "まど",
+    "kanji": "窓",
+    "arti": "Jendela"
+  },
+  {
+    "kata": "ポスト",
+    "kanji": "",
+    "arti": "Kotak surat"
+  },
+  {
+    "kata": "ビル",
+    "kanji": "",
+    "arti": "Gedung"
+  },
+  {
+    "kata": "ＡＴＭ",
+    "kanji": "",
+    "arti": "Atm"
+  },
+  {
+    "kata": "コンビニ",
+    "kanji": "",
+    "arti": "Toko 24 jam"
+  },
+  {
+    "kata": "こうえん",
+    "kanji": "公園",
+    "arti": "Taman"
+  },
+  {
+    "kata": "きっさてん",
+    "kanji": "喫茶店",
+    "arti": "Coffe shop / cafe"
+  },
+  {
+    "kata": "～や",
+    "kanji": "～屋",
+    "arti": "Toko ~"
+  },
+  {
+    "kata": "のりば",
+    "kanji": "乗り場",
+    "arti": "Tempat naik"
+  },
+  {
+    "kata": "けん",
+    "kanji": "県",
+    "arti": "Prefektur"
+  },
+  {
+    "kata": "うえ",
+    "kanji": "上",
+    "arti": "Atas"
+  },
+  {
+    "kata": "した",
+    "kanji": "下",
+    "arti": "Bawah"
+  },
+  {
+    "kata": "まえ",
+    "kanji": "前",
+    "arti": "Depan"
+  },
+  {
+    "kata": "うしろ",
+    "kanji": "後ろ",
+    "arti": "Belakang"
+  },
+  {
+    "kata": "みぎ",
+    "kanji": "右",
+    "arti": "Kanan"
+  },
+  {
+    "kata": "ひだり",
+    "kanji": "左",
+    "arti": "Kiri"
+  },
+  {
+    "kata": "なか",
+    "kanji": "中",
+    "arti": "Dalam"
+  },
+  {
+    "kata": "そと",
+    "kanji": "外",
+    "arti": "Luar"
+  },
+  {
+    "kata": "となり",
+    "kanji": "隣",
+    "arti": "Samping / sebelah"
+  },
+  {
+    "kata": "ちかく",
+    "kanji": "近く",
+    "arti": "Dekat"
+  },
+  {
+    "kata": "あいだ",
+    "kanji": "間",
+    "arti": "Antara"
+  },
+  {
+    "kata": "どうもすみません",
+    "kanji": "",
+    "arti": "Maaf / terima kasih banyak"
+  },
+  {
+    "kata": "ナンプラー",
+    "kanji": "",
+    "arti": "Kecap ikan"
+  },
+  {
+    "kata": "コーナー",
+    "kanji": "",
+    "arti": "Tempat / bagian penjualan"
+  },
+  {
+    "kata": "いちばんした",
+    "kanji": "一番下",
+    "arti": "Paling bawah"
+  },
+  {
+    "kata": "げんかん",
+    "kanji": "玄関",
+    "arti": "Pintu masuk"
+  },
+  {
+    "kata": "ふろば",
+    "kanji": "風呂場",
+    "arti": "Kamar mandi"
+  },
+  {
+    "kata": "せんめんじょ",
+    "kanji": "洗面所",
+    "arti": "Tempat cuci tangan"
+  },
+  {
+    "kata": "だいどころ",
+    "kanji": "台所",
+    "arti": "Dapur"
+  },
+  {
+    "kata": "しょくどう",
+    "kanji": "食堂",
+    "arti": "Kantin / ruang makan"
+  },
+  {
+    "kata": "いま",
+    "kanji": "居間",
+    "arti": "Ruang tamu"
+  },
+  {
+    "kata": "しんしつ",
+    "kanji": "寝室",
+    "arti": "Kamar tidur"
+  },
+  {
+    "kata": "ろうか",
+    "kanji": "廊下",
+    "arti": "Koridor"
+  },
+  {
+    "kata": "ベランダ",
+    "kanji": "",
+    "arti": "teras"
+  }
+]

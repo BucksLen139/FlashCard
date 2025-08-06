@@ -1,0 +1,307 @@
+[
+  {
+    "kata": "はります",
+    "kanji": "",
+    "arti": "Menempelkan"
+  },
+  {
+    "kata": "かけます",
+    "kanji": "掛けます",
+    "arti": "Menggantungkan"
+  },
+  {
+    "kata": "かざります",
+    "kanji": "飾ります",
+    "arti": "Menghias,mendekor"
+  },
+  {
+    "kata": "ならべます",
+    "kanji": "並べます",
+    "arti": "Menjajarkan, meletakkan (secara teratur)"
+  },
+  {
+    "kata": "うえます",
+    "kanji": "植えます",
+    "arti": "Menanam"
+  },
+  {
+    "kata": "もどします",
+    "kanji": "戻します",
+    "arti": "Mengembalikan"
+  },
+  {
+    "kata": "まとめます",
+    "kanji": "",
+    "arti": "Menyusun"
+  },
+  {
+    "kata": "かたづけます",
+    "kanji": "片づけます",
+    "arti": "Membereskan"
+  },
+  {
+    "kata": "しまいます",
+    "kanji": "",
+    "arti": "Memasukkan, menyimpan"
+  },
+  {
+    "kata": "きめます",
+    "kanji": "決めます",
+    "arti": "Menentukan"
+  },
+  {
+    "kata": "しらせます",
+    "kanji": "知らせます",
+    "arti": "Memberitahukan, mengumumkan"
+  },
+  {
+    "kata": "そうだんします",
+    "kanji": "相談します",
+    "arti": "Berunding, membicarakan"
+  },
+  {
+    "kata": "よしゅうします",
+    "kanji": "予習します",
+    "arti": "Mempersiapkan pelajaran"
+  },
+  {
+    "kata": "ふくしゅうします",
+    "kanji": "復習します",
+    "arti": "Mengulang pelajaran kembali"
+  },
+  {
+    "kata": "そのままにします",
+    "kanji": "",
+    "arti": "Membiarkan begitu saja"
+  },
+  {
+    "kata": "おこさん",
+    "kanji": "お子さん",
+    "arti": "Anak (orang lain)"
+  },
+  {
+    "kata": "じゅぎょう",
+    "kanji": "授業",
+    "arti": "Pelajaran di sekolah"
+  },
+  {
+    "kata": "こうぎ",
+    "kanji": "講義",
+    "arti": "Kuliah"
+  },
+  {
+    "kata": "ミーティング",
+    "kanji": "",
+    "arti": "Rapat, pertemuan"
+  },
+  {
+    "kata": "よてい",
+    "kanji": "予定",
+    "arti": "Acara, rencana"
+  },
+  {
+    "kata": "おしらせ",
+    "kanji": "お知らせ",
+    "arti": "Pemberitahuan, berita"
+  },
+  {
+    "kata": "あんないしょ",
+    "kanji": "案内書",
+    "arti": "Buku/lembaran panduan"
+  },
+  {
+    "kata": "カレンダー",
+    "kanji": "",
+    "arti": "Kalender"
+  },
+  {
+    "kata": "ポスター",
+    "kanji": "",
+    "arti": "Poster"
+  },
+  {
+    "kata": "ごみばこ",
+    "kanji": "ごみ箱",
+    "arti": "Tempat sampah"
+  },
+  {
+    "kata": "にんぎょう",
+    "kanji": "人形",
+    "arti": "Boneka"
+  },
+  {
+    "kata": "かびん",
+    "kanji": "花瓶",
+    "arti": "Jambangan, vas bunga"
+  },
+  {
+    "kata": "かがみ",
+    "kanji": "鏡",
+    "arti": "Cermin, kaca"
+  },
+  {
+    "kata": "ひきだし",
+    "kanji": "引き出し",
+    "arti": "Laci"
+  },
+  {
+    "kata": "げんかん",
+    "kanji": "玄関",
+    "arti": "Pintu masuk, ruang muka"
+  },
+  {
+    "kata": "ろうか",
+    "kanji": "廊下",
+    "arti": "Lorong, koridor, gang"
+  },
+  {
+    "kata": "かべ",
+    "kanji": "壁",
+    "arti": "Dinding"
+  },
+  {
+    "kata": "いけ",
+    "kanji": "池",
+    "arti": "Kolam"
+  },
+  {
+    "kata": "こうばん",
+    "kanji": "交番",
+    "arti": "Pos polisi"
+  },
+  {
+    "kata": "もとのところ",
+    "kanji": "元の所",
+    "arti": "Tempat semula"
+  },
+  {
+    "kata": "まわり",
+    "kanji": "周り",
+    "arti": "Sekitar, keliling"
+  },
+  {
+    "kata": "まんなか",
+    "kanji": "真ん中",
+    "arti": "Di tengah-tengah"
+  },
+  {
+    "kata": "すみ",
+    "kanji": "隅",
+    "arti": "Pojok,sudut"
+  },
+  {
+    "kata": "まだ（＋）",
+    "kanji": "",
+    "arti": "Masih"
+  },
+  {
+    "kata": "～ほど",
+    "kanji": "",
+    "arti": "Kira-kira"
+  },
+  {
+    "kata": "よていひょう",
+    "kanji": "予定表",
+    "arti": "Daftar/rencana"
+  },
+  {
+    "kata": "ごくろうさまです",
+    "kanji": "ご苦労様です",
+    "arti": "Terima kasih atas jerih payah anda (diucapkan atasan kepada bawahan)"
+  },
+  {
+    "kata": "きぼう",
+    "kanji": "希望",
+    "arti": "Keinginan, permintaan"
+  },
+  {
+    "kata": "なにかごきぼうがありますか",
+    "kanji": "",
+    "arti": "Apakah ada sesuatu keinginan?"
+  },
+  {
+    "kata": "ミュージカル",
+    "kanji": "",
+    "arti": "Drama musik"
+  },
+  {
+    "kata": "まるい",
+    "kanji": "丸い",
+    "arti": "Bulat"
+  },
+  {
+    "kata": "つき",
+    "kanji": "月",
+    "arti": "Bulan"
+  },
+  {
+    "kata": "ちきゅう",
+    "kanji": "地球",
+    "arti": "Bumi"
+  },
+  {
+    "kata": "うれしい",
+    "kanji": "",
+    "arti": "Senang, gembira"
+  },
+  {
+    "kata": "いやな",
+    "kanji": "嫌な",
+    "arti": "Tidak suka"
+  },
+  {
+    "kata": "すると",
+    "kanji": "",
+    "arti": "Jadi,lalu"
+  },
+  {
+    "kata": "めがさめます",
+    "kanji": "目が覚めます",
+    "arti": "Terbangun"
+  },
+  {
+    "kata": "うえから２だんめ",
+    "kanji": "上から 2 段目",
+    "arti": "Ke 2 dari atas"
+  },
+  {
+    "kata": "おく",
+    "kanji": "奥",
+    "arti": "Bagian dalam"
+  },
+  {
+    "kata": "てまえ",
+    "kanji": "手前",
+    "arti": "Bagian depan"
+  },
+  {
+    "kata": "まえから２れつめ",
+    "kanji": "前から２列目",
+    "arti": "Baris ke 2 dari depan (barisan orang)"
+  },
+  {
+    "kata": "ななめうしろ",
+    "kanji": "斜め後ろ",
+    "arti": "Samping belakang"
+  },
+  {
+    "kata": "ななめまえ",
+    "kanji": "斜め前",
+    "arti": "Samping depan"
+  },
+  {
+    "kata": "そば",
+    "kanji": "そば",
+    "arti": "Samping,sebelah"
+  },
+  {
+    "kata": "いち",
+    "kanji": "位置",
+    "arti": "Letak , arah"
+  },
+  {
+    "kata": "２ぎょうめ",
+    "kanji": "２行目",
+    "arti": "Baris ke 2 (buku)"
+  }
+]

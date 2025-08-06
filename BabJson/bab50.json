@@ -1,0 +1,222 @@
+[
+  {
+    "kata": "まいります",
+    "kanji": "参ります",
+    "arti": "Pergi,datang (bentuk merendah いきます、きます)"
+  },
+  {
+    "kata": "おります",
+    "kanji": "",
+    "arti": "Ada(bentuk merendah います)"
+  },
+  {
+    "kata": "いただきます",
+    "kanji": "",
+    "arti": "Makan,minum,menerima (bentuk merendah たべます、のみます、もらいます)"
+  },
+  {
+    "kata": "もうします",
+    "kanji": "申します",
+    "arti": "Mengatakan (bentuk merendah いいます)"
+  },
+  {
+    "kata": "いたします",
+    "kanji": "",
+    "arti": "Melakukan (bentuk merendah します)"
+  },
+  {
+    "kata": "はいけんします",
+    "kanji": "拝見します",
+    "arti": "Melihat(bentuk merendah みます)"
+  },
+  {
+    "kata": "ぞんじます",
+    "kanji": "存じます",
+    "arti": "Mengetahui (bentuk merndah しります)"
+  },
+  {
+    "kata": "うかがいます",
+    "kanji": "伺います",
+    "arti": "Bertanya,mendengar,mengunjungi (bentuk merendah ききます、いきます)"
+  },
+  {
+    "kata": "おめにかかります",
+    "kanji": "お目にかかります",
+    "arti": "Bertemu (bentuk merendah あいます)"
+  },
+  {
+    "kata": "ございます",
+    "kanji": "",
+    "arti": "Ada (bentuk hormat あります)"
+  },
+  {
+    "kata": "～でございます",
+    "kanji": "",
+    "arti": "Bentuk hormat です"
+  },
+  {
+    "kata": "わたくし",
+    "kanji": "私",
+    "arti": "Saya (bentuk merendah わたし)"
+  },
+  {
+    "kata": "ガイド",
+    "kanji": "",
+    "arti": "Pemandu,guide"
+  },
+  {
+    "kata": "おたく",
+    "kanji": "お宅",
+    "arti": "Rumah (orang lain)"
+  },
+  {
+    "kata": "こうがい",
+    "kanji": "郊外",
+    "arti": "Pinggiran kota, luar kota"
+  },
+  {
+    "kata": "アルバム",
+    "kanji": "",
+    "arti": "Album"
+  },
+  {
+    "kata": "さらいしゅう",
+    "kanji": "再来週",
+    "arti": "Dua minggu lagi"
+  },
+  {
+    "kata": "さらいげつ",
+    "kanji": "再来月",
+    "arti": "Dua bulan lagi"
+  },
+  {
+    "kata": "さらいねん",
+    "kanji": "再来年",
+    "arti": "Dua tahun lagi"
+  },
+  {
+    "kata": "はんとし",
+    "kanji": "半年",
+    "arti": "Setengah tahun"
+  },
+  {
+    "kata": "さいしょに",
+    "kanji": "最初に",
+    "arti": "Pertama, mula-mula"
+  },
+  {
+    "kata": "さいごに",
+    "kanji": "最後に",
+    "arti": "Terakhir"
+  },
+  {
+    "kata": "ただいま",
+    "kanji": "ただ今",
+    "arti": "sekarang (bentuk hormat いま)"
+  },
+  {
+    "kata": "きんちょうします",
+    "kanji": "緊張します",
+    "arti": "Grogi, gugup"
+  },
+  {
+    "kata": "ほうそうします",
+    "kanji": "放送します",
+    "arti": "Menyiarkan"
+  },
+  {
+    "kata": "とります",
+    "kanji": "撮ります",
+    "arti": "Merekam (video), membuat (video)"
+  },
+  {
+    "kata": "しょうきん",
+    "kanji": "賞金",
+    "arti": "Hadiah uang"
+  },
+  {
+    "kata": "しぜん",
+    "kanji": "自然",
+    "arti": "Alam"
+  },
+  {
+    "kata": "きりん",
+    "kanji": "",
+    "arti": "Jerapah"
+  },
+  {
+    "kata": "ぞう",
+    "kanji": "象",
+    "arti": "Gajah"
+  },
+  {
+    "kata": "ころ",
+    "kanji": "",
+    "arti": "Masa"
+  },
+  {
+    "kata": "かないます",
+    "kanji": "",
+    "arti": "Menjadi kenyataan, terkabul"
+  },
+  {
+    "kata": "ひとことよろしいでしょうか",
+    "kanji": "",
+    "arti": "Bolehkah saya menyampaikan sesuatu?"
+  },
+  {
+    "kata": "きょうりょくします",
+    "kanji": "協力します",
+    "arti": "Bekerja sama"
+  },
+  {
+    "kata": "こころから",
+    "kanji": "心から",
+    "arti": "Setulusnya"
+  },
+  {
+    "kata": "かんしゃします",
+    "kanji": "感謝します",
+    "arti": "Mengucapkan terima kasih"
+  },
+  {
+    "kata": "おれい",
+    "kanji": "お礼",
+    "arti": "Ucapan terima kasih"
+  },
+  {
+    "kata": "はいけい",
+    "kanji": "拝啓",
+    "arti": "Dengan hormat"
+  },
+  {
+    "kata": "うつくしい",
+    "kanji": "美しい",
+    "arti": "Indah"
+  },
+  {
+    "kata": "おげんきでいらっしゃいますか",
+    "kanji": "",
+    "arti": "Apa kabar ?(bentuk hormat おげんきですか)"
+  },
+  {
+    "kata": "めいわくをかけます",
+    "kanji": "迷惑をかけます",
+    "arti": "Merepotkan"
+  },
+  {
+    "kata": "いかします",
+    "kanji": "生かします",
+    "arti": "Memanfaatkan"
+  },
+  {
+    "kata": "おしろ",
+    "kanji": "お城",
+    "arti": "Kastil ,istana"
+  },
+  {
+    "kata": "けいぐ",
+    "kanji": "敬具",
+    "arti": "Hormat saya"
+  }
+]

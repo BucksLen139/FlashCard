@@ -1,0 +1,377 @@
+[
+  {
+    "kata": "いきます",
+    "kanji": "行きます",
+    "arti": "Pergi"
+  },
+  {
+    "kata": "きます",
+    "kanji": "来ます",
+    "arti": "Datang"
+  },
+  {
+    "kata": "かえります",
+    "kanji": "帰ります",
+    "arti": "Pulang"
+  },
+  {
+    "kata": "がっこう",
+    "kanji": "学校",
+    "arti": "Sekolahan"
+  },
+  {
+    "kata": "スーパー",
+    "kanji": "",
+    "arti": "Supermarket"
+  },
+  {
+    "kata": "えき",
+    "kanji": "駅",
+    "arti": "Stasiun"
+  },
+  {
+    "kata": "ひこうき",
+    "kanji": "飛行機",
+    "arti": "Pesawat terbang"
+  },
+  {
+    "kata": "ふね",
+    "kanji": "船",
+    "arti": "Kapal laut"
+  },
+  {
+    "kata": "でんしゃ",
+    "kanji": "電車",
+    "arti": "Kereta listrik"
+  },
+  {
+    "kata": "ちかてつ",
+    "kanji": "地下鉄",
+    "arti": "Kereta bawah tanah"
+  },
+  {
+    "kata": "しんかんせん",
+    "kanji": "新幹線",
+    "arti": "Shinkansen"
+  },
+  {
+    "kata": "バス",
+    "kanji": "",
+    "arti": "Bus"
+  },
+  {
+    "kata": "タクシー",
+    "kanji": "",
+    "arti": "Taksi"
+  },
+  {
+    "kata": "じてんしゃ",
+    "kanji": "自転車",
+    "arti": "Sepeda"
+  },
+  {
+    "kata": "あるいて",
+    "kanji": "歩いて",
+    "arti": "Jalan kaki"
+  },
+  {
+    "kata": "ひと",
+    "kanji": "人",
+    "arti": "Orang"
+  },
+  {
+    "kata": "ともだち",
+    "kanji": "友達",
+    "arti": "Teman"
+  },
+  {
+    "kata": "かれ",
+    "kanji": "彼",
+    "arti": "Dia (laki-laki)"
+  },
+  {
+    "kata": "かのじょ",
+    "kanji": "彼女",
+    "arti": "Dia (perempuan)"
+  },
+  {
+    "kata": "かぞく",
+    "kanji": "家族",
+    "arti": "Keluarga"
+  },
+  {
+    "kata": "ひとりで",
+    "kanji": "一人で",
+    "arti": "Sendirian"
+  },
+  {
+    "kata": "せんしゅう",
+    "kanji": "先週",
+    "arti": "Minggu lalu"
+  },
+  {
+    "kata": "こんしゅう",
+    "kanji": "今週",
+    "arti": "Minggu ini"
+  },
+  {
+    "kata": "らいしゅう",
+    "kanji": "来週",
+    "arti": "Minggu depan"
+  },
+  {
+    "kata": "せんげつ",
+    "kanji": "先月",
+    "arti": "Bulan lalu"
+  },
+  {
+    "kata": "こんげつ",
+    "kanji": "今月",
+    "arti": "Bulan ini"
+  },
+  {
+    "kata": "らいげつ",
+    "kanji": "来月",
+    "arti": "Bulan depan"
+  },
+  {
+    "kata": "きょねん",
+    "kanji": "去年",
+    "arti": "Tahun lalu"
+  },
+  {
+    "kata": "ことし",
+    "kanji": "今年",
+    "arti": "Tahun ini"
+  },
+  {
+    "kata": "らいねん",
+    "kanji": "来年",
+    "arti": "Tahun depan"
+  },
+  {
+    "kata": "～ねん",
+    "kanji": "～年",
+    "arti": "Tahun"
+  },
+  {
+    "kata": "なんねん",
+    "kanji": "何年",
+    "arti": "Tahun berapa?"
+  },
+  {
+    "kata": "～がつ",
+    "kanji": "～月",
+    "arti": "Bulan"
+  },
+  {
+    "kata": "なんがつ",
+    "kanji": "何月",
+    "arti": "Bulan apa?"
+  },
+  {
+    "kata": "ついたち",
+    "kanji": "一日",
+    "arti": "Tanggal 1"
+  },
+  {
+    "kata": "ふつか",
+    "kanji": "二日",
+    "arti": "Tanggal 2 , 2 hari"
+  },
+  {
+    "kata": "みっか",
+    "kanji": "三日",
+    "arti": "Tanggal 3 , 3 hari"
+  },
+  {
+    "kata": "よっか",
+    "kanji": "四日",
+    "arti": "Tanggal 4 , 4 hari"
+  },
+  {
+    "kata": "いつか",
+    "kanji": "五日",
+    "arti": "Tanggal 5 , 5 hari"
+  },
+  {
+    "kata": "むいか",
+    "kanji": "六日",
+    "arti": "Tanggal 6 , 6 hari"
+  },
+  {
+    "kata": "なのか",
+    "kanji": "七日",
+    "arti": "Tanggal 7 , 7 hari"
+  },
+  {
+    "kata": "ようか",
+    "kanji": "八日",
+    "arti": "Tanggal 8, 8 hari"
+  },
+  {
+    "kata": "ここのか",
+    "kanji": "九日",
+    "arti": "Tanggal 9 , 9 hari"
+  },
+  {
+    "kata": "とおか",
+    "kanji": "十日",
+    "arti": "Tanggal 10, 10 hari"
+  },
+  {
+    "kata": "じゅうよっか",
+    "kanji": "十四日",
+    "arti": "Tanggal 14 , 14 hari"
+  },
+  {
+    "kata": "はつか",
+    "kanji": "二十日",
+    "arti": "Tanggal 20 , 20 hari"
+  },
+  {
+    "kata": "にじゅうよっか",
+    "kanji": "二十四日",
+    "arti": "Tanggal 24 , 24 hari"
+  },
+  {
+    "kata": "～にち",
+    "kanji": "～日",
+    "arti": "Tanggal , hari"
+  },
+  {
+    "kata": "なんにち",
+    "kanji": "何日",
+    "arti": "Tanggal berapa, berapa hari"
+  },
+  {
+    "kata": "いつ",
+    "kanji": "",
+    "arti": "Kapan"
+  },
+  {
+    "kata": "たんじょうび",
+    "kanji": "誕生日",
+    "arti": "Hari ulang tahun"
+  },
+  {
+    "kata": "そうですね",
+    "kanji": "",
+    "arti": "Ya begitulah"
+  },
+  {
+    "kata": "どういたしまして",
+    "kanji": "",
+    "arti": "Sama-sama"
+  },
+  {
+    "kata": "～ばんせん",
+    "kanji": "～番線",
+    "arti": "Peron nomor , jalur nomor"
+  },
+  {
+    "kata": "つぎの",
+    "kanji": "次の",
+    "arti": "Yang berikutnya"
+  },
+  {
+    "kata": "ふつう",
+    "kanji": "普通",
+    "arti": "Biasa"
+  },
+  {
+    "kata": "きゅうこう",
+    "kanji": "急行",
+    "arti": "Ekspres"
+  },
+  {
+    "kata": "とっきゅう",
+    "kanji": "特急",
+    "arti": "Super ekspres"
+  },
+  {
+    "kata": "しゅくさいじつ",
+    "kanji": "祝祭日",
+    "arti": "Hari libur nasional"
+  },
+  {
+    "kata": "がんじつ",
+    "kanji": "元日",
+    "arti": "Tahun baru"
+  },
+  {
+    "kata": "せいじんのひ",
+    "kanji": "成人の日",
+    "arti": "Hari perayaan menjadi dewasa"
+  },
+  {
+    "kata": "けんこくきねんのひ",
+    "kanji": "建国記念の日",
+    "arti": "Hari pembangunan nasional"
+  },
+  {
+    "kata": "しゅんぶんのひ",
+    "kanji": "春分の日",
+    "arti": "Hari equinox pada musim semi"
+  },
+  {
+    "kata": "しょうわのひ",
+    "kanji": "昭和の日",
+    "arti": "Hari showa"
+  },
+  {
+    "kata": "けんぽうきねんび",
+    "kanji": "憲法記念日",
+    "arti": "Hari peringatan konstitusi"
+  },
+  {
+    "kata": "みどりのひ",
+    "kanji": "",
+    "arti": "Hari penghijauan"
+  },
+  {
+    "kata": "こどものひ",
+    "kanji": "",
+    "arti": "Hari anak"
+  },
+  {
+    "kata": "うみのひ",
+    "kanji": "海の日",
+    "arti": "Hari bahari"
+  },
+  {
+    "kata": "やまのひ",
+    "kanji": "山の日",
+    "arti": "Hari gunung"
+  },
+  {
+    "kata": "けいろうのひ",
+    "kanji": "敬老の日",
+    "arti": "Hari hormat kepada orang tua"
+  },
+  {
+    "kata": "しゅうぶんのひ",
+    "kanji": "秋分の日",
+    "arti": "Hari equinox pada musim gugur"
+  },
+  {
+    "kata": "たいいくのひ",
+    "kanji": "体育の日",
+    "arti": "Hari kesehatan olahraga"
+  },
+  {
+    "kata": "ぶんかのひ",
+    "kanji": "文化の日",
+    "arti": "Hari kebudayaan"
+  },
+  {
+    "kata": "きんろうかんしゃのひ",
+    "kanji": "勤労感謝の日",
+    "arti": "Hari bersyukur untuk pekerjaan"
+  },
+  {
+    "kata": "てんのうたんじょうび",
+    "kanji": "天皇誕生日",
+    "arti": "Hari ulang tahun kaisar"
+  }
+]

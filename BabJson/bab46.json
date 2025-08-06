@@ -1,0 +1,437 @@
+[
+  {
+    "kata": "やきます",
+    "kanji": "焼きます",
+    "arti": "Membakar"
+  },
+  {
+    "kata": "わたします",
+    "kanji": "渡します",
+    "arti": "Menyerahkan"
+  },
+  {
+    "kata": "かえってきます",
+    "kanji": "帰って来ます",
+    "arti": "Kembali lagi"
+  },
+  {
+    "kata": "でます",
+    "kanji": "（が）",
+    "arti": "Berangkat (bis)"
+  },
+  {
+    "kata": "るす",
+    "kanji": "留守",
+    "arti": "Tidak ada di rumah"
+  },
+  {
+    "kata": "たくはいびん",
+    "kanji": "宅配便",
+    "arti": "Jasa pengatnatan barang"
+  },
+  {
+    "kata": "げんいん",
+    "kanji": "原因",
+    "arti": "Penyebab"
+  },
+  {
+    "kata": "ちゅうしゃ",
+    "kanji": "注射",
+    "arti": "Suntikan"
+  },
+  {
+    "kata": "しょくよく",
+    "kanji": "",
+    "arti": "Nafsu makan"
+  },
+  {
+    "kata": "パンフレット",
+    "kanji": "",
+    "arti": "Pamflet, brosur"
+  },
+  {
+    "kata": "ステレオ",
+    "kanji": "",
+    "arti": "Stereo"
+  },
+  {
+    "kata": "こちら",
+    "kanji": "",
+    "arti": "Sebelah sini"
+  },
+  {
+    "kata": "～のところ",
+    "kanji": "～の所",
+    "arti": "Sekitar---"
+  },
+  {
+    "kata": "ちょうど",
+    "kanji": "",
+    "arti": "Pas, tepat"
+  },
+  {
+    "kata": "たったいま",
+    "kanji": "たった今",
+    "arti": "Baru saja"
+  },
+  {
+    "kata": "いまいいでしょうか",
+    "kanji": "",
+    "arti": "Bolehkah saya bicara sekarang"
+  },
+  {
+    "kata": "ガスサービスセンター",
+    "kanji": "",
+    "arti": "Pusat pelayanan gas"
+  },
+  {
+    "kata": "ガスレンジ",
+    "kanji": "",
+    "arti": "Tungku gas"
+  },
+  {
+    "kata": "ぐあい",
+    "kanji": "具合",
+    "arti": "Keadaan"
+  },
+  {
+    "kata": "どちらさまでしょうか",
+    "kanji": "",
+    "arti": "Anda siapa?"
+  },
+  {
+    "kata": "むかいます",
+    "kanji": "向かいます",
+    "arti": "Menuju ke"
+  },
+  {
+    "kata": "おまたせしました",
+    "kanji": "お待たせしました",
+    "arti": "Maaf anda telah menunggu lama"
+  },
+  {
+    "kata": "ちしき",
+    "kanji": "知識",
+    "arti": "Pengetahuan"
+  },
+  {
+    "kata": "ほうこ",
+    "kanji": "宝庫",
+    "arti": "Khazanah"
+  },
+  {
+    "kata": "てにはいります",
+    "kanji": "（が）",
+    "arti": "Mendapatkan (informasi)"
+  },
+  {
+    "kata": "システム",
+    "kanji": "",
+    "arti": "Sistem"
+  },
+  {
+    "kata": "キーワード",
+    "kanji": "",
+    "arti": "Kata kunci"
+  },
+  {
+    "kata": "いちぶぶん",
+    "kanji": "一部分",
+    "arti": "Satu bagian"
+  },
+  {
+    "kata": "にゅうりょくします",
+    "kanji": "入力します",
+    "arti": "Memasukkan"
+  },
+  {
+    "kata": "びょう",
+    "kanji": "秒",
+    "arti": "Detik"
+  },
+  {
+    "kata": "ジャム",
+    "kanji": "",
+    "arti": "Selai"
+  },
+  {
+    "kata": "ハム",
+    "kanji": "",
+    "arti": "Ham"
+  },
+  {
+    "kata": "クッキー",
+    "kanji": "",
+    "arti": "Biskuit"
+  },
+  {
+    "kata": "チーズ",
+    "kanji": "",
+    "arti": "Keju"
+  },
+  {
+    "kata": "エプロン",
+    "kanji": "",
+    "arti": "Celemek"
+  },
+  {
+    "kata": "スカート",
+    "kanji": "",
+    "arti": "Rok"
+  },
+  {
+    "kata": "スーツ",
+    "kanji": "",
+    "arti": "Setelan"
+  },
+  {
+    "kata": "インフルエンザ",
+    "kanji": "",
+    "arti": "Flu"
+  },
+  {
+    "kata": "ストレス",
+    "kanji": "",
+    "arti": "Stress"
+  },
+  {
+    "kata": "ドラマ",
+    "kanji": "",
+    "arti": "Drama"
+  },
+  {
+    "kata": "コーラス",
+    "kanji": "",
+    "arti": "Paduan suara"
+  },
+  {
+    "kata": "メロディー",
+    "kanji": "",
+    "arti": "Melodi"
+  },
+  {
+    "kata": "スケジュール",
+    "kanji": "",
+    "arti": "Jadwal"
+  },
+  {
+    "kata": "ティッシュペーパー",
+    "kanji": "",
+    "arti": "Tisu"
+  },
+  {
+    "kata": "トラブル",
+    "kanji": "",
+    "arti": "Kesulitan"
+  },
+  {
+    "kata": "レジャー",
+    "kanji": "",
+    "arti": "Waktu santai"
+  },
+  {
+    "kata": "コロッケ",
+    "kanji": "",
+    "arti": "Kroket"
+  },
+  {
+    "kata": "オムレツ",
+    "kanji": "",
+    "arti": "Telur dadar"
+  },
+  {
+    "kata": "ピーマン",
+    "kanji": "",
+    "arti": "Paprika"
+  },
+  {
+    "kata": "ズボン",
+    "kanji": "",
+    "arti": "Celana"
+  },
+  {
+    "kata": "ランジェリー",
+    "kanji": "",
+    "arti": "Pakaian dalam wanita"
+  },
+  {
+    "kata": "キュロット",
+    "kanji": "",
+    "arti": "Kulot"
+  },
+  {
+    "kata": "バレエ",
+    "kanji": "",
+    "arti": "Balet"
+  },
+  {
+    "kata": "シャンソン",
+    "kanji": "",
+    "arti": "Lagu rakyat perancis"
+  },
+  {
+    "kata": "アトリエ",
+    "kanji": "",
+    "arti": "Studio"
+  },
+  {
+    "kata": "アンケート",
+    "kanji": "",
+    "arti": "Angket"
+  },
+  {
+    "kata": "コンクール",
+    "kanji": "",
+    "arti": "Konkurensi"
+  },
+  {
+    "kata": "ピエロ",
+    "kanji": "",
+    "arti": "Badut"
+  },
+  {
+    "kata": "フランクフルト",
+    "kanji": "",
+    "arti": "Frankurt"
+  },
+  {
+    "kata": "ソーセージ",
+    "kanji": "",
+    "arti": "Sosis"
+  },
+  {
+    "kata": "レントゲン",
+    "kanji": "",
+    "arti": "Sinar rontgen"
+  },
+  {
+    "kata": "ノイローゼ",
+    "kanji": "",
+    "arti": "Sakit saraf"
+  },
+  {
+    "kata": "アレルギー",
+    "kanji": "",
+    "arti": "Alergi"
+  },
+  {
+    "kata": "メルヘン",
+    "kanji": "",
+    "arti": "Cerita dongeng"
+  },
+  {
+    "kata": "アルバイト",
+    "kanji": "",
+    "arti": "Kerja sambilan"
+  },
+  {
+    "kata": "エネルギー",
+    "kanji": "",
+    "arti": "Energi"
+  },
+  {
+    "kata": "ゲレンデ",
+    "kanji": "",
+    "arti": "Tempat bermain ski"
+  },
+  {
+    "kata": "テーマ",
+    "kanji": "",
+    "arti": "Tema"
+  },
+  {
+    "kata": "ビール",
+    "kanji": "",
+    "arti": "Bir"
+  },
+  {
+    "kata": "コーヒー",
+    "kanji": "",
+    "arti": "Kopi"
+  },
+  {
+    "kata": "ズック",
+    "kanji": "",
+    "arti": "Sepatu karet"
+  },
+  {
+    "kata": "ホック",
+    "kanji": "",
+    "arti": "Kancing hak"
+  },
+  {
+    "kata": "メス",
+    "kanji": "",
+    "arti": "Pisau bedah"
+  },
+  {
+    "kata": "ピンセット",
+    "kanji": "",
+    "arti": "Pinset"
+  },
+  {
+    "kata": "ゴム",
+    "kanji": "",
+    "arti": "Karet"
+  },
+  {
+    "kata": "ペンキ",
+    "kanji": "",
+    "arti": "Cat"
+  },
+  {
+    "kata": "ガラス",
+    "kanji": "",
+    "arti": "Kaca"
+  },
+  {
+    "kata": "コック",
+    "kanji": "",
+    "arti": "Koki"
+  },
+  {
+    "kata": "パン",
+    "kanji": "",
+    "arti": "Roti"
+  },
+  {
+    "kata": "カステラ",
+    "kanji": "",
+    "arti": "Sponge cake"
+  },
+  {
+    "kata": "ビロード",
+    "kanji": "",
+    "arti": "Beludru"
+  },
+  {
+    "kata": "チョッキ",
+    "kanji": "",
+    "arti": "Rompi"
+  },
+  {
+    "kata": "カルタ",
+    "kanji": "",
+    "arti": "Kartu"
+  },
+  {
+    "kata": "マカロニ",
+    "kanji": "",
+    "arti": "Makaroni"
+  },
+  {
+    "kata": "スパゲッティ",
+    "kanji": "",
+    "arti": "Spageti"
+  },
+  {
+    "kata": "オペラ",
+    "kanji": "",
+    "arti": "Opera"
+  },
+  {
+    "kata": "バレリーナ",
+    "kanji": "",
+    "arti": "Ballerina"
+  }
+]

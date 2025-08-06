@@ -1,0 +1,136 @@
+[
+  { "kata": "あ", "arti": "a" },
+  { "kata": "い", "arti": "i" },
+  { "kata": "う", "arti": "u" },
+  { "kata": "え", "arti": "e" },
+  { "kata": "お", "arti": "o" },
+
+  { "kata": "か", "arti": "ka" },
+  { "kata": "き", "arti": "ki" },
+  { "kata": "く", "arti": "ku" },
+  { "kata": "け", "arti": "ke" },
+  { "kata": "こ", "arti": "ko" },
+
+  { "kata": "が", "arti": "ga" },
+  { "kata": "ぎ", "arti": "gi" },
+  { "kata": "ぐ", "arti": "gu" },
+  { "kata": "げ", "arti": "ge" },
+  { "kata": "ご", "arti": "go" },
+
+  { "kata": "さ", "arti": "sa" },
+  { "kata": "し", "arti": "shi" },
+  { "kata": "す", "arti": "su" },
+  { "kata": "せ", "arti": "se" },
+  { "kata": "そ", "arti": "so" },
+
+  { "kata": "ざ", "arti": "za" },
+  { "kata": "じ", "arti": "ji" },
+  { "kata": "ず", "arti": "zu" },
+  { "kata": "ぜ", "arti": "ze" },
+  { "kata": "ぞ", "arti": "zo" },
+
+  { "kata": "た", "arti": "ta" },
+  { "kata": "ち", "arti": "chi" },
+  { "kata": "つ", "arti": "tsu" },
+  { "kata": "て", "arti": "te" },
+  { "kata": "と", "arti": "to" },
+
+  { "kata": "だ", "arti": "da" },
+  { "kata": "ぢ", "arti": "ji (di)" },
+  { "kata": "づ", "arti": "zu (du)" },
+  { "kata": "で", "arti": "de" },
+  { "kata": "ど", "arti": "do" },
+
+  { "kata": "な", "arti": "na" },
+  { "kata": "に", "arti": "ni" },
+  { "kata": "ぬ", "arti": "nu" },
+  { "kata": "ね", "arti": "ne" },
+  { "kata": "の", "arti": "no" },
+
+  { "kata": "は", "arti": "ha" },
+  { "kata": "ひ", "arti": "hi" },
+  { "kata": "ふ", "arti": "fu" },
+  { "kata": "へ", "arti": "he" },
+  { "kata": "ほ", "arti": "ho" },
+
+  { "kata": "ば", "arti": "ba" },
+  { "kata": "び", "arti": "bi" },
+  { "kata": "ぶ", "arti": "bu" },
+  { "kata": "べ", "arti": "be" },
+  { "kata": "ぼ", "arti": "bo" },
+
+  { "kata": "ぱ", "arti": "pa" },
+  { "kata": "ぴ", "arti": "pi" },
+  { "kata": "ぷ", "arti": "pu" },
+  { "kata": "ぺ", "arti": "pe" },
+  { "kata": "ぽ", "arti": "po" },
+
+  { "kata": "ま", "arti": "ma" },
+  { "kata": "み", "arti": "mi" },
+  { "kata": "む", "arti": "mu" },
+  { "kata": "め", "arti": "me" },
+  { "kata": "も", "arti": "mo" },
+
+  { "kata": "や", "arti": "ya" },
+  { "kata": "ゆ", "arti": "yu" },
+  { "kata": "よ", "arti": "yo" },
+
+  { "kata": "ら", "arti": "ra" },
+  { "kata": "り", "arti": "ri" },
+  { "kata": "る", "arti": "ru" },
+  { "kata": "れ", "arti": "re" },
+  { "kata": "ろ", "arti": "ro" },
+
+  { "kata": "わ", "arti": "wa" },
+  { "kata": "を", "arti": "wo" },
+  { "kata": "ん", "arti": "n" },
+
+  { "kata": "きゃ", "arti": "kya" },
+  { "kata": "きゅ", "arti": "kyu" },
+  { "kata": "きょ", "arti": "kyo" },
+
+  { "kata": "しゃ", "arti": "sha" },
+  { "kata": "しゅ", "arti": "shu" },
+  { "kata": "しょ", "arti": "sho" },
+
+  { "kata": "ちゃ", "arti": "cha" },
+  { "kata": "ちゅ", "arti": "chu" },
+  { "kata": "ちょ", "arti": "cho" },
+
+  { "kata": "にゃ", "arti": "nya" },
+  { "kata": "にゅ", "arti": "nyu" },
+  { "kata": "にょ", "arti": "nyo" },
+
+  { "kata": "ひゃ", "arti": "hya" },
+  { "kata": "ひゅ", "arti": "hyu" },
+  { "kata": "ひょ", "arti": "hyo" },
+
+  { "kata": "みゃ", "arti": "mya" },
+  { "kata": "みゅ", "arti": "myu" },
+  { "kata": "みょ", "arti": "myo" },
+
+  { "kata": "りゃ", "arti": "rya" },
+  { "kata": "りゅ", "arti": "ryu" },
+  { "kata": "りょ", "arti": "ryo" },
+
+  { "kata": "ぎゃ", "arti": "gya" },
+  { "kata": "ぎゅ", "arti": "gyu" },
+  { "kata": "ぎょ", "arti": "gyo" },
+
+  { "kata": "じゃ", "arti": "ja" },
+  { "kata": "じゅ", "arti": "ju" },
+  { "kata": "じょ", "arti": "jo" },
+
+  { "kata": "びゃ", "arti": "bya" },
+  { "kata": "びゅ", "arti": "byu" },
+  { "kata": "びょ", "arti": "byo" },
+
+  { "kata": "ぴゃ", "arti": "pya" },
+  { "kata": "ぴゅ", "arti": "pyu" },
+  { "kata": "ぴょ", "arti": "pyo" },
+
+  { "kata": "っ", "arti": "tsu kecil / hentakan" },
+  { "kata": "ゃ", "arti": "ya kecil" },
+  { "kata": "ゅ", "arti": "yu kecil" },
+  { "kata": "ょ", "arti": "yo kecil" }
+]

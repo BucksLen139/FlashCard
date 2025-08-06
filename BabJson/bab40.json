@@ -1,0 +1,497 @@
+[
+  {
+    "kata": "かぞえます",
+    "kanji": "数えます",
+    "arti": "Menghitung"
+  },
+  {
+    "kata": "はかります",
+    "kanji": "測ります、量ります",
+    "arti": "Mengukur, menimbang"
+  },
+  {
+    "kata": "たしかめます",
+    "kanji": "確かめます",
+    "arti": "Memastikan"
+  },
+  {
+    "kata": "あいます（が）",
+    "kanji": "合います",
+    "arti": "Tepat,cocok"
+  },
+  {
+    "kata": "しゅっぱつします",
+    "kanji": "出発します",
+    "arti": "Berangkat"
+  },
+  {
+    "kata": "とうちゃくします",
+    "kanji": "到着します",
+    "arti": "Tiba"
+  },
+  {
+    "kata": "よいます",
+    "kanji": "酔います",
+    "arti": "Mabuk"
+  },
+  {
+    "kata": "きけんな",
+    "kanji": "危険な",
+    "arti": "Berbahaya"
+  },
+  {
+    "kata": "ひつような",
+    "kanji": "必要な",
+    "arti": "Perlu"
+  },
+  {
+    "kata": "うちゅう",
+    "kanji": "宇宙",
+    "arti": "Luar angkasa"
+  },
+  {
+    "kata": "ちきゅう",
+    "kanji": "地球",
+    "arti": "Bumi"
+  },
+  {
+    "kata": "ぼうねんかい",
+    "kanji": "忘年会",
+    "arti": "Pesta akhir tahun"
+  },
+  {
+    "kata": "しんねんかい",
+    "kanji": "新年会",
+    "arti": "Pesta tahun baru"
+  },
+  {
+    "kata": "にじかい",
+    "kanji": "二次会",
+    "arti": "Perlombaan"
+  },
+  {
+    "kata": "たいかい",
+    "kanji": "大会",
+    "arti": "Pertemuan berikutnya"
+  },
+  {
+    "kata": "マラソン",
+    "kanji": "",
+    "arti": "Lari maraton"
+  },
+  {
+    "kata": "コンテスト",
+    "kanji": "",
+    "arti": "Lomba, kontes"
+  },
+  {
+    "kata": "おもて",
+    "kanji": "表",
+    "arti": "Bagian muka/depan"
+  },
+  {
+    "kata": "うら",
+    "kanji": "裏",
+    "arti": "Bagian belakang"
+  },
+  {
+    "kata": "へんじ",
+    "kanji": "返事",
+    "arti": "Balasan, jawaban"
+  },
+  {
+    "kata": "もうしこみ",
+    "kanji": "申し込み",
+    "arti": "Lamaran, pendaftaran"
+  },
+  {
+    "kata": "ほんとう",
+    "kanji": "",
+    "arti": "Kebenaran, fakta"
+  },
+  {
+    "kata": "まちがい",
+    "kanji": "",
+    "arti": "Kesalahan"
+  },
+  {
+    "kata": "きず",
+    "kanji": "傷",
+    "arti": "Luka"
+  },
+  {
+    "kata": "ズボン",
+    "kanji": "",
+    "arti": "Celana panjang"
+  },
+  {
+    "kata": "ながさ",
+    "kanji": "長さ",
+    "arti": "Panjangnya"
+  },
+  {
+    "kata": "おもさ",
+    "kanji": "重さ",
+    "arti": "Beratnya"
+  },
+  {
+    "kata": "たかさ",
+    "kanji": "高さ",
+    "arti": "Tingginya"
+  },
+  {
+    "kata": "おおきさ",
+    "kanji": "大きさ",
+    "arti": "Besarnya"
+  },
+  {
+    "kata": "～びん",
+    "kanji": "～便",
+    "arti": "Nomor pesawat terbang"
+  },
+  {
+    "kata": "～ごう",
+    "kanji": "～号",
+    "arti": "Nomor kereta api"
+  },
+  {
+    "kata": "～こ",
+    "kanji": "～個",
+    "arti": "Satuan benda kecil"
+  },
+  {
+    "kata": "～ほん、ぼん、ぽん",
+    "kanji": "～本",
+    "arti": "Satuan barang panjang"
+  },
+  {
+    "kata": "～はい、ばい、ぱい",
+    "kanji": "～杯",
+    "arti": "Satuan untuk cangkir, gelas"
+  },
+  {
+    "kata": "～キロ",
+    "kanji": "",
+    "arti": "Kg, km"
+  },
+  {
+    "kata": "～グラム",
+    "kanji": "",
+    "arti": "Gram"
+  },
+  {
+    "kata": "～センチ",
+    "kanji": "",
+    "arti": "Cm"
+  },
+  {
+    "kata": "～ミリ",
+    "kanji": "",
+    "arti": "Mm"
+  },
+  {
+    "kata": "～いじょう",
+    "kanji": "～以上",
+    "arti": "Lebih dari"
+  },
+  {
+    "kata": "～いか",
+    "kanji": "～以下",
+    "arti": "Kurang dari"
+  },
+  {
+    "kata": "さあ",
+    "kanji": "",
+    "arti": "Bagaimana ya?( jawaban yang belum pasti)"
+  },
+  {
+    "kata": "どうでしょうか",
+    "kanji": "",
+    "arti": "Bagaimana ? (bentuk sopan dari どうですか)"
+  },
+  {
+    "kata": "テスト",
+    "kanji": "",
+    "arti": "Ujian"
+  },
+  {
+    "kata": "せいせき",
+    "kanji": "成績",
+    "arti": "Hasil, tanda prestasi"
+  },
+  {
+    "kata": "ところで",
+    "kanji": "",
+    "arti": "Ngomong-ngomong"
+  },
+  {
+    "kata": "いらっしゃいます",
+    "kanji": "",
+    "arti": "Datang (bentuk sopan dari きます)"
+  },
+  {
+    "kata": "ようす",
+    "kanji": "様子",
+    "arti": "Keadaan, sikap, tingkah laku"
+  },
+  {
+    "kata": "じけん",
+    "kanji": "事件",
+    "arti": "Peristiwa, perkara"
+  },
+  {
+    "kata": "オートバイ",
+    "kanji": "",
+    "arti": "Sepeda motor"
+  },
+  {
+    "kata": "ばくだん",
+    "kanji": "爆弾",
+    "arti": "Bom"
+  },
+  {
+    "kata": "つみます",
+    "kanji": "積みます",
+    "arti": "Memuat"
+  },
+  {
+    "kata": "うんてんしゅ",
+    "kanji": "運転手",
+    "arti": "Supir"
+  },
+  {
+    "kata": "はなれた",
+    "kanji": "離れた",
+    "arti": "Terpencil, jauh"
+  },
+  {
+    "kata": "きゅうに",
+    "kanji": "急に",
+    "arti": "Tiba-tiba"
+  },
+  {
+    "kata": "うごかします",
+    "kanji": "動かします",
+    "arti": "Menjalankan"
+  },
+  {
+    "kata": "はんにん",
+    "kanji": "犯人",
+    "arti": "Pelaku kejahatan"
+  },
+  {
+    "kata": "てにいれます",
+    "kanji": "手に入れます",
+    "arti": "Mendapat, memperoleh"
+  },
+  {
+    "kata": "いまでも",
+    "kanji": "今でも",
+    "arti": "Sekarangpun"
+  },
+  {
+    "kata": "うわさします",
+    "kanji": "",
+    "arti": "Menggunjing, menggosip"
+  },
+  {
+    "kata": "たんい",
+    "kanji": "単位",
+    "arti": "Ukuran"
+  },
+  {
+    "kata": "せん",
+    "kanji": "線",
+    "arti": "Garis"
+  },
+  {
+    "kata": "かたち",
+    "kanji": "形",
+    "arti": "Bentuk"
+  },
+  {
+    "kata": "もよう",
+    "kanji": "模様",
+    "arti": "Pola"
+  },
+  {
+    "kata": "めんせき",
+    "kanji": "面積",
+    "arti": "Luas"
+  },
+  {
+    "kata": "へいほうセンチメートル",
+    "kanji": "平方",
+    "arti": "Sentimeter persegi"
+  },
+  {
+    "kata": "へいほうメートル",
+    "kanji": "",
+    "arti": "Meter persegi"
+  },
+  {
+    "kata": "へいほうキロメートル",
+    "kanji": "",
+    "arti": "Kilometer persegi"
+  },
+  {
+    "kata": "ミリメートル",
+    "kanji": "",
+    "arti": "Milimeter"
+  },
+  {
+    "kata": "センチメートル",
+    "kanji": "",
+    "arti": "Centimeter"
+  },
+  {
+    "kata": "メートル",
+    "kanji": "",
+    "arti": "Meter"
+  },
+  {
+    "kata": "キロメートル",
+    "kanji": "",
+    "arti": "Kilometer"
+  },
+  {
+    "kata": "たいせき／ようせき",
+    "kanji": "体積／容積",
+    "arti": "Volume"
+  },
+  {
+    "kata": "りっぽうセンチメートル",
+    "kanji": "立方",
+    "arti": "Sentimeter kubik"
+  },
+  {
+    "kata": "りっぽうメートル",
+    "kanji": "",
+    "arti": "Meter kubik"
+  },
+  {
+    "kata": "ミリリットル",
+    "kanji": "",
+    "arti": "Mililiter"
+  },
+  {
+    "kata": "シーシー",
+    "kanji": "",
+    "arti": "Cc"
+  },
+  {
+    "kata": "リットル",
+    "kanji": "",
+    "arti": "Liter"
+  },
+  {
+    "kata": "ミリグラム",
+    "kanji": "",
+    "arti": "Miligram"
+  },
+  {
+    "kata": "グラム",
+    "kanji": "",
+    "arti": "Gram"
+  },
+  {
+    "kata": "キログラム",
+    "kanji": "",
+    "arti": "Kilogram"
+  },
+  {
+    "kata": "トン",
+    "kanji": "",
+    "arti": "Ton"
+  },
+  {
+    "kata": "けいさん",
+    "kanji": "計算",
+    "arti": "Hitungan"
+  },
+  {
+    "kata": "たす",
+    "kanji": "",
+    "arti": "Tambah"
+  },
+  {
+    "kata": "ひく",
+    "kanji": "",
+    "arti": "Kurang"
+  },
+  {
+    "kata": "かける",
+    "kanji": "",
+    "arti": "Kali"
+  },
+  {
+    "kata": "わる",
+    "kanji": "",
+    "arti": "Bagi"
+  },
+  {
+    "kata": "は（イコール）",
+    "kanji": "",
+    "arti": "Sama dengan"
+  },
+  {
+    "kata": "ちょくせん",
+    "kanji": "直線",
+    "arti": "Garis lurus"
+  },
+  {
+    "kata": "きょくせん",
+    "kanji": "曲線",
+    "arti": "Garis lengkung"
+  },
+  {
+    "kata": "てんせん",
+    "kanji": "点線",
+    "arti": "Garis titik-titik"
+  },
+  {
+    "kata": "えん（まる）",
+    "kanji": "円（丸）",
+    "arti": "Lingkaran"
+  },
+  {
+    "kata": "さんかくけい",
+    "kanji": "三角形",
+    "arti": "Segitiga"
+  },
+  {
+    "kata": "しかくけい",
+    "kanji": "四角形",
+    "arti": "Segiempat"
+  },
+  {
+    "kata": "たてじま",
+    "kanji": "縦じま",
+    "arti": "Garis vertikal"
+  },
+  {
+    "kata": "よこじま",
+    "kanji": "横じま",
+    "arti": "Garis horisontal"
+  },
+  {
+    "kata": "チェック",
+    "kanji": "",
+    "arti": "Kotak-kotak"
+  },
+  {
+    "kata": "みずたま",
+    "kanji": "水玉",
+    "arti": "Polkadot"
+  },
+  {
+    "kata": "はながら",
+    "kanji": "花柄",
+    "arti": "Motif bunga"
+  },
+  {
+    "kata": "むじ",
+    "kanji": "無地",
+    "arti": "Polos"
+  }
+]
